@@ -23,6 +23,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-06,Pfizer/BioNTech,LOM,70-79,3,5,8,ITC,ITC4,3,Lombardia
 2026-10-06,Pfizer/BioNTech,LOM,80-89,6,19,25,ITC,ITC4,3,Lombardia
 2026-10-06,Pfizer/BioNTech,LOM,90+,2,26,28,ITC,ITC4,3,Lombardia
+2026-10-06,Pfizer/BioNTech,VDA,70-79,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-10-06,Pfizer/BioNTech,VDA,80-89,2,1,3,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-10-07,Pfizer/BioNTech,LOM,20-29,3,1,4,ITC,ITC4,3,Lombardia
 2026-10-07,Pfizer/BioNTech,LOM,30-39,4,3,7,ITC,ITC4,3,Lombardia
 2026-10-07,Pfizer/BioNTech,LOM,40-49,5,4,9,ITC,ITC4,3,Lombardia
@@ -53,7 +55,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-09,Pfizer/BioNTech,LOM,70-79,46,34,80,ITC,ITC4,3,Lombardia
 2026-10-09,Pfizer/BioNTech,LOM,80-89,44,80,124,ITC,ITC4,3,Lombardia
 2026-10-09,Pfizer/BioNTech,LOM,90+,16,76,92,ITC,ITC4,3,Lombardia
-2026-10-09,Pfizer/BioNTech,VDA,80-89,0,4,4,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-10-09,Pfizer/BioNTech,VDA,80-89,2,4,6,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-10-09,Pfizer/BioNTech,VEN,70-79,1,0,1,ITH,ITH3,5,Veneto
 2026-10-10,Pfizer/BioNTech,EMR,50-59,1,0,1,ITH,ITH5,8,Emilia-Romagna
 2026-10-10,Pfizer/BioNTech,LOM,12-19,3,6,9,ITC,ITC4,3,Lombardia
@@ -100,6 +102,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-12,Pfizer/BioNTech,PIE,70-79,5,4,9,ITC,ITC1,1,Piemonte
 2026-10-12,Pfizer/BioNTech,PIE,80-89,3,5,8,ITC,ITC1,1,Piemonte
 2026-10-12,Pfizer/BioNTech,PIE,90+,1,0,1,ITC,ITC1,1,Piemonte
+2026-10-12,Pfizer/BioNTech,VEN,60-69,0,1,1,ITH,ITH3,5,Veneto
+2026-10-12,Pfizer/BioNTech,VEN,80-89,1,0,1,ITH,ITH3,5,Veneto
 2026-10-13,Pfizer/BioNTech,EMR,20-29,8,15,23,ITH,ITH5,8,Emilia-Romagna
 2026-10-13,Pfizer/BioNTech,EMR,30-39,27,36,63,ITH,ITH5,8,Emilia-Romagna
 2026-10-13,Pfizer/BioNTech,EMR,40-49,25,29,54,ITH,ITH5,8,Emilia-Romagna
@@ -200,7 +204,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-15,Pfizer/BioNTech,EMR,50-59,59,62,121,ITH,ITH5,8,Emilia-Romagna
 2026-10-15,Pfizer/BioNTech,EMR,60-69,149,129,278,ITH,ITH5,8,Emilia-Romagna
 2026-10-15,Pfizer/BioNTech,EMR,70-79,237,223,460,ITH,ITH5,8,Emilia-Romagna
-2026-10-15,Pfizer/BioNTech,EMR,80-89,230,301,531,ITH,ITH5,8,Emilia-Romagna
+2026-10-15,Pfizer/BioNTech,EMR,80-89,231,301,532,ITH,ITH5,8,Emilia-Romagna
 2026-10-15,Pfizer/BioNTech,EMR,90+,60,87,147,ITH,ITH5,8,Emilia-Romagna
 2026-10-15,Pfizer/BioNTech,FVG,20-29,4,21,25,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-15,Pfizer/BioNTech,FVG,30-39,5,5,10,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -218,7 +222,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-15,Pfizer/BioNTech,LOM,60-69,544,487,1031,ITC,ITC4,3,Lombardia
 2026-10-15,Pfizer/BioNTech,LOM,70-79,753,693,1446,ITC,ITC4,3,Lombardia
 2026-10-15,Pfizer/BioNTech,LOM,80-89,600,689,1289,ITC,ITC4,3,Lombardia
-2026-10-15,Pfizer/BioNTech,LOM,90+,147,275,422,ITC,ITC4,3,Lombardia
+2026-10-15,Pfizer/BioNTech,LOM,90+,148,275,423,ITC,ITC4,3,Lombardia
 2026-10-15,Pfizer/BioNTech,PAB,20-29,4,5,9,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-10-15,Pfizer/BioNTech,PAB,30-39,16,9,25,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-10-15,Pfizer/BioNTech,PAB,40-49,26,18,44,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -364,7 +368,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-17,Pfizer/BioNTech,FVG,90+,5,3,8,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-17,Pfizer/BioNTech,LOM,12-19,22,25,47,ITC,ITC4,3,Lombardia
 2026-10-17,Pfizer/BioNTech,LOM,20-29,57,65,122,ITC,ITC4,3,Lombardia
-2026-10-17,Pfizer/BioNTech,LOM,30-39,130,158,288,ITC,ITC4,3,Lombardia
+2026-10-17,Pfizer/BioNTech,LOM,30-39,130,159,289,ITC,ITC4,3,Lombardia
 2026-10-17,Pfizer/BioNTech,LOM,40-49,185,171,356,ITC,ITC4,3,Lombardia
 2026-10-17,Pfizer/BioNTech,LOM,50-59,294,278,572,ITC,ITC4,3,Lombardia
 2026-10-17,Pfizer/BioNTech,LOM,60-69,468,436,904,ITC,ITC4,3,Lombardia
@@ -400,8 +404,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-18,Pfizer/BioNTech,EMR,70-79,29,23,52,ITH,ITH5,8,Emilia-Romagna
 2026-10-18,Pfizer/BioNTech,EMR,80-89,35,32,67,ITH,ITH5,8,Emilia-Romagna
 2026-10-18,Pfizer/BioNTech,EMR,90+,7,16,23,ITH,ITH5,8,Emilia-Romagna
-2026-10-18,Pfizer/BioNTech,FVG,80-89,2,5,7,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-18,Pfizer/BioNTech,FVG,90+,4,1,5,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-18,Pfizer/BioNTech,FVG,60-69,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-18,Pfizer/BioNTech,FVG,70-79,0,3,3,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-18,Pfizer/BioNTech,FVG,80-89,3,5,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-18,Pfizer/BioNTech,FVG,90+,4,2,6,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-18,Pfizer/BioNTech,LOM,12-19,3,7,10,ITC,ITC4,3,Lombardia
 2026-10-18,Pfizer/BioNTech,LOM,20-29,6,11,17,ITC,ITC4,3,Lombardia
 2026-10-18,Pfizer/BioNTech,LOM,30-39,26,29,55,ITC,ITC4,3,Lombardia
@@ -434,21 +440,21 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-19,Pfizer/BioNTech,EMR,40-49,31,38,69,ITH,ITH5,8,Emilia-Romagna
 2026-10-19,Pfizer/BioNTech,EMR,50-59,62,79,141,ITH,ITH5,8,Emilia-Romagna
 2026-10-19,Pfizer/BioNTech,EMR,60-69,150,131,281,ITH,ITH5,8,Emilia-Romagna
-2026-10-19,Pfizer/BioNTech,EMR,70-79,256,231,487,ITH,ITH5,8,Emilia-Romagna
+2026-10-19,Pfizer/BioNTech,EMR,70-79,257,232,489,ITH,ITH5,8,Emilia-Romagna
 2026-10-19,Pfizer/BioNTech,EMR,80-89,240,264,504,ITH,ITH5,8,Emilia-Romagna
 2026-10-19,Pfizer/BioNTech,EMR,90+,73,106,179,ITH,ITH5,8,Emilia-Romagna
 2026-10-19,Pfizer/BioNTech,FVG,20-29,3,3,6,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-19,Pfizer/BioNTech,FVG,30-39,5,8,13,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-19,Pfizer/BioNTech,FVG,40-49,6,5,11,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-19,Pfizer/BioNTech,FVG,50-59,15,11,26,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-19,Pfizer/BioNTech,FVG,60-69,34,24,58,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-19,Pfizer/BioNTech,FVG,60-69,35,24,59,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-19,Pfizer/BioNTech,FVG,70-79,35,18,53,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-19,Pfizer/BioNTech,FVG,80-89,17,18,35,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-19,Pfizer/BioNTech,FVG,90+,8,13,21,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-19,Pfizer/BioNTech,FVG,80-89,19,18,37,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-19,Pfizer/BioNTech,FVG,90+,8,15,23,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-19,Pfizer/BioNTech,LOM,12-19,14,13,27,ITC,ITC4,3,Lombardia
 2026-10-19,Pfizer/BioNTech,LOM,20-29,42,69,111,ITC,ITC4,3,Lombardia
 2026-10-19,Pfizer/BioNTech,LOM,30-39,122,158,280,ITC,ITC4,3,Lombardia
-2026-10-19,Pfizer/BioNTech,LOM,40-49,172,185,357,ITC,ITC4,3,Lombardia
+2026-10-19,Pfizer/BioNTech,LOM,40-49,173,186,359,ITC,ITC4,3,Lombardia
 2026-10-19,Pfizer/BioNTech,LOM,50-59,281,248,529,ITC,ITC4,3,Lombardia
 2026-10-19,Pfizer/BioNTech,LOM,60-69,580,504,1084,ITC,ITC4,3,Lombardia
 2026-10-19,Pfizer/BioNTech,LOM,70-79,716,597,1313,ITC,ITC4,3,Lombardia
@@ -516,7 +522,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-20,Pfizer/BioNTech,EMR,50-59,97,103,200,ITH,ITH5,8,Emilia-Romagna
 2026-10-20,Pfizer/BioNTech,EMR,60-69,289,266,555,ITH,ITH5,8,Emilia-Romagna
 2026-10-20,Pfizer/BioNTech,EMR,70-79,422,424,846,ITH,ITH5,8,Emilia-Romagna
-2026-10-20,Pfizer/BioNTech,EMR,80-89,392,432,824,ITH,ITH5,8,Emilia-Romagna
+2026-10-20,Pfizer/BioNTech,EMR,80-89,392,433,825,ITH,ITH5,8,Emilia-Romagna
 2026-10-20,Pfizer/BioNTech,EMR,90+,111,186,297,ITH,ITH5,8,Emilia-Romagna
 2026-10-20,Pfizer/BioNTech,FVG,12-19,3,1,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-20,Pfizer/BioNTech,FVG,20-29,13,26,39,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -606,8 +612,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-21,Pfizer/BioNTech,EMR,40-49,76,67,143,ITH,ITH5,8,Emilia-Romagna
 2026-10-21,Pfizer/BioNTech,EMR,50-59,137,132,269,ITH,ITH5,8,Emilia-Romagna
 2026-10-21,Pfizer/BioNTech,EMR,60-69,386,357,743,ITH,ITH5,8,Emilia-Romagna
-2026-10-21,Pfizer/BioNTech,EMR,70-79,610,528,1138,ITH,ITH5,8,Emilia-Romagna
-2026-10-21,Pfizer/BioNTech,EMR,80-89,537,586,1123,ITH,ITH5,8,Emilia-Romagna
+2026-10-21,Pfizer/BioNTech,EMR,70-79,611,528,1139,ITH,ITH5,8,Emilia-Romagna
+2026-10-21,Pfizer/BioNTech,EMR,80-89,538,587,1125,ITH,ITH5,8,Emilia-Romagna
 2026-10-21,Pfizer/BioNTech,EMR,90+,123,238,361,ITH,ITH5,8,Emilia-Romagna
 2026-10-21,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-21,Pfizer/BioNTech,FVG,20-29,5,15,20,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -690,10 +696,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-22,Pfizer/BioNTech,EMR,30-39,59,86,145,ITH,ITH5,8,Emilia-Romagna
 2026-10-22,Pfizer/BioNTech,EMR,40-49,60,67,127,ITH,ITH5,8,Emilia-Romagna
 2026-10-22,Pfizer/BioNTech,EMR,50-59,116,148,264,ITH,ITH5,8,Emilia-Romagna
-2026-10-22,Pfizer/BioNTech,EMR,60-69,341,311,652,ITH,ITH5,8,Emilia-Romagna
-2026-10-22,Pfizer/BioNTech,EMR,70-79,547,482,1029,ITH,ITH5,8,Emilia-Romagna
+2026-10-22,Pfizer/BioNTech,EMR,60-69,342,312,654,ITH,ITH5,8,Emilia-Romagna
+2026-10-22,Pfizer/BioNTech,EMR,70-79,549,483,1032,ITH,ITH5,8,Emilia-Romagna
 2026-10-22,Pfizer/BioNTech,EMR,80-89,444,506,950,ITH,ITH5,8,Emilia-Romagna
-2026-10-22,Pfizer/BioNTech,EMR,90+,137,219,356,ITH,ITH5,8,Emilia-Romagna
+2026-10-22,Pfizer/BioNTech,EMR,90+,137,220,357,ITH,ITH5,8,Emilia-Romagna
 2026-10-22,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-22,Pfizer/BioNTech,FVG,20-29,2,12,14,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-22,Pfizer/BioNTech,FVG,30-39,9,13,22,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -733,8 +739,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-22,Pfizer/BioNTech,PIE,50-59,3,5,8,ITC,ITC1,1,Piemonte
 2026-10-22,Pfizer/BioNTech,PIE,60-69,13,13,26,ITC,ITC1,1,Piemonte
 2026-10-22,Pfizer/BioNTech,PIE,70-79,19,19,38,ITC,ITC1,1,Piemonte
-2026-10-22,Pfizer/BioNTech,PIE,80-89,22,27,49,ITC,ITC1,1,Piemonte
-2026-10-22,Pfizer/BioNTech,PIE,90+,9,35,44,ITC,ITC1,1,Piemonte
+2026-10-22,Pfizer/BioNTech,PIE,80-89,23,27,50,ITC,ITC1,1,Piemonte
+2026-10-22,Pfizer/BioNTech,PIE,90+,10,39,49,ITC,ITC1,1,Piemonte
 2026-10-22,Pfizer/BioNTech,TOS,12-19,1,0,1,ITI,ITI1,9,Toscana
 2026-10-22,Pfizer/BioNTech,TOS,20-29,2,4,6,ITI,ITI1,9,Toscana
 2026-10-22,Pfizer/BioNTech,TOS,30-39,4,6,10,ITI,ITI1,9,Toscana
@@ -777,12 +783,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-23,Pfizer/BioNTech,ABR,70-79,5,3,8,ITF,ITF1,13,Abruzzo
 2026-10-23,Pfizer/BioNTech,ABR,80-89,6,1,7,ITF,ITF1,13,Abruzzo
 2026-10-23,Pfizer/BioNTech,ABR,90+,0,1,1,ITF,ITF1,13,Abruzzo
-2026-10-23,Pfizer/BioNTech,EMR,12-19,0,2,2,ITH,ITH5,8,Emilia-Romagna
+2026-10-23,Pfizer/BioNTech,EMR,12-19,1,2,3,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,20-29,15,18,33,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,30-39,50,63,113,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,40-49,40,74,114,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,50-59,110,109,219,ITH,ITH5,8,Emilia-Romagna
-2026-10-23,Pfizer/BioNTech,EMR,60-69,310,308,618,ITH,ITH5,8,Emilia-Romagna
+2026-10-23,Pfizer/BioNTech,EMR,60-69,311,308,619,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,70-79,496,441,937,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,80-89,429,480,909,ITH,ITH5,8,Emilia-Romagna
 2026-10-23,Pfizer/BioNTech,EMR,90+,118,187,305,ITH,ITH5,8,Emilia-Romagna
@@ -800,7 +806,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-23,Pfizer/BioNTech,LOM,30-39,123,145,268,ITC,ITC4,3,Lombardia
 2026-10-23,Pfizer/BioNTech,LOM,40-49,176,182,358,ITC,ITC4,3,Lombardia
 2026-10-23,Pfizer/BioNTech,LOM,50-59,284,257,541,ITC,ITC4,3,Lombardia
-2026-10-23,Pfizer/BioNTech,LOM,60-69,556,580,1136,ITC,ITC4,3,Lombardia
+2026-10-23,Pfizer/BioNTech,LOM,60-69,557,580,1137,ITC,ITC4,3,Lombardia
 2026-10-23,Pfizer/BioNTech,LOM,70-79,702,655,1357,ITC,ITC4,3,Lombardia
 2026-10-23,Pfizer/BioNTech,LOM,80-89,536,703,1239,ITC,ITC4,3,Lombardia
 2026-10-23,Pfizer/BioNTech,LOM,90+,126,377,503,ITC,ITC4,3,Lombardia
@@ -819,8 +825,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-23,Pfizer/BioNTech,PIE,50-59,29,17,46,ITC,ITC1,1,Piemonte
 2026-10-23,Pfizer/BioNTech,PIE,60-69,43,41,84,ITC,ITC1,1,Piemonte
 2026-10-23,Pfizer/BioNTech,PIE,70-79,99,98,197,ITC,ITC1,1,Piemonte
-2026-10-23,Pfizer/BioNTech,PIE,80-89,54,73,127,ITC,ITC1,1,Piemonte
-2026-10-23,Pfizer/BioNTech,PIE,90+,7,25,32,ITC,ITC1,1,Piemonte
+2026-10-23,Pfizer/BioNTech,PIE,80-89,55,74,129,ITC,ITC1,1,Piemonte
+2026-10-23,Pfizer/BioNTech,PIE,90+,8,27,35,ITC,ITC1,1,Piemonte
 2026-10-23,Pfizer/BioNTech,TOS,12-19,0,1,1,ITI,ITI1,9,Toscana
 2026-10-23,Pfizer/BioNTech,TOS,20-29,1,0,1,ITI,ITI1,9,Toscana
 2026-10-23,Pfizer/BioNTech,TOS,30-39,5,8,13,ITI,ITI1,9,Toscana
@@ -881,7 +887,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-24,Pfizer/BioNTech,LOM,50-59,290,281,571,ITC,ITC4,3,Lombardia
 2026-10-24,Pfizer/BioNTech,LOM,60-69,489,439,928,ITC,ITC4,3,Lombardia
 2026-10-24,Pfizer/BioNTech,LOM,70-79,577,531,1108,ITC,ITC4,3,Lombardia
-2026-10-24,Pfizer/BioNTech,LOM,80-89,455,492,947,ITC,ITC4,3,Lombardia
+2026-10-24,Pfizer/BioNTech,LOM,80-89,456,494,950,ITC,ITC4,3,Lombardia
 2026-10-24,Pfizer/BioNTech,LOM,90+,101,136,237,ITC,ITC4,3,Lombardia
 2026-10-24,Pfizer/BioNTech,PAB,50-59,0,1,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-10-24,Pfizer/BioNTech,PAB,60-69,1,0,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -923,7 +929,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-25,Pfizer/BioNTech,EMR,70-79,20,20,40,ITH,ITH5,8,Emilia-Romagna
 2026-10-25,Pfizer/BioNTech,EMR,80-89,17,19,36,ITH,ITH5,8,Emilia-Romagna
 2026-10-25,Pfizer/BioNTech,EMR,90+,5,15,20,ITH,ITH5,8,Emilia-Romagna
-2026-10-25,Pfizer/BioNTech,FVG,80-89,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-25,Pfizer/BioNTech,FVG,50-59,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-25,Pfizer/BioNTech,FVG,70-79,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-25,Pfizer/BioNTech,FVG,80-89,4,3,7,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-25,Pfizer/BioNTech,FVG,90+,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-25,Pfizer/BioNTech,LOM,12-19,2,7,9,ITC,ITC4,3,Lombardia
 2026-10-25,Pfizer/BioNTech,LOM,20-29,9,12,21,ITC,ITC4,3,Lombardia
@@ -962,19 +970,19 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-26,Pfizer/BioNTech,EMR,20-29,14,12,26,ITH,ITH5,8,Emilia-Romagna
 2026-10-26,Pfizer/BioNTech,EMR,30-39,43,55,98,ITH,ITH5,8,Emilia-Romagna
 2026-10-26,Pfizer/BioNTech,EMR,40-49,52,58,110,ITH,ITH5,8,Emilia-Romagna
-2026-10-26,Pfizer/BioNTech,EMR,50-59,83,108,191,ITH,ITH5,8,Emilia-Romagna
-2026-10-26,Pfizer/BioNTech,EMR,60-69,277,257,534,ITH,ITH5,8,Emilia-Romagna
+2026-10-26,Pfizer/BioNTech,EMR,50-59,83,109,192,ITH,ITH5,8,Emilia-Romagna
+2026-10-26,Pfizer/BioNTech,EMR,60-69,279,257,536,ITH,ITH5,8,Emilia-Romagna
 2026-10-26,Pfizer/BioNTech,EMR,70-79,389,364,753,ITH,ITH5,8,Emilia-Romagna
 2026-10-26,Pfizer/BioNTech,EMR,80-89,316,358,674,ITH,ITH5,8,Emilia-Romagna
 2026-10-26,Pfizer/BioNTech,EMR,90+,87,150,237,ITH,ITH5,8,Emilia-Romagna
-2026-10-26,Pfizer/BioNTech,FVG,20-29,2,6,8,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,30-39,9,15,24,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,40-49,9,16,25,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,50-59,17,22,39,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,60-69,39,35,74,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,70-79,40,48,88,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,80-89,38,40,78,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-26,Pfizer/BioNTech,FVG,90+,10,15,25,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,20-29,2,7,9,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,30-39,11,26,37,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,40-49,10,19,29,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,50-59,18,31,49,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,60-69,43,37,80,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,70-79,40,49,89,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,80-89,38,42,80,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-26,Pfizer/BioNTech,FVG,90+,10,17,27,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-26,Pfizer/BioNTech,LOM,12-19,14,12,26,ITC,ITC4,3,Lombardia
 2026-10-26,Pfizer/BioNTech,LOM,20-29,68,70,138,ITC,ITC4,3,Lombardia
 2026-10-26,Pfizer/BioNTech,LOM,30-39,128,155,283,ITC,ITC4,3,Lombardia
@@ -1039,13 +1047,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-27,Pfizer/BioNTech,ABR,70-79,7,9,16,ITF,ITF1,13,Abruzzo
 2026-10-27,Pfizer/BioNTech,ABR,80-89,4,5,9,ITF,ITF1,13,Abruzzo
 2026-10-27,Pfizer/BioNTech,ABR,90+,2,1,3,ITF,ITF1,13,Abruzzo
-2026-10-27,Pfizer/BioNTech,EMR,12-19,7,4,11,ITH,ITH5,8,Emilia-Romagna
+2026-10-27,Pfizer/BioNTech,EMR,12-19,8,4,12,ITH,ITH5,8,Emilia-Romagna
 2026-10-27,Pfizer/BioNTech,EMR,20-29,37,57,94,ITH,ITH5,8,Emilia-Romagna
 2026-10-27,Pfizer/BioNTech,EMR,30-39,64,91,155,ITH,ITH5,8,Emilia-Romagna
 2026-10-27,Pfizer/BioNTech,EMR,40-49,55,73,128,ITH,ITH5,8,Emilia-Romagna
-2026-10-27,Pfizer/BioNTech,EMR,50-59,137,139,276,ITH,ITH5,8,Emilia-Romagna
-2026-10-27,Pfizer/BioNTech,EMR,60-69,357,369,726,ITH,ITH5,8,Emilia-Romagna
-2026-10-27,Pfizer/BioNTech,EMR,70-79,693,606,1299,ITH,ITH5,8,Emilia-Romagna
+2026-10-27,Pfizer/BioNTech,EMR,50-59,138,139,277,ITH,ITH5,8,Emilia-Romagna
+2026-10-27,Pfizer/BioNTech,EMR,60-69,358,370,728,ITH,ITH5,8,Emilia-Romagna
+2026-10-27,Pfizer/BioNTech,EMR,70-79,694,606,1300,ITH,ITH5,8,Emilia-Romagna
 2026-10-27,Pfizer/BioNTech,EMR,80-89,552,631,1183,ITH,ITH5,8,Emilia-Romagna
 2026-10-27,Pfizer/BioNTech,EMR,90+,154,243,397,ITH,ITH5,8,Emilia-Romagna
 2026-10-27,Pfizer/BioNTech,FVG,20-29,4,27,31,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1061,10 +1069,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-27,Pfizer/BioNTech,LOM,30-39,139,159,298,ITC,ITC4,3,Lombardia
 2026-10-27,Pfizer/BioNTech,LOM,40-49,175,175,350,ITC,ITC4,3,Lombardia
 2026-10-27,Pfizer/BioNTech,LOM,50-59,293,250,543,ITC,ITC4,3,Lombardia
-2026-10-27,Pfizer/BioNTech,LOM,60-69,529,587,1116,ITC,ITC4,3,Lombardia
-2026-10-27,Pfizer/BioNTech,LOM,70-79,856,761,1617,ITC,ITC4,3,Lombardia
-2026-10-27,Pfizer/BioNTech,LOM,80-89,580,789,1369,ITC,ITC4,3,Lombardia
-2026-10-27,Pfizer/BioNTech,LOM,90+,175,398,573,ITC,ITC4,3,Lombardia
+2026-10-27,Pfizer/BioNTech,LOM,60-69,530,587,1117,ITC,ITC4,3,Lombardia
+2026-10-27,Pfizer/BioNTech,LOM,70-79,858,762,1620,ITC,ITC4,3,Lombardia
+2026-10-27,Pfizer/BioNTech,LOM,80-89,580,790,1370,ITC,ITC4,3,Lombardia
+2026-10-27,Pfizer/BioNTech,LOM,90+,176,398,574,ITC,ITC4,3,Lombardia
 2026-10-27,Pfizer/BioNTech,PAB,20-29,1,1,2,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-10-27,Pfizer/BioNTech,PAB,30-39,12,8,20,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-10-27,Pfizer/BioNTech,PAB,40-49,23,16,39,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -1127,10 +1135,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-28,Pfizer/BioNTech,EMR,30-39,58,85,143,ITH,ITH5,8,Emilia-Romagna
 2026-10-28,Pfizer/BioNTech,EMR,40-49,82,85,167,ITH,ITH5,8,Emilia-Romagna
 2026-10-28,Pfizer/BioNTech,EMR,50-59,160,134,294,ITH,ITH5,8,Emilia-Romagna
-2026-10-28,Pfizer/BioNTech,EMR,60-69,429,411,840,ITH,ITH5,8,Emilia-Romagna
-2026-10-28,Pfizer/BioNTech,EMR,70-79,760,666,1426,ITH,ITH5,8,Emilia-Romagna
-2026-10-28,Pfizer/BioNTech,EMR,80-89,588,628,1216,ITH,ITH5,8,Emilia-Romagna
-2026-10-28,Pfizer/BioNTech,EMR,90+,169,244,413,ITH,ITH5,8,Emilia-Romagna
+2026-10-28,Pfizer/BioNTech,EMR,60-69,429,412,841,ITH,ITH5,8,Emilia-Romagna
+2026-10-28,Pfizer/BioNTech,EMR,70-79,761,666,1427,ITH,ITH5,8,Emilia-Romagna
+2026-10-28,Pfizer/BioNTech,EMR,80-89,589,628,1217,ITH,ITH5,8,Emilia-Romagna
+2026-10-28,Pfizer/BioNTech,EMR,90+,170,247,417,ITH,ITH5,8,Emilia-Romagna
 2026-10-28,Pfizer/BioNTech,FVG,20-29,6,11,17,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-28,Pfizer/BioNTech,FVG,30-39,10,8,18,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-28,Pfizer/BioNTech,FVG,40-49,8,9,17,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1161,10 +1169,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-28,Pfizer/BioNTech,PIE,30-39,18,16,34,ITC,ITC1,1,Piemonte
 2026-10-28,Pfizer/BioNTech,PIE,40-49,23,16,39,ITC,ITC1,1,Piemonte
 2026-10-28,Pfizer/BioNTech,PIE,50-59,31,48,79,ITC,ITC1,1,Piemonte
-2026-10-28,Pfizer/BioNTech,PIE,60-69,73,78,151,ITC,ITC1,1,Piemonte
-2026-10-28,Pfizer/BioNTech,PIE,70-79,116,116,232,ITC,ITC1,1,Piemonte
-2026-10-28,Pfizer/BioNTech,PIE,80-89,104,171,275,ITC,ITC1,1,Piemonte
-2026-10-28,Pfizer/BioNTech,PIE,90+,18,90,108,ITC,ITC1,1,Piemonte
+2026-10-28,Pfizer/BioNTech,PIE,60-69,74,78,152,ITC,ITC1,1,Piemonte
+2026-10-28,Pfizer/BioNTech,PIE,70-79,117,118,235,ITC,ITC1,1,Piemonte
+2026-10-28,Pfizer/BioNTech,PIE,80-89,105,172,277,ITC,ITC1,1,Piemonte
+2026-10-28,Pfizer/BioNTech,PIE,90+,18,94,112,ITC,ITC1,1,Piemonte
 2026-10-28,Pfizer/BioNTech,SIC,60-69,0,1,1,ITG,ITG1,19,Sicilia
 2026-10-28,Pfizer/BioNTech,TOS,12-19,2,2,4,ITI,ITI1,9,Toscana
 2026-10-28,Pfizer/BioNTech,TOS,20-29,2,7,9,ITI,ITI1,9,Toscana
@@ -1184,7 +1192,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-28,Pfizer/BioNTech,UMB,80-89,37,46,83,ITI,ITI2,10,Umbria
 2026-10-28,Pfizer/BioNTech,UMB,90+,10,5,15,ITI,ITI2,10,Umbria
 2026-10-28,Pfizer/BioNTech,VDA,60-69,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
-2026-10-28,Pfizer/BioNTech,VDA,70-79,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-10-28,Pfizer/BioNTech,VDA,70-79,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-10-28,Pfizer/BioNTech,VDA,80-89,4,3,7,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-10-28,Pfizer/BioNTech,VDA,90+,2,2,4,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-10-28,Pfizer/BioNTech,VEN,12-19,0,2,2,ITH,ITH3,5,Veneto
@@ -1211,10 +1219,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-29,Pfizer/BioNTech,EMR,30-39,61,88,149,ITH,ITH5,8,Emilia-Romagna
 2026-10-29,Pfizer/BioNTech,EMR,40-49,100,82,182,ITH,ITH5,8,Emilia-Romagna
 2026-10-29,Pfizer/BioNTech,EMR,50-59,184,158,342,ITH,ITH5,8,Emilia-Romagna
-2026-10-29,Pfizer/BioNTech,EMR,60-69,473,445,918,ITH,ITH5,8,Emilia-Romagna
-2026-10-29,Pfizer/BioNTech,EMR,70-79,743,650,1393,ITH,ITH5,8,Emilia-Romagna
-2026-10-29,Pfizer/BioNTech,EMR,80-89,613,664,1277,ITH,ITH5,8,Emilia-Romagna
-2026-10-29,Pfizer/BioNTech,EMR,90+,167,283,450,ITH,ITH5,8,Emilia-Romagna
+2026-10-29,Pfizer/BioNTech,EMR,60-69,475,445,920,ITH,ITH5,8,Emilia-Romagna
+2026-10-29,Pfizer/BioNTech,EMR,70-79,743,651,1394,ITH,ITH5,8,Emilia-Romagna
+2026-10-29,Pfizer/BioNTech,EMR,80-89,614,664,1278,ITH,ITH5,8,Emilia-Romagna
+2026-10-29,Pfizer/BioNTech,EMR,90+,168,284,452,ITH,ITH5,8,Emilia-Romagna
 2026-10-29,Pfizer/BioNTech,FVG,20-29,6,18,24,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-29,Pfizer/BioNTech,FVG,30-39,12,22,34,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-29,Pfizer/BioNTech,FVG,40-49,9,19,28,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1247,8 +1255,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-29,Pfizer/BioNTech,PIE,50-59,41,42,83,ITC,ITC1,1,Piemonte
 2026-10-29,Pfizer/BioNTech,PIE,60-69,94,88,182,ITC,ITC1,1,Piemonte
 2026-10-29,Pfizer/BioNTech,PIE,70-79,145,139,284,ITC,ITC1,1,Piemonte
-2026-10-29,Pfizer/BioNTech,PIE,80-89,129,184,313,ITC,ITC1,1,Piemonte
-2026-10-29,Pfizer/BioNTech,PIE,90+,46,121,167,ITC,ITC1,1,Piemonte
+2026-10-29,Pfizer/BioNTech,PIE,80-89,130,186,316,ITC,ITC1,1,Piemonte
+2026-10-29,Pfizer/BioNTech,PIE,90+,46,126,172,ITC,ITC1,1,Piemonte
 2026-10-29,Pfizer/BioNTech,TOS,12-19,2,0,2,ITI,ITI1,9,Toscana
 2026-10-29,Pfizer/BioNTech,TOS,20-29,6,5,11,ITI,ITI1,9,Toscana
 2026-10-29,Pfizer/BioNTech,TOS,30-39,10,14,24,ITI,ITI1,9,Toscana
@@ -1290,10 +1298,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-30,Pfizer/BioNTech,EMR,30-39,69,75,144,ITH,ITH5,8,Emilia-Romagna
 2026-10-30,Pfizer/BioNTech,EMR,40-49,56,86,142,ITH,ITH5,8,Emilia-Romagna
 2026-10-30,Pfizer/BioNTech,EMR,50-59,147,162,309,ITH,ITH5,8,Emilia-Romagna
-2026-10-30,Pfizer/BioNTech,EMR,60-69,398,418,816,ITH,ITH5,8,Emilia-Romagna
-2026-10-30,Pfizer/BioNTech,EMR,70-79,633,546,1179,ITH,ITH5,8,Emilia-Romagna
+2026-10-30,Pfizer/BioNTech,EMR,60-69,399,420,819,ITH,ITH5,8,Emilia-Romagna
+2026-10-30,Pfizer/BioNTech,EMR,70-79,635,547,1182,ITH,ITH5,8,Emilia-Romagna
 2026-10-30,Pfizer/BioNTech,EMR,80-89,480,568,1048,ITH,ITH5,8,Emilia-Romagna
-2026-10-30,Pfizer/BioNTech,EMR,90+,118,208,326,ITH,ITH5,8,Emilia-Romagna
+2026-10-30,Pfizer/BioNTech,EMR,90+,118,209,327,ITH,ITH5,8,Emilia-Romagna
 2026-10-30,Pfizer/BioNTech,FVG,12-19,3,1,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-30,Pfizer/BioNTech,FVG,20-29,4,6,10,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-30,Pfizer/BioNTech,FVG,30-39,8,16,24,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1308,7 +1316,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-30,Pfizer/BioNTech,LOM,30-39,124,151,275,ITC,ITC4,3,Lombardia
 2026-10-30,Pfizer/BioNTech,LOM,40-49,168,168,336,ITC,ITC4,3,Lombardia
 2026-10-30,Pfizer/BioNTech,LOM,50-59,266,284,550,ITC,ITC4,3,Lombardia
-2026-10-30,Pfizer/BioNTech,LOM,60-69,502,505,1007,ITC,ITC4,3,Lombardia
+2026-10-30,Pfizer/BioNTech,LOM,60-69,503,506,1009,ITC,ITC4,3,Lombardia
 2026-10-30,Pfizer/BioNTech,LOM,70-79,657,567,1224,ITC,ITC4,3,Lombardia
 2026-10-30,Pfizer/BioNTech,LOM,80-89,451,625,1076,ITC,ITC4,3,Lombardia
 2026-10-30,Pfizer/BioNTech,LOM,90+,135,309,444,ITC,ITC4,3,Lombardia
@@ -1327,8 +1335,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-30,Pfizer/BioNTech,PIE,50-59,36,40,76,ITC,ITC1,1,Piemonte
 2026-10-30,Pfizer/BioNTech,PIE,60-69,91,81,172,ITC,ITC1,1,Piemonte
 2026-10-30,Pfizer/BioNTech,PIE,70-79,152,140,292,ITC,ITC1,1,Piemonte
-2026-10-30,Pfizer/BioNTech,PIE,80-89,104,131,235,ITC,ITC1,1,Piemonte
-2026-10-30,Pfizer/BioNTech,PIE,90+,34,64,98,ITC,ITC1,1,Piemonte
+2026-10-30,Pfizer/BioNTech,PIE,80-89,104,132,236,ITC,ITC1,1,Piemonte
+2026-10-30,Pfizer/BioNTech,PIE,90+,34,65,99,ITC,ITC1,1,Piemonte
 2026-10-30,Pfizer/BioNTech,TOS,12-19,3,2,5,ITI,ITI1,9,Toscana
 2026-10-30,Pfizer/BioNTech,TOS,20-29,8,4,12,ITI,ITI1,9,Toscana
 2026-10-30,Pfizer/BioNTech,TOS,30-39,12,13,25,ITI,ITI1,9,Toscana
@@ -1372,7 +1380,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-31,Pfizer/BioNTech,EMR,12-19,2,0,2,ITH,ITH5,8,Emilia-Romagna
 2026-10-31,Pfizer/BioNTech,EMR,20-29,4,1,5,ITH,ITH5,8,Emilia-Romagna
 2026-10-31,Pfizer/BioNTech,EMR,30-39,11,13,24,ITH,ITH5,8,Emilia-Romagna
-2026-10-31,Pfizer/BioNTech,EMR,40-49,24,23,47,ITH,ITH5,8,Emilia-Romagna
+2026-10-31,Pfizer/BioNTech,EMR,40-49,24,24,48,ITH,ITH5,8,Emilia-Romagna
 2026-10-31,Pfizer/BioNTech,EMR,50-59,43,30,73,ITH,ITH5,8,Emilia-Romagna
 2026-10-31,Pfizer/BioNTech,EMR,60-69,117,118,235,ITH,ITH5,8,Emilia-Romagna
 2026-10-31,Pfizer/BioNTech,EMR,70-79,191,183,374,ITH,ITH5,8,Emilia-Romagna
@@ -1380,12 +1388,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-10-31,Pfizer/BioNTech,EMR,90+,32,58,90,ITH,ITH5,8,Emilia-Romagna
 2026-10-31,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-31,Pfizer/BioNTech,FVG,20-29,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-31,Pfizer/BioNTech,FVG,30-39,2,6,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-31,Pfizer/BioNTech,FVG,30-39,2,7,9,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-31,Pfizer/BioNTech,FVG,40-49,7,7,14,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-31,Pfizer/BioNTech,FVG,50-59,14,15,29,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-31,Pfizer/BioNTech,FVG,50-59,15,15,30,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-31,Pfizer/BioNTech,FVG,60-69,25,28,53,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-31,Pfizer/BioNTech,FVG,70-79,32,22,54,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-10-31,Pfizer/BioNTech,FVG,80-89,22,26,48,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-31,Pfizer/BioNTech,FVG,70-79,35,26,61,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-10-31,Pfizer/BioNTech,FVG,80-89,23,28,51,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-31,Pfizer/BioNTech,FVG,90+,1,9,10,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-10-31,Pfizer/BioNTech,LOM,12-19,9,12,21,ITC,ITC4,3,Lombardia
 2026-10-31,Pfizer/BioNTech,LOM,20-29,40,52,92,ITC,ITC4,3,Lombardia
@@ -1493,7 +1501,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-02,Pfizer/BioNTech,EMR,30-39,37,46,83,ITH,ITH5,8,Emilia-Romagna
 2026-11-02,Pfizer/BioNTech,EMR,40-49,54,44,98,ITH,ITH5,8,Emilia-Romagna
 2026-11-02,Pfizer/BioNTech,EMR,50-59,102,105,207,ITH,ITH5,8,Emilia-Romagna
-2026-11-02,Pfizer/BioNTech,EMR,60-69,239,256,495,ITH,ITH5,8,Emilia-Romagna
+2026-11-02,Pfizer/BioNTech,EMR,60-69,239,257,496,ITH,ITH5,8,Emilia-Romagna
 2026-11-02,Pfizer/BioNTech,EMR,70-79,358,367,725,ITH,ITH5,8,Emilia-Romagna
 2026-11-02,Pfizer/BioNTech,EMR,80-89,319,324,643,ITH,ITH5,8,Emilia-Romagna
 2026-11-02,Pfizer/BioNTech,EMR,90+,73,141,214,ITH,ITH5,8,Emilia-Romagna
@@ -1527,10 +1535,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-02,Pfizer/BioNTech,PIE,30-39,20,34,54,ITC,ITC1,1,Piemonte
 2026-11-02,Pfizer/BioNTech,PIE,40-49,18,26,44,ITC,ITC1,1,Piemonte
 2026-11-02,Pfizer/BioNTech,PIE,50-59,27,40,67,ITC,ITC1,1,Piemonte
-2026-11-02,Pfizer/BioNTech,PIE,60-69,79,77,156,ITC,ITC1,1,Piemonte
-2026-11-02,Pfizer/BioNTech,PIE,70-79,93,84,177,ITC,ITC1,1,Piemonte
-2026-11-02,Pfizer/BioNTech,PIE,80-89,84,97,181,ITC,ITC1,1,Piemonte
-2026-11-02,Pfizer/BioNTech,PIE,90+,25,66,91,ITC,ITC1,1,Piemonte
+2026-11-02,Pfizer/BioNTech,PIE,60-69,79,78,157,ITC,ITC1,1,Piemonte
+2026-11-02,Pfizer/BioNTech,PIE,70-79,94,85,179,ITC,ITC1,1,Piemonte
+2026-11-02,Pfizer/BioNTech,PIE,80-89,85,100,185,ITC,ITC1,1,Piemonte
+2026-11-02,Pfizer/BioNTech,PIE,90+,26,66,92,ITC,ITC1,1,Piemonte
 2026-11-02,Pfizer/BioNTech,SIC,50-59,0,1,1,ITG,ITG1,19,Sicilia
 2026-11-02,Pfizer/BioNTech,TOS,20-29,2,4,6,ITI,ITI1,9,Toscana
 2026-11-02,Pfizer/BioNTech,TOS,30-39,12,10,22,ITI,ITI1,9,Toscana
@@ -1571,10 +1579,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-03,Pfizer/BioNTech,EMR,20-29,20,46,66,ITH,ITH5,8,Emilia-Romagna
 2026-11-03,Pfizer/BioNTech,EMR,30-39,67,81,148,ITH,ITH5,8,Emilia-Romagna
 2026-11-03,Pfizer/BioNTech,EMR,40-49,68,94,162,ITH,ITH5,8,Emilia-Romagna
-2026-11-03,Pfizer/BioNTech,EMR,50-59,144,155,299,ITH,ITH5,8,Emilia-Romagna
-2026-11-03,Pfizer/BioNTech,EMR,60-69,425,401,826,ITH,ITH5,8,Emilia-Romagna
-2026-11-03,Pfizer/BioNTech,EMR,70-79,730,689,1419,ITH,ITH5,8,Emilia-Romagna
-2026-11-03,Pfizer/BioNTech,EMR,80-89,546,653,1199,ITH,ITH5,8,Emilia-Romagna
+2026-11-03,Pfizer/BioNTech,EMR,50-59,144,157,301,ITH,ITH5,8,Emilia-Romagna
+2026-11-03,Pfizer/BioNTech,EMR,60-69,426,401,827,ITH,ITH5,8,Emilia-Romagna
+2026-11-03,Pfizer/BioNTech,EMR,70-79,730,690,1420,ITH,ITH5,8,Emilia-Romagna
+2026-11-03,Pfizer/BioNTech,EMR,80-89,547,656,1203,ITH,ITH5,8,Emilia-Romagna
 2026-11-03,Pfizer/BioNTech,EMR,90+,157,276,433,ITH,ITH5,8,Emilia-Romagna
 2026-11-03,Pfizer/BioNTech,FVG,12-19,1,3,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-03,Pfizer/BioNTech,FVG,20-29,3,1,4,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1610,7 +1618,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-03,Pfizer/BioNTech,PIE,50-59,39,46,85,ITC,ITC1,1,Piemonte
 2026-11-03,Pfizer/BioNTech,PIE,60-69,137,124,261,ITC,ITC1,1,Piemonte
 2026-11-03,Pfizer/BioNTech,PIE,70-79,211,160,371,ITC,ITC1,1,Piemonte
-2026-11-03,Pfizer/BioNTech,PIE,80-89,119,186,305,ITC,ITC1,1,Piemonte
+2026-11-03,Pfizer/BioNTech,PIE,80-89,120,186,306,ITC,ITC1,1,Piemonte
 2026-11-03,Pfizer/BioNTech,PIE,90+,53,111,164,ITC,ITC1,1,Piemonte
 2026-11-03,Pfizer/BioNTech,PUG,40-49,0,1,1,ITF,ITF4,16,Puglia
 2026-11-03,Pfizer/BioNTech,PUG,50-59,0,1,1,ITF,ITF4,16,Puglia
@@ -1668,8 +1676,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-04,Pfizer/BioNTech,EMR,30-39,59,77,136,ITH,ITH5,8,Emilia-Romagna
 2026-11-04,Pfizer/BioNTech,EMR,40-49,58,78,136,ITH,ITH5,8,Emilia-Romagna
 2026-11-04,Pfizer/BioNTech,EMR,50-59,144,178,322,ITH,ITH5,8,Emilia-Romagna
-2026-11-04,Pfizer/BioNTech,EMR,60-69,460,459,919,ITH,ITH5,8,Emilia-Romagna
-2026-11-04,Pfizer/BioNTech,EMR,70-79,748,686,1434,ITH,ITH5,8,Emilia-Romagna
+2026-11-04,Pfizer/BioNTech,EMR,60-69,461,460,921,ITH,ITH5,8,Emilia-Romagna
+2026-11-04,Pfizer/BioNTech,EMR,70-79,748,687,1435,ITH,ITH5,8,Emilia-Romagna
 2026-11-04,Pfizer/BioNTech,EMR,80-89,629,708,1337,ITH,ITH5,8,Emilia-Romagna
 2026-11-04,Pfizer/BioNTech,EMR,90+,149,302,451,ITH,ITH5,8,Emilia-Romagna
 2026-11-04,Pfizer/BioNTech,FVG,20-29,5,14,19,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1682,13 +1690,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-04,Pfizer/BioNTech,FVG,90+,17,90,107,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-04,Pfizer/BioNTech,LOM,12-19,6,9,15,ITC,ITC4,3,Lombardia
 2026-11-04,Pfizer/BioNTech,LOM,20-29,39,52,91,ITC,ITC4,3,Lombardia
-2026-11-04,Pfizer/BioNTech,LOM,30-39,88,117,205,ITC,ITC4,3,Lombardia
-2026-11-04,Pfizer/BioNTech,LOM,40-49,147,143,290,ITC,ITC4,3,Lombardia
-2026-11-04,Pfizer/BioNTech,LOM,50-59,207,226,433,ITC,ITC4,3,Lombardia
-2026-11-04,Pfizer/BioNTech,LOM,60-69,445,415,860,ITC,ITC4,3,Lombardia
+2026-11-04,Pfizer/BioNTech,LOM,30-39,88,118,206,ITC,ITC4,3,Lombardia
+2026-11-04,Pfizer/BioNTech,LOM,40-49,148,143,291,ITC,ITC4,3,Lombardia
+2026-11-04,Pfizer/BioNTech,LOM,50-59,207,227,434,ITC,ITC4,3,Lombardia
+2026-11-04,Pfizer/BioNTech,LOM,60-69,445,418,863,ITC,ITC4,3,Lombardia
 2026-11-04,Pfizer/BioNTech,LOM,70-79,591,559,1150,ITC,ITC4,3,Lombardia
 2026-11-04,Pfizer/BioNTech,LOM,80-89,481,676,1157,ITC,ITC4,3,Lombardia
-2026-11-04,Pfizer/BioNTech,LOM,90+,139,363,502,ITC,ITC4,3,Lombardia
+2026-11-04,Pfizer/BioNTech,LOM,90+,140,363,503,ITC,ITC4,3,Lombardia
 2026-11-04,Pfizer/BioNTech,PAB,20-29,0,1,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-04,Pfizer/BioNTech,PAB,30-39,2,4,6,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-04,Pfizer/BioNTech,PAB,40-49,4,2,6,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -1754,12 +1762,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-05,Pfizer/BioNTech,CAM,90+,0,1,1,ITF,ITF3,15,Campania
 2026-11-05,Pfizer/BioNTech,EMR,12-19,4,2,6,ITH,ITH5,8,Emilia-Romagna
 2026-11-05,Pfizer/BioNTech,EMR,20-29,23,47,70,ITH,ITH5,8,Emilia-Romagna
-2026-11-05,Pfizer/BioNTech,EMR,30-39,65,75,140,ITH,ITH5,8,Emilia-Romagna
-2026-11-05,Pfizer/BioNTech,EMR,40-49,96,96,192,ITH,ITH5,8,Emilia-Romagna
+2026-11-05,Pfizer/BioNTech,EMR,30-39,65,76,141,ITH,ITH5,8,Emilia-Romagna
+2026-11-05,Pfizer/BioNTech,EMR,40-49,96,97,193,ITH,ITH5,8,Emilia-Romagna
 2026-11-05,Pfizer/BioNTech,EMR,50-59,190,207,397,ITH,ITH5,8,Emilia-Romagna
-2026-11-05,Pfizer/BioNTech,EMR,60-69,468,446,914,ITH,ITH5,8,Emilia-Romagna
-2026-11-05,Pfizer/BioNTech,EMR,70-79,804,746,1550,ITH,ITH5,8,Emilia-Romagna
-2026-11-05,Pfizer/BioNTech,EMR,80-89,599,662,1261,ITH,ITH5,8,Emilia-Romagna
+2026-11-05,Pfizer/BioNTech,EMR,60-69,469,446,915,ITH,ITH5,8,Emilia-Romagna
+2026-11-05,Pfizer/BioNTech,EMR,70-79,805,748,1553,ITH,ITH5,8,Emilia-Romagna
+2026-11-05,Pfizer/BioNTech,EMR,80-89,601,665,1266,ITH,ITH5,8,Emilia-Romagna
 2026-11-05,Pfizer/BioNTech,EMR,90+,137,297,434,ITH,ITH5,8,Emilia-Romagna
 2026-11-05,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-05,Pfizer/BioNTech,FVG,20-29,6,7,13,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -1793,9 +1801,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-05,Pfizer/BioNTech,PIE,40-49,27,41,68,ITC,ITC1,1,Piemonte
 2026-11-05,Pfizer/BioNTech,PIE,50-59,68,59,127,ITC,ITC1,1,Piemonte
 2026-11-05,Pfizer/BioNTech,PIE,60-69,156,204,360,ITC,ITC1,1,Piemonte
-2026-11-05,Pfizer/BioNTech,PIE,70-79,330,260,590,ITC,ITC1,1,Piemonte
-2026-11-05,Pfizer/BioNTech,PIE,80-89,230,278,508,ITC,ITC1,1,Piemonte
-2026-11-05,Pfizer/BioNTech,PIE,90+,44,174,218,ITC,ITC1,1,Piemonte
+2026-11-05,Pfizer/BioNTech,PIE,70-79,330,261,591,ITC,ITC1,1,Piemonte
+2026-11-05,Pfizer/BioNTech,PIE,80-89,231,279,510,ITC,ITC1,1,Piemonte
+2026-11-05,Pfizer/BioNTech,PIE,90+,44,176,220,ITC,ITC1,1,Piemonte
 2026-11-05,Pfizer/BioNTech,PUG,40-49,0,1,1,ITF,ITF4,16,Puglia
 2026-11-05,Pfizer/BioNTech,PUG,50-59,6,3,9,ITF,ITF4,16,Puglia
 2026-11-05,Pfizer/BioNTech,PUG,60-69,13,6,19,ITF,ITF4,16,Puglia
@@ -1843,21 +1851,21 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-06,Pfizer/BioNTech,ABR,90+,1,3,4,ITF,ITF1,13,Abruzzo
 2026-11-06,Pfizer/BioNTech,EMR,12-19,5,7,12,ITH,ITH5,8,Emilia-Romagna
 2026-11-06,Pfizer/BioNTech,EMR,20-29,21,43,64,ITH,ITH5,8,Emilia-Romagna
-2026-11-06,Pfizer/BioNTech,EMR,30-39,58,80,138,ITH,ITH5,8,Emilia-Romagna
+2026-11-06,Pfizer/BioNTech,EMR,30-39,58,81,139,ITH,ITH5,8,Emilia-Romagna
 2026-11-06,Pfizer/BioNTech,EMR,40-49,79,79,158,ITH,ITH5,8,Emilia-Romagna
-2026-11-06,Pfizer/BioNTech,EMR,50-59,150,161,311,ITH,ITH5,8,Emilia-Romagna
-2026-11-06,Pfizer/BioNTech,EMR,60-69,403,399,802,ITH,ITH5,8,Emilia-Romagna
-2026-11-06,Pfizer/BioNTech,EMR,70-79,644,613,1257,ITH,ITH5,8,Emilia-Romagna
-2026-11-06,Pfizer/BioNTech,EMR,80-89,566,608,1174,ITH,ITH5,8,Emilia-Romagna
-2026-11-06,Pfizer/BioNTech,EMR,90+,146,243,389,ITH,ITH5,8,Emilia-Romagna
+2026-11-06,Pfizer/BioNTech,EMR,50-59,151,161,312,ITH,ITH5,8,Emilia-Romagna
+2026-11-06,Pfizer/BioNTech,EMR,60-69,403,400,803,ITH,ITH5,8,Emilia-Romagna
+2026-11-06,Pfizer/BioNTech,EMR,70-79,644,614,1258,ITH,ITH5,8,Emilia-Romagna
+2026-11-06,Pfizer/BioNTech,EMR,80-89,568,608,1176,ITH,ITH5,8,Emilia-Romagna
+2026-11-06,Pfizer/BioNTech,EMR,90+,146,244,390,ITH,ITH5,8,Emilia-Romagna
 2026-11-06,Pfizer/BioNTech,FVG,12-19,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,FVG,20-29,4,11,15,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,FVG,30-39,17,16,33,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,FVG,40-49,19,23,42,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,FVG,50-59,35,44,79,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-11-06,Pfizer/BioNTech,FVG,60-69,77,70,147,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-11-06,Pfizer/BioNTech,FVG,60-69,77,71,148,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,FVG,70-79,107,91,198,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-11-06,Pfizer/BioNTech,FVG,80-89,78,98,176,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-11-06,Pfizer/BioNTech,FVG,80-89,79,98,177,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,FVG,90+,24,74,98,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-06,Pfizer/BioNTech,LOM,12-19,9,14,23,ITC,ITC4,3,Lombardia
 2026-11-06,Pfizer/BioNTech,LOM,20-29,54,80,134,ITC,ITC4,3,Lombardia
@@ -1865,7 +1873,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-06,Pfizer/BioNTech,LOM,40-49,135,132,267,ITC,ITC4,3,Lombardia
 2026-11-06,Pfizer/BioNTech,LOM,50-59,217,217,434,ITC,ITC4,3,Lombardia
 2026-11-06,Pfizer/BioNTech,LOM,60-69,394,436,830,ITC,ITC4,3,Lombardia
-2026-11-06,Pfizer/BioNTech,LOM,70-79,524,507,1031,ITC,ITC4,3,Lombardia
+2026-11-06,Pfizer/BioNTech,LOM,70-79,525,507,1032,ITC,ITC4,3,Lombardia
 2026-11-06,Pfizer/BioNTech,LOM,80-89,397,611,1008,ITC,ITC4,3,Lombardia
 2026-11-06,Pfizer/BioNTech,LOM,90+,93,310,403,ITC,ITC4,3,Lombardia
 2026-11-06,Pfizer/BioNTech,PAB,20-29,1,5,6,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -1918,7 +1926,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-06,Pfizer/BioNTech,VEN,12-19,2,1,3,ITH,ITH3,5,Veneto
 2026-11-06,Pfizer/BioNTech,VEN,20-29,8,10,18,ITH,ITH3,5,Veneto
 2026-11-06,Pfizer/BioNTech,VEN,30-39,22,47,69,ITH,ITH3,5,Veneto
-2026-11-06,Pfizer/BioNTech,VEN,40-49,21,20,41,ITH,ITH3,5,Veneto
+2026-11-06,Pfizer/BioNTech,VEN,40-49,21,21,42,ITH,ITH3,5,Veneto
 2026-11-06,Pfizer/BioNTech,VEN,50-59,22,33,55,ITH,ITH3,5,Veneto
 2026-11-06,Pfizer/BioNTech,VEN,60-69,45,42,87,ITH,ITH3,5,Veneto
 2026-11-06,Pfizer/BioNTech,VEN,70-79,33,37,70,ITH,ITH3,5,Veneto
@@ -1944,7 +1952,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-07,Pfizer/BioNTech,EMR,30-39,16,20,36,ITH,ITH5,8,Emilia-Romagna
 2026-11-07,Pfizer/BioNTech,EMR,40-49,34,31,65,ITH,ITH5,8,Emilia-Romagna
 2026-11-07,Pfizer/BioNTech,EMR,50-59,71,74,145,ITH,ITH5,8,Emilia-Romagna
-2026-11-07,Pfizer/BioNTech,EMR,60-69,174,191,365,ITH,ITH5,8,Emilia-Romagna
+2026-11-07,Pfizer/BioNTech,EMR,60-69,174,192,366,ITH,ITH5,8,Emilia-Romagna
 2026-11-07,Pfizer/BioNTech,EMR,70-79,332,307,639,ITH,ITH5,8,Emilia-Romagna
 2026-11-07,Pfizer/BioNTech,EMR,80-89,246,247,493,ITH,ITH5,8,Emilia-Romagna
 2026-11-07,Pfizer/BioNTech,EMR,90+,58,72,130,ITH,ITH5,8,Emilia-Romagna
@@ -2062,11 +2070,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-09,Pfizer/BioNTech,EMR,12-19,1,2,3,ITH,ITH5,8,Emilia-Romagna
 2026-11-09,Pfizer/BioNTech,EMR,20-29,15,23,38,ITH,ITH5,8,Emilia-Romagna
 2026-11-09,Pfizer/BioNTech,EMR,30-39,28,42,70,ITH,ITH5,8,Emilia-Romagna
-2026-11-09,Pfizer/BioNTech,EMR,40-49,59,54,113,ITH,ITH5,8,Emilia-Romagna
-2026-11-09,Pfizer/BioNTech,EMR,50-59,94,96,190,ITH,ITH5,8,Emilia-Romagna
-2026-11-09,Pfizer/BioNTech,EMR,60-69,268,274,542,ITH,ITH5,8,Emilia-Romagna
-2026-11-09,Pfizer/BioNTech,EMR,70-79,455,425,880,ITH,ITH5,8,Emilia-Romagna
-2026-11-09,Pfizer/BioNTech,EMR,80-89,338,384,722,ITH,ITH5,8,Emilia-Romagna
+2026-11-09,Pfizer/BioNTech,EMR,40-49,59,55,114,ITH,ITH5,8,Emilia-Romagna
+2026-11-09,Pfizer/BioNTech,EMR,50-59,95,96,191,ITH,ITH5,8,Emilia-Romagna
+2026-11-09,Pfizer/BioNTech,EMR,60-69,269,274,543,ITH,ITH5,8,Emilia-Romagna
+2026-11-09,Pfizer/BioNTech,EMR,70-79,456,425,881,ITH,ITH5,8,Emilia-Romagna
+2026-11-09,Pfizer/BioNTech,EMR,80-89,339,385,724,ITH,ITH5,8,Emilia-Romagna
 2026-11-09,Pfizer/BioNTech,EMR,90+,94,216,310,ITH,ITH5,8,Emilia-Romagna
 2026-11-09,Pfizer/BioNTech,FVG,20-29,8,13,21,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-09,Pfizer/BioNTech,FVG,30-39,10,24,34,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2152,11 +2160,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-10,Pfizer/BioNTech,EMR,12-19,5,4,9,ITH,ITH5,8,Emilia-Romagna
 2026-11-10,Pfizer/BioNTech,EMR,20-29,26,58,84,ITH,ITH5,8,Emilia-Romagna
 2026-11-10,Pfizer/BioNTech,EMR,30-39,60,62,122,ITH,ITH5,8,Emilia-Romagna
-2026-11-10,Pfizer/BioNTech,EMR,40-49,79,94,173,ITH,ITH5,8,Emilia-Romagna
+2026-11-10,Pfizer/BioNTech,EMR,40-49,79,95,174,ITH,ITH5,8,Emilia-Romagna
 2026-11-10,Pfizer/BioNTech,EMR,50-59,138,161,299,ITH,ITH5,8,Emilia-Romagna
-2026-11-10,Pfizer/BioNTech,EMR,60-69,403,396,799,ITH,ITH5,8,Emilia-Romagna
-2026-11-10,Pfizer/BioNTech,EMR,70-79,628,595,1223,ITH,ITH5,8,Emilia-Romagna
-2026-11-10,Pfizer/BioNTech,EMR,80-89,475,486,961,ITH,ITH5,8,Emilia-Romagna
+2026-11-10,Pfizer/BioNTech,EMR,60-69,405,396,801,ITH,ITH5,8,Emilia-Romagna
+2026-11-10,Pfizer/BioNTech,EMR,70-79,629,597,1226,ITH,ITH5,8,Emilia-Romagna
+2026-11-10,Pfizer/BioNTech,EMR,80-89,477,486,963,ITH,ITH5,8,Emilia-Romagna
 2026-11-10,Pfizer/BioNTech,EMR,90+,123,260,383,ITH,ITH5,8,Emilia-Romagna
 2026-11-10,Pfizer/BioNTech,FVG,12-19,2,1,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-10,Pfizer/BioNTech,FVG,20-29,7,19,26,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2172,10 +2180,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-10,Pfizer/BioNTech,LOM,30-39,74,86,160,ITC,ITC4,3,Lombardia
 2026-11-10,Pfizer/BioNTech,LOM,40-49,90,101,191,ITC,ITC4,3,Lombardia
 2026-11-10,Pfizer/BioNTech,LOM,50-59,157,179,336,ITC,ITC4,3,Lombardia
-2026-11-10,Pfizer/BioNTech,LOM,60-69,355,356,711,ITC,ITC4,3,Lombardia
+2026-11-10,Pfizer/BioNTech,LOM,60-69,357,357,714,ITC,ITC4,3,Lombardia
 2026-11-10,Pfizer/BioNTech,LOM,70-79,496,488,984,ITC,ITC4,3,Lombardia
-2026-11-10,Pfizer/BioNTech,LOM,80-89,367,551,918,ITC,ITC4,3,Lombardia
-2026-11-10,Pfizer/BioNTech,LOM,90+,97,371,468,ITC,ITC4,3,Lombardia
+2026-11-10,Pfizer/BioNTech,LOM,80-89,367,553,920,ITC,ITC4,3,Lombardia
+2026-11-10,Pfizer/BioNTech,LOM,90+,97,375,472,ITC,ITC4,3,Lombardia
 2026-11-10,Pfizer/BioNTech,PAB,20-29,5,3,8,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-10,Pfizer/BioNTech,PAB,30-39,7,12,19,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-10,Pfizer/BioNTech,PAB,40-49,7,7,14,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -2186,12 +2194,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-10,Pfizer/BioNTech,PAB,90+,6,35,41,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-10,Pfizer/BioNTech,PIE,12-19,2,0,2,ITC,ITC1,1,Piemonte
 2026-11-10,Pfizer/BioNTech,PIE,20-29,12,13,25,ITC,ITC1,1,Piemonte
-2026-11-10,Pfizer/BioNTech,PIE,30-39,28,31,59,ITC,ITC1,1,Piemonte
-2026-11-10,Pfizer/BioNTech,PIE,40-49,28,38,66,ITC,ITC1,1,Piemonte
+2026-11-10,Pfizer/BioNTech,PIE,30-39,29,31,60,ITC,ITC1,1,Piemonte
+2026-11-10,Pfizer/BioNTech,PIE,40-49,28,40,68,ITC,ITC1,1,Piemonte
 2026-11-10,Pfizer/BioNTech,PIE,50-59,73,67,140,ITC,ITC1,1,Piemonte
-2026-11-10,Pfizer/BioNTech,PIE,60-69,166,186,352,ITC,ITC1,1,Piemonte
+2026-11-10,Pfizer/BioNTech,PIE,60-69,167,187,354,ITC,ITC1,1,Piemonte
 2026-11-10,Pfizer/BioNTech,PIE,70-79,264,212,476,ITC,ITC1,1,Piemonte
-2026-11-10,Pfizer/BioNTech,PIE,80-89,156,210,366,ITC,ITC1,1,Piemonte
+2026-11-10,Pfizer/BioNTech,PIE,80-89,156,211,367,ITC,ITC1,1,Piemonte
 2026-11-10,Pfizer/BioNTech,PIE,90+,45,121,166,ITC,ITC1,1,Piemonte
 2026-11-10,Pfizer/BioNTech,PUG,12-19,0,1,1,ITF,ITF4,16,Puglia
 2026-11-10,Pfizer/BioNTech,PUG,20-29,3,1,4,ITF,ITF4,16,Puglia
@@ -2252,13 +2260,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-11,Pfizer/BioNTech,CAM,90+,1,2,3,ITF,ITF3,15,Campania
 2026-11-11,Pfizer/BioNTech,EMR,12-19,4,3,7,ITH,ITH5,8,Emilia-Romagna
 2026-11-11,Pfizer/BioNTech,EMR,20-29,21,38,59,ITH,ITH5,8,Emilia-Romagna
-2026-11-11,Pfizer/BioNTech,EMR,30-39,51,64,115,ITH,ITH5,8,Emilia-Romagna
+2026-11-11,Pfizer/BioNTech,EMR,30-39,51,65,116,ITH,ITH5,8,Emilia-Romagna
 2026-11-11,Pfizer/BioNTech,EMR,40-49,64,75,139,ITH,ITH5,8,Emilia-Romagna
-2026-11-11,Pfizer/BioNTech,EMR,50-59,124,138,262,ITH,ITH5,8,Emilia-Romagna
-2026-11-11,Pfizer/BioNTech,EMR,60-69,382,380,762,ITH,ITH5,8,Emilia-Romagna
-2026-11-11,Pfizer/BioNTech,EMR,70-79,580,571,1151,ITH,ITH5,8,Emilia-Romagna
-2026-11-11,Pfizer/BioNTech,EMR,80-89,537,614,1151,ITH,ITH5,8,Emilia-Romagna
-2026-11-11,Pfizer/BioNTech,EMR,90+,140,235,375,ITH,ITH5,8,Emilia-Romagna
+2026-11-11,Pfizer/BioNTech,EMR,50-59,124,139,263,ITH,ITH5,8,Emilia-Romagna
+2026-11-11,Pfizer/BioNTech,EMR,60-69,384,385,769,ITH,ITH5,8,Emilia-Romagna
+2026-11-11,Pfizer/BioNTech,EMR,70-79,583,573,1156,ITH,ITH5,8,Emilia-Romagna
+2026-11-11,Pfizer/BioNTech,EMR,80-89,543,616,1159,ITH,ITH5,8,Emilia-Romagna
+2026-11-11,Pfizer/BioNTech,EMR,90+,140,239,379,ITH,ITH5,8,Emilia-Romagna
 2026-11-11,Pfizer/BioNTech,FVG,12-19,3,1,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-11,Pfizer/BioNTech,FVG,20-29,3,13,16,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-11,Pfizer/BioNTech,FVG,30-39,7,8,15,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2270,13 +2278,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-11,Pfizer/BioNTech,FVG,90+,12,47,59,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-11,Pfizer/BioNTech,LOM,12-19,9,7,16,ITC,ITC4,3,Lombardia
 2026-11-11,Pfizer/BioNTech,LOM,20-29,37,95,132,ITC,ITC4,3,Lombardia
-2026-11-11,Pfizer/BioNTech,LOM,30-39,65,83,148,ITC,ITC4,3,Lombardia
+2026-11-11,Pfizer/BioNTech,LOM,30-39,67,83,150,ITC,ITC4,3,Lombardia
 2026-11-11,Pfizer/BioNTech,LOM,40-49,94,87,181,ITC,ITC4,3,Lombardia
 2026-11-11,Pfizer/BioNTech,LOM,50-59,157,177,334,ITC,ITC4,3,Lombardia
-2026-11-11,Pfizer/BioNTech,LOM,60-69,329,320,649,ITC,ITC4,3,Lombardia
-2026-11-11,Pfizer/BioNTech,LOM,70-79,438,420,858,ITC,ITC4,3,Lombardia
-2026-11-11,Pfizer/BioNTech,LOM,80-89,346,477,823,ITC,ITC4,3,Lombardia
-2026-11-11,Pfizer/BioNTech,LOM,90+,74,286,360,ITC,ITC4,3,Lombardia
+2026-11-11,Pfizer/BioNTech,LOM,60-69,330,322,652,ITC,ITC4,3,Lombardia
+2026-11-11,Pfizer/BioNTech,LOM,70-79,440,420,860,ITC,ITC4,3,Lombardia
+2026-11-11,Pfizer/BioNTech,LOM,80-89,349,479,828,ITC,ITC4,3,Lombardia
+2026-11-11,Pfizer/BioNTech,LOM,90+,75,287,362,ITC,ITC4,3,Lombardia
 2026-11-11,Pfizer/BioNTech,PAB,30-39,0,2,2,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-11,Pfizer/BioNTech,PAB,40-49,2,2,4,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-11,Pfizer/BioNTech,PAB,50-59,6,6,12,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -2346,10 +2354,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-12,Pfizer/BioNTech,EMR,30-39,61,67,128,ITH,ITH5,8,Emilia-Romagna
 2026-11-12,Pfizer/BioNTech,EMR,40-49,81,95,176,ITH,ITH5,8,Emilia-Romagna
 2026-11-12,Pfizer/BioNTech,EMR,50-59,160,179,339,ITH,ITH5,8,Emilia-Romagna
-2026-11-12,Pfizer/BioNTech,EMR,60-69,423,417,840,ITH,ITH5,8,Emilia-Romagna
+2026-11-12,Pfizer/BioNTech,EMR,60-69,423,418,841,ITH,ITH5,8,Emilia-Romagna
 2026-11-12,Pfizer/BioNTech,EMR,70-79,656,562,1218,ITH,ITH5,8,Emilia-Romagna
-2026-11-12,Pfizer/BioNTech,EMR,80-89,483,575,1058,ITH,ITH5,8,Emilia-Romagna
-2026-11-12,Pfizer/BioNTech,EMR,90+,118,235,353,ITH,ITH5,8,Emilia-Romagna
+2026-11-12,Pfizer/BioNTech,EMR,80-89,484,577,1061,ITH,ITH5,8,Emilia-Romagna
+2026-11-12,Pfizer/BioNTech,EMR,90+,119,235,354,ITH,ITH5,8,Emilia-Romagna
 2026-11-12,Pfizer/BioNTech,FVG,12-19,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-12,Pfizer/BioNTech,FVG,20-29,2,5,7,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-12,Pfizer/BioNTech,FVG,30-39,10,13,23,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2367,7 +2375,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-12,Pfizer/BioNTech,LOM,60-69,290,296,586,ITC,ITC4,3,Lombardia
 2026-11-12,Pfizer/BioNTech,LOM,70-79,413,387,800,ITC,ITC4,3,Lombardia
 2026-11-12,Pfizer/BioNTech,LOM,80-89,331,473,804,ITC,ITC4,3,Lombardia
-2026-11-12,Pfizer/BioNTech,LOM,90+,80,244,324,ITC,ITC4,3,Lombardia
+2026-11-12,Pfizer/BioNTech,LOM,90+,81,244,325,ITC,ITC4,3,Lombardia
 2026-11-12,Pfizer/BioNTech,PAB,12-19,0,1,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-12,Pfizer/BioNTech,PAB,20-29,2,1,3,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-12,Pfizer/BioNTech,PAB,30-39,6,8,14,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -2411,20 +2419,20 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-12,Pfizer/BioNTech,UMB,40-49,5,4,9,ITI,ITI2,10,Umbria
 2026-11-12,Pfizer/BioNTech,UMB,50-59,5,6,11,ITI,ITI2,10,Umbria
 2026-11-12,Pfizer/BioNTech,UMB,60-69,23,17,40,ITI,ITI2,10,Umbria
-2026-11-12,Pfizer/BioNTech,UMB,70-79,39,38,77,ITI,ITI2,10,Umbria
+2026-11-12,Pfizer/BioNTech,UMB,70-79,41,38,79,ITI,ITI2,10,Umbria
 2026-11-12,Pfizer/BioNTech,UMB,80-89,33,30,63,ITI,ITI2,10,Umbria
 2026-11-12,Pfizer/BioNTech,UMB,90+,9,11,20,ITI,ITI2,10,Umbria
 2026-11-12,Pfizer/BioNTech,VDA,50-59,0,2,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-12,Pfizer/BioNTech,VDA,60-69,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-12,Pfizer/BioNTech,VDA,80-89,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-12,Pfizer/BioNTech,VEN,12-19,1,1,2,ITH,ITH3,5,Veneto
-2026-11-12,Pfizer/BioNTech,VEN,20-29,12,15,27,ITH,ITH3,5,Veneto
+2026-11-12,Pfizer/BioNTech,VEN,20-29,11,15,26,ITH,ITH3,5,Veneto
 2026-11-12,Pfizer/BioNTech,VEN,30-39,23,26,49,ITH,ITH3,5,Veneto
 2026-11-12,Pfizer/BioNTech,VEN,40-49,24,22,46,ITH,ITH3,5,Veneto
 2026-11-12,Pfizer/BioNTech,VEN,50-59,22,21,43,ITH,ITH3,5,Veneto
-2026-11-12,Pfizer/BioNTech,VEN,60-69,44,39,83,ITH,ITH3,5,Veneto
-2026-11-12,Pfizer/BioNTech,VEN,70-79,33,28,61,ITH,ITH3,5,Veneto
-2026-11-12,Pfizer/BioNTech,VEN,80-89,26,40,66,ITH,ITH3,5,Veneto
+2026-11-12,Pfizer/BioNTech,VEN,60-69,44,40,84,ITH,ITH3,5,Veneto
+2026-11-12,Pfizer/BioNTech,VEN,70-79,34,28,62,ITH,ITH3,5,Veneto
+2026-11-12,Pfizer/BioNTech,VEN,80-89,27,40,67,ITH,ITH3,5,Veneto
 2026-11-12,Pfizer/BioNTech,VEN,90+,6,20,26,ITH,ITH3,5,Veneto
 2026-11-13,Pfizer Pediatrico,EMR,05-11,2,3,5,ITH,ITH5,8,Emilia-Romagna
 2026-11-13,Pfizer Pediatrico,PAB,05-11,0,2,2,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -2439,13 +2447,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-13,Pfizer/BioNTech,ABR,90+,1,3,4,ITF,ITF1,13,Abruzzo
 2026-11-13,Pfizer/BioNTech,EMR,12-19,5,5,10,ITH,ITH5,8,Emilia-Romagna
 2026-11-13,Pfizer/BioNTech,EMR,20-29,26,34,60,ITH,ITH5,8,Emilia-Romagna
-2026-11-13,Pfizer/BioNTech,EMR,30-39,50,65,115,ITH,ITH5,8,Emilia-Romagna
+2026-11-13,Pfizer/BioNTech,EMR,30-39,51,65,116,ITH,ITH5,8,Emilia-Romagna
 2026-11-13,Pfizer/BioNTech,EMR,40-49,57,83,140,ITH,ITH5,8,Emilia-Romagna
-2026-11-13,Pfizer/BioNTech,EMR,50-59,138,128,266,ITH,ITH5,8,Emilia-Romagna
-2026-11-13,Pfizer/BioNTech,EMR,60-69,316,340,656,ITH,ITH5,8,Emilia-Romagna
-2026-11-13,Pfizer/BioNTech,EMR,70-79,526,489,1015,ITH,ITH5,8,Emilia-Romagna
-2026-11-13,Pfizer/BioNTech,EMR,80-89,407,486,893,ITH,ITH5,8,Emilia-Romagna
-2026-11-13,Pfizer/BioNTech,EMR,90+,99,197,296,ITH,ITH5,8,Emilia-Romagna
+2026-11-13,Pfizer/BioNTech,EMR,50-59,140,128,268,ITH,ITH5,8,Emilia-Romagna
+2026-11-13,Pfizer/BioNTech,EMR,60-69,319,341,660,ITH,ITH5,8,Emilia-Romagna
+2026-11-13,Pfizer/BioNTech,EMR,70-79,528,492,1020,ITH,ITH5,8,Emilia-Romagna
+2026-11-13,Pfizer/BioNTech,EMR,80-89,408,492,900,ITH,ITH5,8,Emilia-Romagna
+2026-11-13,Pfizer/BioNTech,EMR,90+,100,204,304,ITH,ITH5,8,Emilia-Romagna
 2026-11-13,Pfizer/BioNTech,FVG,12-19,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-13,Pfizer/BioNTech,FVG,20-29,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-13,Pfizer/BioNTech,FVG,30-39,14,11,25,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2460,7 +2468,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-13,Pfizer/BioNTech,LOM,30-39,61,86,147,ITC,ITC4,3,Lombardia
 2026-11-13,Pfizer/BioNTech,LOM,40-49,89,97,186,ITC,ITC4,3,Lombardia
 2026-11-13,Pfizer/BioNTech,LOM,50-59,161,176,337,ITC,ITC4,3,Lombardia
-2026-11-13,Pfizer/BioNTech,LOM,60-69,299,313,612,ITC,ITC4,3,Lombardia
+2026-11-13,Pfizer/BioNTech,LOM,60-69,299,314,613,ITC,ITC4,3,Lombardia
 2026-11-13,Pfizer/BioNTech,LOM,70-79,378,376,754,ITC,ITC4,3,Lombardia
 2026-11-13,Pfizer/BioNTech,LOM,80-89,277,416,693,ITC,ITC4,3,Lombardia
 2026-11-13,Pfizer/BioNTech,LOM,90+,59,250,309,ITC,ITC4,3,Lombardia
@@ -2480,8 +2488,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-13,Pfizer/BioNTech,PIE,50-59,65,68,133,ITC,ITC1,1,Piemonte
 2026-11-13,Pfizer/BioNTech,PIE,60-69,163,178,341,ITC,ITC1,1,Piemonte
 2026-11-13,Pfizer/BioNTech,PIE,70-79,264,231,495,ITC,ITC1,1,Piemonte
-2026-11-13,Pfizer/BioNTech,PIE,80-89,165,182,347,ITC,ITC1,1,Piemonte
-2026-11-13,Pfizer/BioNTech,PIE,90+,45,69,114,ITC,ITC1,1,Piemonte
+2026-11-13,Pfizer/BioNTech,PIE,80-89,165,186,351,ITC,ITC1,1,Piemonte
+2026-11-13,Pfizer/BioNTech,PIE,90+,45,71,116,ITC,ITC1,1,Piemonte
 2026-11-13,Pfizer/BioNTech,PUG,12-19,1,1,2,ITF,ITF4,16,Puglia
 2026-11-13,Pfizer/BioNTech,PUG,20-29,8,13,21,ITF,ITF4,16,Puglia
 2026-11-13,Pfizer/BioNTech,PUG,30-39,13,10,23,ITF,ITF4,16,Puglia
@@ -2513,7 +2521,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-13,Pfizer/BioNTech,VEN,12-19,2,4,6,ITH,ITH3,5,Veneto
 2026-11-13,Pfizer/BioNTech,VEN,20-29,11,16,27,ITH,ITH3,5,Veneto
 2026-11-13,Pfizer/BioNTech,VEN,30-39,24,30,54,ITH,ITH3,5,Veneto
-2026-11-13,Pfizer/BioNTech,VEN,40-49,22,19,41,ITH,ITH3,5,Veneto
+2026-11-13,Pfizer/BioNTech,VEN,40-49,23,19,42,ITH,ITH3,5,Veneto
 2026-11-13,Pfizer/BioNTech,VEN,50-59,26,28,54,ITH,ITH3,5,Veneto
 2026-11-13,Pfizer/BioNTech,VEN,60-69,45,43,88,ITH,ITH3,5,Veneto
 2026-11-13,Pfizer/BioNTech,VEN,70-79,33,34,67,ITH,ITH3,5,Veneto
@@ -2531,12 +2539,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-14,Pfizer/BioNTech,ABR,80-89,10,8,18,ITF,ITF1,13,Abruzzo
 2026-11-14,Pfizer/BioNTech,ABR,90+,2,1,3,ITF,ITF1,13,Abruzzo
 2026-11-14,Pfizer/BioNTech,EMR,12-19,0,6,6,ITH,ITH5,8,Emilia-Romagna
-2026-11-14,Pfizer/BioNTech,EMR,20-29,15,9,24,ITH,ITH5,8,Emilia-Romagna
-2026-11-14,Pfizer/BioNTech,EMR,30-39,11,13,24,ITH,ITH5,8,Emilia-Romagna
+2026-11-14,Pfizer/BioNTech,EMR,20-29,15,10,25,ITH,ITH5,8,Emilia-Romagna
+2026-11-14,Pfizer/BioNTech,EMR,30-39,11,14,25,ITH,ITH5,8,Emilia-Romagna
 2026-11-14,Pfizer/BioNTech,EMR,40-49,23,13,36,ITH,ITH5,8,Emilia-Romagna
-2026-11-14,Pfizer/BioNTech,EMR,50-59,45,47,92,ITH,ITH5,8,Emilia-Romagna
-2026-11-14,Pfizer/BioNTech,EMR,60-69,113,118,231,ITH,ITH5,8,Emilia-Romagna
-2026-11-14,Pfizer/BioNTech,EMR,70-79,184,156,340,ITH,ITH5,8,Emilia-Romagna
+2026-11-14,Pfizer/BioNTech,EMR,50-59,46,47,93,ITH,ITH5,8,Emilia-Romagna
+2026-11-14,Pfizer/BioNTech,EMR,60-69,115,120,235,ITH,ITH5,8,Emilia-Romagna
+2026-11-14,Pfizer/BioNTech,EMR,70-79,185,156,341,ITH,ITH5,8,Emilia-Romagna
 2026-11-14,Pfizer/BioNTech,EMR,80-89,134,161,295,ITH,ITH5,8,Emilia-Romagna
 2026-11-14,Pfizer/BioNTech,EMR,90+,35,81,116,ITH,ITH5,8,Emilia-Romagna
 2026-11-14,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2634,10 +2642,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-15,Pfizer/BioNTech,PAB,70-79,0,1,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-15,Pfizer/BioNTech,PAB,80-89,1,0,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-15,Pfizer/BioNTech,PIE,50-59,1,0,1,ITC,ITC1,1,Piemonte
-2026-11-15,Pfizer/BioNTech,PIE,60-69,3,0,3,ITC,ITC1,1,Piemonte
-2026-11-15,Pfizer/BioNTech,PIE,70-79,2,2,4,ITC,ITC1,1,Piemonte
-2026-11-15,Pfizer/BioNTech,PIE,80-89,1,4,5,ITC,ITC1,1,Piemonte
-2026-11-15,Pfizer/BioNTech,PIE,90+,4,9,13,ITC,ITC1,1,Piemonte
+2026-11-15,Pfizer/BioNTech,PIE,60-69,4,0,4,ITC,ITC1,1,Piemonte
+2026-11-15,Pfizer/BioNTech,PIE,70-79,2,4,6,ITC,ITC1,1,Piemonte
+2026-11-15,Pfizer/BioNTech,PIE,80-89,3,5,8,ITC,ITC1,1,Piemonte
+2026-11-15,Pfizer/BioNTech,PIE,90+,4,14,18,ITC,ITC1,1,Piemonte
 2026-11-15,Pfizer/BioNTech,TOS,60-69,0,1,1,ITI,ITI1,9,Toscana
 2026-11-15,Pfizer/BioNTech,TOS,80-89,1,1,2,ITI,ITI1,9,Toscana
 2026-11-15,Pfizer/BioNTech,TOS,90+,0,1,1,ITI,ITI1,9,Toscana
@@ -2682,7 +2690,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-16,Pfizer/BioNTech,LOM,30-39,53,48,101,ITC,ITC4,3,Lombardia
 2026-11-16,Pfizer/BioNTech,LOM,40-49,66,66,132,ITC,ITC4,3,Lombardia
 2026-11-16,Pfizer/BioNTech,LOM,50-59,119,123,242,ITC,ITC4,3,Lombardia
-2026-11-16,Pfizer/BioNTech,LOM,60-69,245,272,517,ITC,ITC4,3,Lombardia
+2026-11-16,Pfizer/BioNTech,LOM,60-69,246,272,518,ITC,ITC4,3,Lombardia
 2026-11-16,Pfizer/BioNTech,LOM,70-79,303,328,631,ITC,ITC4,3,Lombardia
 2026-11-16,Pfizer/BioNTech,LOM,80-89,256,386,642,ITC,ITC4,3,Lombardia
 2026-11-16,Pfizer/BioNTech,LOM,90+,61,273,334,ITC,ITC4,3,Lombardia
@@ -2757,11 +2765,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-17,Pfizer/BioNTech,EMR,20-29,18,32,50,ITH,ITH5,8,Emilia-Romagna
 2026-11-17,Pfizer/BioNTech,EMR,30-39,27,53,80,ITH,ITH5,8,Emilia-Romagna
 2026-11-17,Pfizer/BioNTech,EMR,40-49,47,52,99,ITH,ITH5,8,Emilia-Romagna
-2026-11-17,Pfizer/BioNTech,EMR,50-59,93,122,215,ITH,ITH5,8,Emilia-Romagna
-2026-11-17,Pfizer/BioNTech,EMR,60-69,257,260,517,ITH,ITH5,8,Emilia-Romagna
-2026-11-17,Pfizer/BioNTech,EMR,70-79,408,367,775,ITH,ITH5,8,Emilia-Romagna
-2026-11-17,Pfizer/BioNTech,EMR,80-89,345,363,708,ITH,ITH5,8,Emilia-Romagna
-2026-11-17,Pfizer/BioNTech,EMR,90+,84,182,266,ITH,ITH5,8,Emilia-Romagna
+2026-11-17,Pfizer/BioNTech,EMR,50-59,94,122,216,ITH,ITH5,8,Emilia-Romagna
+2026-11-17,Pfizer/BioNTech,EMR,60-69,259,262,521,ITH,ITH5,8,Emilia-Romagna
+2026-11-17,Pfizer/BioNTech,EMR,70-79,409,367,776,ITH,ITH5,8,Emilia-Romagna
+2026-11-17,Pfizer/BioNTech,EMR,80-89,348,368,716,ITH,ITH5,8,Emilia-Romagna
+2026-11-17,Pfizer/BioNTech,EMR,90+,87,188,275,ITH,ITH5,8,Emilia-Romagna
 2026-11-17,Pfizer/BioNTech,FVG,12-19,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-17,Pfizer/BioNTech,FVG,20-29,5,9,14,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-17,Pfizer/BioNTech,FVG,30-39,3,5,8,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2792,11 +2800,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-17,Pfizer/BioNTech,PIE,20-29,11,13,24,ITC,ITC1,1,Piemonte
 2026-11-17,Pfizer/BioNTech,PIE,30-39,15,23,38,ITC,ITC1,1,Piemonte
 2026-11-17,Pfizer/BioNTech,PIE,40-49,31,32,63,ITC,ITC1,1,Piemonte
-2026-11-17,Pfizer/BioNTech,PIE,50-59,49,59,108,ITC,ITC1,1,Piemonte
-2026-11-17,Pfizer/BioNTech,PIE,60-69,122,140,262,ITC,ITC1,1,Piemonte
-2026-11-17,Pfizer/BioNTech,PIE,70-79,246,211,457,ITC,ITC1,1,Piemonte
-2026-11-17,Pfizer/BioNTech,PIE,80-89,160,182,342,ITC,ITC1,1,Piemonte
-2026-11-17,Pfizer/BioNTech,PIE,90+,38,86,124,ITC,ITC1,1,Piemonte
+2026-11-17,Pfizer/BioNTech,PIE,50-59,50,60,110,ITC,ITC1,1,Piemonte
+2026-11-17,Pfizer/BioNTech,PIE,60-69,125,142,267,ITC,ITC1,1,Piemonte
+2026-11-17,Pfizer/BioNTech,PIE,70-79,248,217,465,ITC,ITC1,1,Piemonte
+2026-11-17,Pfizer/BioNTech,PIE,80-89,166,187,353,ITC,ITC1,1,Piemonte
+2026-11-17,Pfizer/BioNTech,PIE,90+,40,94,134,ITC,ITC1,1,Piemonte
 2026-11-17,Pfizer/BioNTech,PUG,12-19,1,0,1,ITF,ITF4,16,Puglia
 2026-11-17,Pfizer/BioNTech,PUG,20-29,9,9,18,ITF,ITF4,16,Puglia
 2026-11-17,Pfizer/BioNTech,PUG,30-39,9,4,13,ITF,ITF4,16,Puglia
@@ -2825,11 +2833,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-17,Pfizer/BioNTech,UMB,90+,1,6,7,ITI,ITI2,10,Umbria
 2026-11-17,Pfizer/BioNTech,VEN,12-19,1,2,3,ITH,ITH3,5,Veneto
 2026-11-17,Pfizer/BioNTech,VEN,20-29,8,13,21,ITH,ITH3,5,Veneto
-2026-11-17,Pfizer/BioNTech,VEN,30-39,16,20,36,ITH,ITH3,5,Veneto
+2026-11-17,Pfizer/BioNTech,VEN,30-39,16,21,37,ITH,ITH3,5,Veneto
 2026-11-17,Pfizer/BioNTech,VEN,40-49,13,13,26,ITH,ITH3,5,Veneto
 2026-11-17,Pfizer/BioNTech,VEN,50-59,21,8,29,ITH,ITH3,5,Veneto
 2026-11-17,Pfizer/BioNTech,VEN,60-69,31,25,56,ITH,ITH3,5,Veneto
-2026-11-17,Pfizer/BioNTech,VEN,70-79,22,25,47,ITH,ITH3,5,Veneto
+2026-11-17,Pfizer/BioNTech,VEN,70-79,23,25,48,ITH,ITH3,5,Veneto
 2026-11-17,Pfizer/BioNTech,VEN,80-89,22,39,61,ITH,ITH3,5,Veneto
 2026-11-17,Pfizer/BioNTech,VEN,90+,8,29,37,ITH,ITH3,5,Veneto
 2026-11-18,Pfizer Pediatrico,TOS,05-11,1,1,2,ITI,ITI1,9,Toscana
@@ -2841,13 +2849,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-18,Pfizer/BioNTech,ABR,80-89,4,5,9,ITF,ITF1,13,Abruzzo
 2026-11-18,Pfizer/BioNTech,ABR,90+,1,2,3,ITF,ITF1,13,Abruzzo
 2026-11-18,Pfizer/BioNTech,EMR,12-19,3,1,4,ITH,ITH5,8,Emilia-Romagna
-2026-11-18,Pfizer/BioNTech,EMR,20-29,14,29,43,ITH,ITH5,8,Emilia-Romagna
+2026-11-18,Pfizer/BioNTech,EMR,20-29,15,29,44,ITH,ITH5,8,Emilia-Romagna
 2026-11-18,Pfizer/BioNTech,EMR,30-39,39,40,79,ITH,ITH5,8,Emilia-Romagna
 2026-11-18,Pfizer/BioNTech,EMR,40-49,56,63,119,ITH,ITH5,8,Emilia-Romagna
 2026-11-18,Pfizer/BioNTech,EMR,50-59,109,104,213,ITH,ITH5,8,Emilia-Romagna
-2026-11-18,Pfizer/BioNTech,EMR,60-69,304,315,619,ITH,ITH5,8,Emilia-Romagna
-2026-11-18,Pfizer/BioNTech,EMR,70-79,517,458,975,ITH,ITH5,8,Emilia-Romagna
-2026-11-18,Pfizer/BioNTech,EMR,80-89,344,477,821,ITH,ITH5,8,Emilia-Romagna
+2026-11-18,Pfizer/BioNTech,EMR,60-69,305,316,621,ITH,ITH5,8,Emilia-Romagna
+2026-11-18,Pfizer/BioNTech,EMR,70-79,520,459,979,ITH,ITH5,8,Emilia-Romagna
+2026-11-18,Pfizer/BioNTech,EMR,80-89,344,478,822,ITH,ITH5,8,Emilia-Romagna
 2026-11-18,Pfizer/BioNTech,EMR,90+,82,167,249,ITH,ITH5,8,Emilia-Romagna
 2026-11-18,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-18,Pfizer/BioNTech,FVG,20-29,31,72,103,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2882,8 +2890,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-18,Pfizer/BioNTech,PIE,50-59,47,71,118,ITC,ITC1,1,Piemonte
 2026-11-18,Pfizer/BioNTech,PIE,60-69,141,143,284,ITC,ITC1,1,Piemonte
 2026-11-18,Pfizer/BioNTech,PIE,70-79,229,186,415,ITC,ITC1,1,Piemonte
-2026-11-18,Pfizer/BioNTech,PIE,80-89,124,168,292,ITC,ITC1,1,Piemonte
-2026-11-18,Pfizer/BioNTech,PIE,90+,34,94,128,ITC,ITC1,1,Piemonte
+2026-11-18,Pfizer/BioNTech,PIE,80-89,125,169,294,ITC,ITC1,1,Piemonte
+2026-11-18,Pfizer/BioNTech,PIE,90+,34,95,129,ITC,ITC1,1,Piemonte
 2026-11-18,Pfizer/BioNTech,PUG,12-19,0,1,1,ITF,ITF4,16,Puglia
 2026-11-18,Pfizer/BioNTech,PUG,20-29,5,12,17,ITF,ITF4,16,Puglia
 2026-11-18,Pfizer/BioNTech,PUG,30-39,5,8,13,ITF,ITF4,16,Puglia
@@ -2906,10 +2914,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-18,Pfizer/BioNTech,UMB,20-29,1,0,1,ITI,ITI2,10,Umbria
 2026-11-18,Pfizer/BioNTech,UMB,30-39,3,1,4,ITI,ITI2,10,Umbria
 2026-11-18,Pfizer/BioNTech,UMB,40-49,7,2,9,ITI,ITI2,10,Umbria
-2026-11-18,Pfizer/BioNTech,UMB,50-59,4,4,8,ITI,ITI2,10,Umbria
-2026-11-18,Pfizer/BioNTech,UMB,60-69,17,10,27,ITI,ITI2,10,Umbria
+2026-11-18,Pfizer/BioNTech,UMB,50-59,5,4,9,ITI,ITI2,10,Umbria
+2026-11-18,Pfizer/BioNTech,UMB,60-69,18,10,28,ITI,ITI2,10,Umbria
 2026-11-18,Pfizer/BioNTech,UMB,70-79,25,28,53,ITI,ITI2,10,Umbria
-2026-11-18,Pfizer/BioNTech,UMB,80-89,19,20,39,ITI,ITI2,10,Umbria
+2026-11-18,Pfizer/BioNTech,UMB,80-89,21,20,41,ITI,ITI2,10,Umbria
 2026-11-18,Pfizer/BioNTech,UMB,90+,5,12,17,ITI,ITI2,10,Umbria
 2026-11-18,Pfizer/BioNTech,VDA,70-79,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-18,Pfizer/BioNTech,VEN,12-19,6,2,8,ITH,ITH3,5,Veneto
@@ -2934,11 +2942,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-19,Pfizer/BioNTech,EMR,20-29,20,35,55,ITH,ITH5,8,Emilia-Romagna
 2026-11-19,Pfizer/BioNTech,EMR,30-39,42,59,101,ITH,ITH5,8,Emilia-Romagna
 2026-11-19,Pfizer/BioNTech,EMR,40-49,67,55,122,ITH,ITH5,8,Emilia-Romagna
-2026-11-19,Pfizer/BioNTech,EMR,50-59,114,125,239,ITH,ITH5,8,Emilia-Romagna
-2026-11-19,Pfizer/BioNTech,EMR,60-69,311,313,624,ITH,ITH5,8,Emilia-Romagna
-2026-11-19,Pfizer/BioNTech,EMR,70-79,516,512,1028,ITH,ITH5,8,Emilia-Romagna
-2026-11-19,Pfizer/BioNTech,EMR,80-89,386,399,785,ITH,ITH5,8,Emilia-Romagna
-2026-11-19,Pfizer/BioNTech,EMR,90+,81,179,260,ITH,ITH5,8,Emilia-Romagna
+2026-11-19,Pfizer/BioNTech,EMR,50-59,116,126,242,ITH,ITH5,8,Emilia-Romagna
+2026-11-19,Pfizer/BioNTech,EMR,60-69,312,313,625,ITH,ITH5,8,Emilia-Romagna
+2026-11-19,Pfizer/BioNTech,EMR,70-79,517,513,1030,ITH,ITH5,8,Emilia-Romagna
+2026-11-19,Pfizer/BioNTech,EMR,80-89,386,401,787,ITH,ITH5,8,Emilia-Romagna
+2026-11-19,Pfizer/BioNTech,EMR,90+,83,181,264,ITH,ITH5,8,Emilia-Romagna
 2026-11-19,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-19,Pfizer/BioNTech,FVG,20-29,6,10,16,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-19,Pfizer/BioNTech,FVG,30-39,10,17,27,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -2996,9 +3004,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-19,Pfizer/BioNTech,UMB,30-39,1,4,5,ITI,ITI2,10,Umbria
 2026-11-19,Pfizer/BioNTech,UMB,40-49,3,3,6,ITI,ITI2,10,Umbria
 2026-11-19,Pfizer/BioNTech,UMB,50-59,5,2,7,ITI,ITI2,10,Umbria
-2026-11-19,Pfizer/BioNTech,UMB,60-69,7,15,22,ITI,ITI2,10,Umbria
-2026-11-19,Pfizer/BioNTech,UMB,70-79,20,15,35,ITI,ITI2,10,Umbria
-2026-11-19,Pfizer/BioNTech,UMB,80-89,13,19,32,ITI,ITI2,10,Umbria
+2026-11-19,Pfizer/BioNTech,UMB,60-69,9,16,25,ITI,ITI2,10,Umbria
+2026-11-19,Pfizer/BioNTech,UMB,70-79,21,16,37,ITI,ITI2,10,Umbria
+2026-11-19,Pfizer/BioNTech,UMB,80-89,13,20,33,ITI,ITI2,10,Umbria
 2026-11-19,Pfizer/BioNTech,UMB,90+,2,6,8,ITI,ITI2,10,Umbria
 2026-11-19,Pfizer/BioNTech,VDA,30-39,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-19,Pfizer/BioNTech,VDA,40-49,3,0,3,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
@@ -3032,8 +3040,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-20,Pfizer/BioNTech,EMR,40-49,38,71,109,ITH,ITH5,8,Emilia-Romagna
 2026-11-20,Pfizer/BioNTech,EMR,50-59,100,113,213,ITH,ITH5,8,Emilia-Romagna
 2026-11-20,Pfizer/BioNTech,EMR,60-69,252,279,531,ITH,ITH5,8,Emilia-Romagna
-2026-11-20,Pfizer/BioNTech,EMR,70-79,432,403,835,ITH,ITH5,8,Emilia-Romagna
-2026-11-20,Pfizer/BioNTech,EMR,80-89,302,325,627,ITH,ITH5,8,Emilia-Romagna
+2026-11-20,Pfizer/BioNTech,EMR,70-79,433,403,836,ITH,ITH5,8,Emilia-Romagna
+2026-11-20,Pfizer/BioNTech,EMR,80-89,302,326,628,ITH,ITH5,8,Emilia-Romagna
 2026-11-20,Pfizer/BioNTech,EMR,90+,68,135,203,ITH,ITH5,8,Emilia-Romagna
 2026-11-20,Pfizer/BioNTech,FVG,12-19,0,4,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-20,Pfizer/BioNTech,FVG,20-29,2,1,3,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3042,17 +3050,17 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-20,Pfizer/BioNTech,FVG,50-59,22,24,46,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-20,Pfizer/BioNTech,FVG,60-69,49,42,91,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-20,Pfizer/BioNTech,FVG,70-79,83,67,150,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-11-20,Pfizer/BioNTech,FVG,80-89,64,96,160,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-11-20,Pfizer/BioNTech,FVG,80-89,64,97,161,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-20,Pfizer/BioNTech,FVG,90+,14,48,62,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-20,Pfizer/BioNTech,LOM,12-19,4,5,9,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,LOM,20-29,14,29,43,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,LOM,30-39,47,75,122,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,LOM,40-49,80,62,142,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,LOM,50-59,120,140,260,ITC,ITC4,3,Lombardia
-2026-11-20,Pfizer/BioNTech,LOM,60-69,194,201,395,ITC,ITC4,3,Lombardia
+2026-11-20,Pfizer/BioNTech,LOM,60-69,195,201,396,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,LOM,70-79,293,291,584,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,LOM,80-89,219,296,515,ITC,ITC4,3,Lombardia
-2026-11-20,Pfizer/BioNTech,LOM,90+,53,156,209,ITC,ITC4,3,Lombardia
+2026-11-20,Pfizer/BioNTech,LOM,90+,53,157,210,ITC,ITC4,3,Lombardia
 2026-11-20,Pfizer/BioNTech,PAB,12-19,1,1,2,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-20,Pfizer/BioNTech,PAB,20-29,1,0,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-20,Pfizer/BioNTech,PAB,30-39,4,4,8,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -3104,7 +3112,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-20,Pfizer/BioNTech,VDA,80-89,8,13,21,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-20,Pfizer/BioNTech,VDA,90+,4,1,5,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-20,Pfizer/BioNTech,VEN,12-19,2,5,7,ITH,ITH3,5,Veneto
-2026-11-20,Pfizer/BioNTech,VEN,20-29,9,3,12,ITH,ITH3,5,Veneto
+2026-11-20,Pfizer/BioNTech,VEN,20-29,10,3,13,ITH,ITH3,5,Veneto
 2026-11-20,Pfizer/BioNTech,VEN,30-39,10,25,35,ITH,ITH3,5,Veneto
 2026-11-20,Pfizer/BioNTech,VEN,40-49,18,18,36,ITH,ITH3,5,Veneto
 2026-11-20,Pfizer/BioNTech,VEN,50-59,13,20,33,ITH,ITH3,5,Veneto
@@ -3141,7 +3149,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-21,Pfizer/BioNTech,LOM,30-39,28,20,48,ITC,ITC4,3,Lombardia
 2026-11-21,Pfizer/BioNTech,LOM,40-49,44,34,78,ITC,ITC4,3,Lombardia
 2026-11-21,Pfizer/BioNTech,LOM,50-59,65,55,120,ITC,ITC4,3,Lombardia
-2026-11-21,Pfizer/BioNTech,LOM,60-69,105,74,179,ITC,ITC4,3,Lombardia
+2026-11-21,Pfizer/BioNTech,LOM,60-69,105,75,180,ITC,ITC4,3,Lombardia
 2026-11-21,Pfizer/BioNTech,LOM,70-79,107,102,209,ITC,ITC4,3,Lombardia
 2026-11-21,Pfizer/BioNTech,LOM,80-89,76,97,173,ITC,ITC4,3,Lombardia
 2026-11-21,Pfizer/BioNTech,LOM,90+,16,37,53,ITC,ITC4,3,Lombardia
@@ -3175,12 +3183,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-21,Pfizer/BioNTech,UMB,80-89,1,5,6,ITI,ITI2,10,Umbria
 2026-11-21,Pfizer/BioNTech,UMB,90+,0,3,3,ITI,ITI2,10,Umbria
 2026-11-21,Pfizer/BioNTech,VEN,12-19,2,2,4,ITH,ITH3,5,Veneto
-2026-11-21,Pfizer/BioNTech,VEN,20-29,10,10,20,ITH,ITH3,5,Veneto
+2026-11-21,Pfizer/BioNTech,VEN,20-29,10,12,22,ITH,ITH3,5,Veneto
 2026-11-21,Pfizer/BioNTech,VEN,30-39,23,18,41,ITH,ITH3,5,Veneto
-2026-11-21,Pfizer/BioNTech,VEN,40-49,21,22,43,ITH,ITH3,5,Veneto
+2026-11-21,Pfizer/BioNTech,VEN,40-49,21,23,44,ITH,ITH3,5,Veneto
 2026-11-21,Pfizer/BioNTech,VEN,50-59,16,12,28,ITH,ITH3,5,Veneto
-2026-11-21,Pfizer/BioNTech,VEN,60-69,20,22,42,ITH,ITH3,5,Veneto
-2026-11-21,Pfizer/BioNTech,VEN,70-79,16,19,35,ITH,ITH3,5,Veneto
+2026-11-21,Pfizer/BioNTech,VEN,60-69,21,22,43,ITH,ITH3,5,Veneto
+2026-11-21,Pfizer/BioNTech,VEN,70-79,16,20,36,ITH,ITH3,5,Veneto
 2026-11-21,Pfizer/BioNTech,VEN,80-89,10,16,26,ITH,ITH3,5,Veneto
 2026-11-21,Pfizer/BioNTech,VEN,90+,1,4,5,ITH,ITH3,5,Veneto
 2026-11-22,Pfizer/BioNTech,EMR,12-19,0,2,2,ITH,ITH5,8,Emilia-Romagna
@@ -3188,7 +3196,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-22,Pfizer/BioNTech,EMR,30-39,5,2,7,ITH,ITH5,8,Emilia-Romagna
 2026-11-22,Pfizer/BioNTech,EMR,40-49,2,2,4,ITH,ITH5,8,Emilia-Romagna
 2026-11-22,Pfizer/BioNTech,EMR,50-59,7,3,10,ITH,ITH5,8,Emilia-Romagna
-2026-11-22,Pfizer/BioNTech,EMR,60-69,18,20,38,ITH,ITH5,8,Emilia-Romagna
+2026-11-22,Pfizer/BioNTech,EMR,60-69,19,21,40,ITH,ITH5,8,Emilia-Romagna
 2026-11-22,Pfizer/BioNTech,EMR,70-79,29,20,49,ITH,ITH5,8,Emilia-Romagna
 2026-11-22,Pfizer/BioNTech,EMR,80-89,13,20,33,ITH,ITH5,8,Emilia-Romagna
 2026-11-22,Pfizer/BioNTech,EMR,90+,8,4,12,ITH,ITH5,8,Emilia-Romagna
@@ -3213,9 +3221,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-22,Pfizer/BioNTech,TOS,70-79,3,1,4,ITI,ITI1,9,Toscana
 2026-11-22,Pfizer/BioNTech,TOS,80-89,1,1,2,ITI,ITI1,9,Toscana
 2026-11-22,Pfizer/BioNTech,TOS,90+,2,0,2,ITI,ITI1,9,Toscana
-2026-11-22,Pfizer/BioNTech,UMB,70-79,2,1,3,ITI,ITI2,10,Umbria
-2026-11-22,Pfizer/BioNTech,UMB,80-89,0,1,1,ITI,ITI2,10,Umbria
-2026-11-22,Pfizer/BioNTech,UMB,90+,1,2,3,ITI,ITI2,10,Umbria
+2026-11-22,Pfizer/BioNTech,UMB,70-79,4,1,5,ITI,ITI2,10,Umbria
+2026-11-22,Pfizer/BioNTech,UMB,80-89,0,5,5,ITI,ITI2,10,Umbria
+2026-11-22,Pfizer/BioNTech,UMB,90+,2,8,10,ITI,ITI2,10,Umbria
 2026-11-22,Pfizer/BioNTech,VEN,40-49,0,1,1,ITH,ITH3,5,Veneto
 2026-11-22,Pfizer/BioNTech,VEN,60-69,1,3,4,ITH,ITH3,5,Veneto
 2026-11-22,Pfizer/BioNTech,VEN,70-79,6,0,6,ITH,ITH3,5,Veneto
@@ -3234,8 +3242,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-23,Pfizer/BioNTech,EMR,30-39,25,29,54,ITH,ITH5,8,Emilia-Romagna
 2026-11-23,Pfizer/BioNTech,EMR,40-49,35,33,68,ITH,ITH5,8,Emilia-Romagna
 2026-11-23,Pfizer/BioNTech,EMR,50-59,49,44,93,ITH,ITH5,8,Emilia-Romagna
-2026-11-23,Pfizer/BioNTech,EMR,60-69,136,159,295,ITH,ITH5,8,Emilia-Romagna
-2026-11-23,Pfizer/BioNTech,EMR,70-79,246,202,448,ITH,ITH5,8,Emilia-Romagna
+2026-11-23,Pfizer/BioNTech,EMR,60-69,136,160,296,ITH,ITH5,8,Emilia-Romagna
+2026-11-23,Pfizer/BioNTech,EMR,70-79,247,204,451,ITH,ITH5,8,Emilia-Romagna
 2026-11-23,Pfizer/BioNTech,EMR,80-89,159,197,356,ITH,ITH5,8,Emilia-Romagna
 2026-11-23,Pfizer/BioNTech,EMR,90+,47,94,141,ITH,ITH5,8,Emilia-Romagna
 2026-11-23,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3253,7 +3261,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-23,Pfizer/BioNTech,LOM,40-49,35,40,75,ITC,ITC4,3,Lombardia
 2026-11-23,Pfizer/BioNTech,LOM,50-59,89,71,160,ITC,ITC4,3,Lombardia
 2026-11-23,Pfizer/BioNTech,LOM,60-69,158,144,302,ITC,ITC4,3,Lombardia
-2026-11-23,Pfizer/BioNTech,LOM,70-79,198,207,405,ITC,ITC4,3,Lombardia
+2026-11-23,Pfizer/BioNTech,LOM,70-79,199,207,406,ITC,ITC4,3,Lombardia
 2026-11-23,Pfizer/BioNTech,LOM,80-89,179,224,403,ITC,ITC4,3,Lombardia
 2026-11-23,Pfizer/BioNTech,LOM,90+,37,112,149,ITC,ITC4,3,Lombardia
 2026-11-23,Pfizer/BioNTech,PAB,12-19,0,1,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -3318,10 +3326,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-24,Pfizer/BioNTech,EMR,30-39,39,38,77,ITH,ITH5,8,Emilia-Romagna
 2026-11-24,Pfizer/BioNTech,EMR,40-49,50,50,100,ITH,ITH5,8,Emilia-Romagna
 2026-11-24,Pfizer/BioNTech,EMR,50-59,83,94,177,ITH,ITH5,8,Emilia-Romagna
-2026-11-24,Pfizer/BioNTech,EMR,60-69,236,208,444,ITH,ITH5,8,Emilia-Romagna
-2026-11-24,Pfizer/BioNTech,EMR,70-79,361,345,706,ITH,ITH5,8,Emilia-Romagna
-2026-11-24,Pfizer/BioNTech,EMR,80-89,264,316,580,ITH,ITH5,8,Emilia-Romagna
-2026-11-24,Pfizer/BioNTech,EMR,90+,69,182,251,ITH,ITH5,8,Emilia-Romagna
+2026-11-24,Pfizer/BioNTech,EMR,60-69,238,210,448,ITH,ITH5,8,Emilia-Romagna
+2026-11-24,Pfizer/BioNTech,EMR,70-79,363,345,708,ITH,ITH5,8,Emilia-Romagna
+2026-11-24,Pfizer/BioNTech,EMR,80-89,265,317,582,ITH,ITH5,8,Emilia-Romagna
+2026-11-24,Pfizer/BioNTech,EMR,90+,70,182,252,ITH,ITH5,8,Emilia-Romagna
 2026-11-24,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-24,Pfizer/BioNTech,FVG,20-29,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-24,Pfizer/BioNTech,FVG,30-39,6,8,14,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3353,10 +3361,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-24,Pfizer/BioNTech,PIE,20-29,5,3,8,ITC,ITC1,1,Piemonte
 2026-11-24,Pfizer/BioNTech,PIE,30-39,29,20,49,ITC,ITC1,1,Piemonte
 2026-11-24,Pfizer/BioNTech,PIE,40-49,21,17,38,ITC,ITC1,1,Piemonte
-2026-11-24,Pfizer/BioNTech,PIE,50-59,46,44,90,ITC,ITC1,1,Piemonte
+2026-11-24,Pfizer/BioNTech,PIE,50-59,46,45,91,ITC,ITC1,1,Piemonte
 2026-11-24,Pfizer/BioNTech,PIE,60-69,106,118,224,ITC,ITC1,1,Piemonte
 2026-11-24,Pfizer/BioNTech,PIE,70-79,152,146,298,ITC,ITC1,1,Piemonte
-2026-11-24,Pfizer/BioNTech,PIE,80-89,87,127,214,ITC,ITC1,1,Piemonte
+2026-11-24,Pfizer/BioNTech,PIE,80-89,88,127,215,ITC,ITC1,1,Piemonte
 2026-11-24,Pfizer/BioNTech,PIE,90+,30,97,127,ITC,ITC1,1,Piemonte
 2026-11-24,Pfizer/BioNTech,TOS,12-19,1,3,4,ITI,ITI1,9,Toscana
 2026-11-24,Pfizer/BioNTech,TOS,20-29,8,9,17,ITI,ITI1,9,Toscana
@@ -3397,12 +3405,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-25,Pfizer/BioNTech,ABR,80-89,1,0,1,ITF,ITF1,13,Abruzzo
 2026-11-25,Pfizer/BioNTech,EMR,12-19,2,2,4,ITH,ITH5,8,Emilia-Romagna
 2026-11-25,Pfizer/BioNTech,EMR,20-29,17,41,58,ITH,ITH5,8,Emilia-Romagna
-2026-11-25,Pfizer/BioNTech,EMR,30-39,30,41,71,ITH,ITH5,8,Emilia-Romagna
+2026-11-25,Pfizer/BioNTech,EMR,30-39,31,41,72,ITH,ITH5,8,Emilia-Romagna
 2026-11-25,Pfizer/BioNTech,EMR,40-49,44,50,94,ITH,ITH5,8,Emilia-Romagna
 2026-11-25,Pfizer/BioNTech,EMR,50-59,88,81,169,ITH,ITH5,8,Emilia-Romagna
-2026-11-25,Pfizer/BioNTech,EMR,60-69,202,228,430,ITH,ITH5,8,Emilia-Romagna
+2026-11-25,Pfizer/BioNTech,EMR,60-69,203,230,433,ITH,ITH5,8,Emilia-Romagna
 2026-11-25,Pfizer/BioNTech,EMR,70-79,408,369,777,ITH,ITH5,8,Emilia-Romagna
-2026-11-25,Pfizer/BioNTech,EMR,80-89,255,312,567,ITH,ITH5,8,Emilia-Romagna
+2026-11-25,Pfizer/BioNTech,EMR,80-89,255,313,568,ITH,ITH5,8,Emilia-Romagna
 2026-11-25,Pfizer/BioNTech,EMR,90+,63,118,181,ITH,ITH5,8,Emilia-Romagna
 2026-11-25,Pfizer/BioNTech,FVG,12-19,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-25,Pfizer/BioNTech,FVG,20-29,16,28,44,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3435,7 +3443,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-25,Pfizer/BioNTech,PIE,30-39,21,15,36,ITC,ITC1,1,Piemonte
 2026-11-25,Pfizer/BioNTech,PIE,40-49,13,21,34,ITC,ITC1,1,Piemonte
 2026-11-25,Pfizer/BioNTech,PIE,50-59,32,41,73,ITC,ITC1,1,Piemonte
-2026-11-25,Pfizer/BioNTech,PIE,60-69,77,76,153,ITC,ITC1,1,Piemonte
+2026-11-25,Pfizer/BioNTech,PIE,60-69,77,77,154,ITC,ITC1,1,Piemonte
 2026-11-25,Pfizer/BioNTech,PIE,70-79,109,118,227,ITC,ITC1,1,Piemonte
 2026-11-25,Pfizer/BioNTech,PIE,80-89,79,83,162,ITC,ITC1,1,Piemonte
 2026-11-25,Pfizer/BioNTech,PIE,90+,10,42,52,ITC,ITC1,1,Piemonte
@@ -3447,14 +3455,14 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-25,Pfizer/BioNTech,TOS,40-49,15,22,37,ITI,ITI1,9,Toscana
 2026-11-25,Pfizer/BioNTech,TOS,50-59,28,43,71,ITI,ITI1,9,Toscana
 2026-11-25,Pfizer/BioNTech,TOS,60-69,64,74,138,ITI,ITI1,9,Toscana
-2026-11-25,Pfizer/BioNTech,TOS,70-79,86,91,177,ITI,ITI1,9,Toscana
+2026-11-25,Pfizer/BioNTech,TOS,70-79,86,92,178,ITI,ITI1,9,Toscana
 2026-11-25,Pfizer/BioNTech,TOS,80-89,62,92,154,ITI,ITI1,9,Toscana
 2026-11-25,Pfizer/BioNTech,TOS,90+,5,22,27,ITI,ITI1,9,Toscana
-2026-11-25,Pfizer/BioNTech,UMB,40-49,2,2,4,ITI,ITI2,10,Umbria
+2026-11-25,Pfizer/BioNTech,UMB,40-49,3,2,5,ITI,ITI2,10,Umbria
 2026-11-25,Pfizer/BioNTech,UMB,50-59,1,1,2,ITI,ITI2,10,Umbria
 2026-11-25,Pfizer/BioNTech,UMB,60-69,13,5,18,ITI,ITI2,10,Umbria
-2026-11-25,Pfizer/BioNTech,UMB,70-79,10,7,17,ITI,ITI2,10,Umbria
-2026-11-25,Pfizer/BioNTech,UMB,80-89,5,4,9,ITI,ITI2,10,Umbria
+2026-11-25,Pfizer/BioNTech,UMB,70-79,11,7,18,ITI,ITI2,10,Umbria
+2026-11-25,Pfizer/BioNTech,UMB,80-89,6,7,13,ITI,ITI2,10,Umbria
 2026-11-25,Pfizer/BioNTech,UMB,90+,1,3,4,ITI,ITI2,10,Umbria
 2026-11-25,Pfizer/BioNTech,VDA,60-69,0,2,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-11-25,Pfizer/BioNTech,VDA,70-79,2,0,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
@@ -3482,12 +3490,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-26,Pfizer/BioNTech,ABR,90+,1,3,4,ITF,ITF1,13,Abruzzo
 2026-11-26,Pfizer/BioNTech,EMR,12-19,1,0,1,ITH,ITH5,8,Emilia-Romagna
 2026-11-26,Pfizer/BioNTech,EMR,20-29,20,13,33,ITH,ITH5,8,Emilia-Romagna
-2026-11-26,Pfizer/BioNTech,EMR,30-39,27,47,74,ITH,ITH5,8,Emilia-Romagna
+2026-11-26,Pfizer/BioNTech,EMR,30-39,28,47,75,ITH,ITH5,8,Emilia-Romagna
 2026-11-26,Pfizer/BioNTech,EMR,40-49,62,56,118,ITH,ITH5,8,Emilia-Romagna
 2026-11-26,Pfizer/BioNTech,EMR,50-59,82,99,181,ITH,ITH5,8,Emilia-Romagna
-2026-11-26,Pfizer/BioNTech,EMR,60-69,234,236,470,ITH,ITH5,8,Emilia-Romagna
-2026-11-26,Pfizer/BioNTech,EMR,70-79,350,315,665,ITH,ITH5,8,Emilia-Romagna
-2026-11-26,Pfizer/BioNTech,EMR,80-89,286,312,598,ITH,ITH5,8,Emilia-Romagna
+2026-11-26,Pfizer/BioNTech,EMR,60-69,234,237,471,ITH,ITH5,8,Emilia-Romagna
+2026-11-26,Pfizer/BioNTech,EMR,70-79,350,316,666,ITH,ITH5,8,Emilia-Romagna
+2026-11-26,Pfizer/BioNTech,EMR,80-89,288,313,601,ITH,ITH5,8,Emilia-Romagna
 2026-11-26,Pfizer/BioNTech,EMR,90+,71,127,198,ITH,ITH5,8,Emilia-Romagna
 2026-11-26,Pfizer/BioNTech,FVG,12-19,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-26,Pfizer/BioNTech,FVG,20-29,4,1,5,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3533,7 +3541,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-26,Pfizer/BioNTech,TOS,40-49,26,19,45,ITI,ITI1,9,Toscana
 2026-11-26,Pfizer/BioNTech,TOS,50-59,36,42,78,ITI,ITI1,9,Toscana
 2026-11-26,Pfizer/BioNTech,TOS,60-69,89,92,181,ITI,ITI1,9,Toscana
-2026-11-26,Pfizer/BioNTech,TOS,70-79,77,87,164,ITI,ITI1,9,Toscana
+2026-11-26,Pfizer/BioNTech,TOS,70-79,77,88,165,ITI,ITI1,9,Toscana
 2026-11-26,Pfizer/BioNTech,TOS,80-89,59,87,146,ITI,ITI1,9,Toscana
 2026-11-26,Pfizer/BioNTech,TOS,90+,4,17,21,ITI,ITI1,9,Toscana
 2026-11-26,Pfizer/BioNTech,UMB,20-29,1,0,1,ITI,ITI2,10,Umbria
@@ -3553,8 +3561,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-26,Pfizer/BioNTech,VEN,40-49,12,14,26,ITH,ITH3,5,Veneto
 2026-11-26,Pfizer/BioNTech,VEN,50-59,12,22,34,ITH,ITH3,5,Veneto
 2026-11-26,Pfizer/BioNTech,VEN,60-69,39,33,72,ITH,ITH3,5,Veneto
-2026-11-26,Pfizer/BioNTech,VEN,70-79,28,30,58,ITH,ITH3,5,Veneto
-2026-11-26,Pfizer/BioNTech,VEN,80-89,22,49,71,ITH,ITH3,5,Veneto
+2026-11-26,Pfizer/BioNTech,VEN,70-79,28,31,59,ITH,ITH3,5,Veneto
+2026-11-26,Pfizer/BioNTech,VEN,80-89,23,50,73,ITH,ITH3,5,Veneto
 2026-11-26,Pfizer/BioNTech,VEN,90+,8,32,40,ITH,ITH3,5,Veneto
 2026-11-27,Pfizer Pediatrico,EMR,05-11,2,1,3,ITH,ITH5,8,Emilia-Romagna
 2026-11-27,Pfizer Pediatrico,PAB,05-11,0,1,1,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -3569,10 +3577,10 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-27,Pfizer/BioNTech,EMR,20-29,14,19,33,ITH,ITH5,8,Emilia-Romagna
 2026-11-27,Pfizer/BioNTech,EMR,30-39,17,26,43,ITH,ITH5,8,Emilia-Romagna
 2026-11-27,Pfizer/BioNTech,EMR,40-49,28,34,62,ITH,ITH5,8,Emilia-Romagna
-2026-11-27,Pfizer/BioNTech,EMR,50-59,64,70,134,ITH,ITH5,8,Emilia-Romagna
-2026-11-27,Pfizer/BioNTech,EMR,60-69,169,165,334,ITH,ITH5,8,Emilia-Romagna
-2026-11-27,Pfizer/BioNTech,EMR,70-79,265,248,513,ITH,ITH5,8,Emilia-Romagna
-2026-11-27,Pfizer/BioNTech,EMR,80-89,206,262,468,ITH,ITH5,8,Emilia-Romagna
+2026-11-27,Pfizer/BioNTech,EMR,50-59,64,71,135,ITH,ITH5,8,Emilia-Romagna
+2026-11-27,Pfizer/BioNTech,EMR,60-69,170,168,338,ITH,ITH5,8,Emilia-Romagna
+2026-11-27,Pfizer/BioNTech,EMR,70-79,265,249,514,ITH,ITH5,8,Emilia-Romagna
+2026-11-27,Pfizer/BioNTech,EMR,80-89,207,263,470,ITH,ITH5,8,Emilia-Romagna
 2026-11-27,Pfizer/BioNTech,EMR,90+,47,121,168,ITH,ITH5,8,Emilia-Romagna
 2026-11-27,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-27,Pfizer/BioNTech,FVG,20-29,3,3,6,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3585,12 +3593,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-27,Pfizer/BioNTech,FVG,90+,4,16,20,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-11-27,Pfizer/BioNTech,LOM,12-19,5,4,9,ITC,ITC4,3,Lombardia
 2026-11-27,Pfizer/BioNTech,LOM,20-29,15,17,32,ITC,ITC4,3,Lombardia
-2026-11-27,Pfizer/BioNTech,LOM,30-39,31,36,67,ITC,ITC4,3,Lombardia
+2026-11-27,Pfizer/BioNTech,LOM,30-39,31,37,68,ITC,ITC4,3,Lombardia
 2026-11-27,Pfizer/BioNTech,LOM,40-49,51,42,93,ITC,ITC4,3,Lombardia
-2026-11-27,Pfizer/BioNTech,LOM,50-59,82,73,155,ITC,ITC4,3,Lombardia
+2026-11-27,Pfizer/BioNTech,LOM,50-59,82,74,156,ITC,ITC4,3,Lombardia
 2026-11-27,Pfizer/BioNTech,LOM,60-69,133,145,278,ITC,ITC4,3,Lombardia
-2026-11-27,Pfizer/BioNTech,LOM,70-79,191,184,375,ITC,ITC4,3,Lombardia
-2026-11-27,Pfizer/BioNTech,LOM,80-89,142,176,318,ITC,ITC4,3,Lombardia
+2026-11-27,Pfizer/BioNTech,LOM,70-79,193,186,379,ITC,ITC4,3,Lombardia
+2026-11-27,Pfizer/BioNTech,LOM,80-89,142,178,320,ITC,ITC4,3,Lombardia
 2026-11-27,Pfizer/BioNTech,LOM,90+,23,94,117,ITC,ITC4,3,Lombardia
 2026-11-27,Pfizer/BioNTech,PAB,40-49,1,2,3,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-27,Pfizer/BioNTech,PAB,50-59,1,3,4,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -3669,11 +3677,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-28,Pfizer/BioNTech,PIE,12-19,2,2,4,ITC,ITC1,1,Piemonte
 2026-11-28,Pfizer/BioNTech,PIE,20-29,2,5,7,ITC,ITC1,1,Piemonte
 2026-11-28,Pfizer/BioNTech,PIE,30-39,5,6,11,ITC,ITC1,1,Piemonte
-2026-11-28,Pfizer/BioNTech,PIE,40-49,10,12,22,ITC,ITC1,1,Piemonte
-2026-11-28,Pfizer/BioNTech,PIE,50-59,32,28,60,ITC,ITC1,1,Piemonte
-2026-11-28,Pfizer/BioNTech,PIE,60-69,51,56,107,ITC,ITC1,1,Piemonte
+2026-11-28,Pfizer/BioNTech,PIE,40-49,11,12,23,ITC,ITC1,1,Piemonte
+2026-11-28,Pfizer/BioNTech,PIE,50-59,32,29,61,ITC,ITC1,1,Piemonte
+2026-11-28,Pfizer/BioNTech,PIE,60-69,52,57,109,ITC,ITC1,1,Piemonte
 2026-11-28,Pfizer/BioNTech,PIE,70-79,64,57,121,ITC,ITC1,1,Piemonte
-2026-11-28,Pfizer/BioNTech,PIE,80-89,34,34,68,ITC,ITC1,1,Piemonte
+2026-11-28,Pfizer/BioNTech,PIE,80-89,35,35,70,ITC,ITC1,1,Piemonte
 2026-11-28,Pfizer/BioNTech,PIE,90+,7,14,21,ITC,ITC1,1,Piemonte
 2026-11-28,Pfizer/BioNTech,TOS,20-29,0,3,3,ITI,ITI1,9,Toscana
 2026-11-28,Pfizer/BioNTech,TOS,30-39,1,1,2,ITI,ITI1,9,Toscana
@@ -3728,11 +3736,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-30,Pfizer/BioNTech,ABR,90+,1,0,1,ITF,ITF1,13,Abruzzo
 2026-11-30,Pfizer/BioNTech,EMR,12-19,1,4,5,ITH,ITH5,8,Emilia-Romagna
 2026-11-30,Pfizer/BioNTech,EMR,20-29,12,16,28,ITH,ITH5,8,Emilia-Romagna
-2026-11-30,Pfizer/BioNTech,EMR,30-39,17,25,42,ITH,ITH5,8,Emilia-Romagna
+2026-11-30,Pfizer/BioNTech,EMR,30-39,17,26,43,ITH,ITH5,8,Emilia-Romagna
 2026-11-30,Pfizer/BioNTech,EMR,40-49,17,32,49,ITH,ITH5,8,Emilia-Romagna
-2026-11-30,Pfizer/BioNTech,EMR,50-59,41,60,101,ITH,ITH5,8,Emilia-Romagna
+2026-11-30,Pfizer/BioNTech,EMR,50-59,41,61,102,ITH,ITH5,8,Emilia-Romagna
 2026-11-30,Pfizer/BioNTech,EMR,60-69,153,145,298,ITH,ITH5,8,Emilia-Romagna
-2026-11-30,Pfizer/BioNTech,EMR,70-79,183,168,351,ITH,ITH5,8,Emilia-Romagna
+2026-11-30,Pfizer/BioNTech,EMR,70-79,184,168,352,ITH,ITH5,8,Emilia-Romagna
 2026-11-30,Pfizer/BioNTech,EMR,80-89,145,171,316,ITH,ITH5,8,Emilia-Romagna
 2026-11-30,Pfizer/BioNTech,EMR,90+,28,87,115,ITH,ITH5,8,Emilia-Romagna
 2026-11-30,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3748,11 +3756,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-30,Pfizer/BioNTech,LOM,20-29,15,9,24,ITC,ITC4,3,Lombardia
 2026-11-30,Pfizer/BioNTech,LOM,30-39,22,14,36,ITC,ITC4,3,Lombardia
 2026-11-30,Pfizer/BioNTech,LOM,40-49,37,26,63,ITC,ITC4,3,Lombardia
-2026-11-30,Pfizer/BioNTech,LOM,50-59,65,59,124,ITC,ITC4,3,Lombardia
+2026-11-30,Pfizer/BioNTech,LOM,50-59,66,59,125,ITC,ITC4,3,Lombardia
 2026-11-30,Pfizer/BioNTech,LOM,60-69,122,122,244,ITC,ITC4,3,Lombardia
-2026-11-30,Pfizer/BioNTech,LOM,70-79,150,160,310,ITC,ITC4,3,Lombardia
-2026-11-30,Pfizer/BioNTech,LOM,80-89,120,219,339,ITC,ITC4,3,Lombardia
-2026-11-30,Pfizer/BioNTech,LOM,90+,31,175,206,ITC,ITC4,3,Lombardia
+2026-11-30,Pfizer/BioNTech,LOM,70-79,151,162,313,ITC,ITC4,3,Lombardia
+2026-11-30,Pfizer/BioNTech,LOM,80-89,123,226,349,ITC,ITC4,3,Lombardia
+2026-11-30,Pfizer/BioNTech,LOM,90+,32,181,213,ITC,ITC4,3,Lombardia
 2026-11-30,Pfizer/BioNTech,PAB,12-19,2,1,3,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-30,Pfizer/BioNTech,PAB,20-29,1,4,5,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
 2026-11-30,Pfizer/BioNTech,PAB,30-39,1,3,4,ITH,ITH1,4,Provincia Autonoma Bolzano / Bozen
@@ -3768,9 +3776,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-11-30,Pfizer/BioNTech,PIE,40-49,12,18,30,ITC,ITC1,1,Piemonte
 2026-11-30,Pfizer/BioNTech,PIE,50-59,28,32,60,ITC,ITC1,1,Piemonte
 2026-11-30,Pfizer/BioNTech,PIE,60-69,66,61,127,ITC,ITC1,1,Piemonte
-2026-11-30,Pfizer/BioNTech,PIE,70-79,75,73,148,ITC,ITC1,1,Piemonte
-2026-11-30,Pfizer/BioNTech,PIE,80-89,43,66,109,ITC,ITC1,1,Piemonte
-2026-11-30,Pfizer/BioNTech,PIE,90+,10,33,43,ITC,ITC1,1,Piemonte
+2026-11-30,Pfizer/BioNTech,PIE,70-79,76,73,149,ITC,ITC1,1,Piemonte
+2026-11-30,Pfizer/BioNTech,PIE,80-89,44,66,110,ITC,ITC1,1,Piemonte
+2026-11-30,Pfizer/BioNTech,PIE,90+,10,35,45,ITC,ITC1,1,Piemonte
 2026-11-30,Pfizer/BioNTech,SIC,40-49,0,1,1,ITG,ITG1,19,Sicilia
 2026-11-30,Pfizer/BioNTech,SIC,60-69,1,0,1,ITG,ITG1,19,Sicilia
 2026-11-30,Pfizer/BioNTech,SIC,70-79,2,2,4,ITG,ITG1,19,Sicilia
@@ -3806,21 +3814,21 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-01,Pfizer/BioNTech,EMR,12-19,0,2,2,ITH,ITH5,8,Emilia-Romagna
 2026-12-01,Pfizer/BioNTech,EMR,20-29,10,8,18,ITH,ITH5,8,Emilia-Romagna
 2026-12-01,Pfizer/BioNTech,EMR,30-39,31,24,55,ITH,ITH5,8,Emilia-Romagna
-2026-12-01,Pfizer/BioNTech,EMR,40-49,35,36,71,ITH,ITH5,8,Emilia-Romagna
-2026-12-01,Pfizer/BioNTech,EMR,50-59,59,61,120,ITH,ITH5,8,Emilia-Romagna
-2026-12-01,Pfizer/BioNTech,EMR,60-69,155,126,281,ITH,ITH5,8,Emilia-Romagna
-2026-12-01,Pfizer/BioNTech,EMR,70-79,208,198,406,ITH,ITH5,8,Emilia-Romagna
-2026-12-01,Pfizer/BioNTech,EMR,80-89,139,171,310,ITH,ITH5,8,Emilia-Romagna
-2026-12-01,Pfizer/BioNTech,EMR,90+,29,60,89,ITH,ITH5,8,Emilia-Romagna
+2026-12-01,Pfizer/BioNTech,EMR,40-49,36,36,72,ITH,ITH5,8,Emilia-Romagna
+2026-12-01,Pfizer/BioNTech,EMR,50-59,60,61,121,ITH,ITH5,8,Emilia-Romagna
+2026-12-01,Pfizer/BioNTech,EMR,60-69,155,128,283,ITH,ITH5,8,Emilia-Romagna
+2026-12-01,Pfizer/BioNTech,EMR,70-79,212,200,412,ITH,ITH5,8,Emilia-Romagna
+2026-12-01,Pfizer/BioNTech,EMR,80-89,140,171,311,ITH,ITH5,8,Emilia-Romagna
+2026-12-01,Pfizer/BioNTech,EMR,90+,29,61,90,ITH,ITH5,8,Emilia-Romagna
 2026-12-01,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,20-29,1,5,6,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,30-39,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,40-49,3,3,6,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,50-59,12,10,22,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,60-69,18,25,43,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,70-79,33,39,72,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,80-89,17,16,33,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-01,Pfizer/BioNTech,FVG,90+,3,5,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,20-29,4,5,9,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,30-39,2,3,5,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,40-49,4,4,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,50-59,20,18,38,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,60-69,34,38,72,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,70-79,38,45,83,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,80-89,20,21,41,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-01,Pfizer/BioNTech,FVG,90+,3,11,14,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-01,Pfizer/BioNTech,LOM,12-19,5,6,11,ITC,ITC4,3,Lombardia
 2026-12-01,Pfizer/BioNTech,LOM,20-29,19,27,46,ITC,ITC4,3,Lombardia
 2026-12-01,Pfizer/BioNTech,LOM,30-39,30,36,66,ITC,ITC4,3,Lombardia
@@ -3842,9 +3850,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-01,Pfizer/BioNTech,PIE,30-39,11,8,19,ITC,ITC1,1,Piemonte
 2026-12-01,Pfizer/BioNTech,PIE,40-49,18,10,28,ITC,ITC1,1,Piemonte
 2026-12-01,Pfizer/BioNTech,PIE,50-59,20,16,36,ITC,ITC1,1,Piemonte
-2026-12-01,Pfizer/BioNTech,PIE,60-69,61,71,132,ITC,ITC1,1,Piemonte
-2026-12-01,Pfizer/BioNTech,PIE,70-79,96,93,189,ITC,ITC1,1,Piemonte
-2026-12-01,Pfizer/BioNTech,PIE,80-89,59,91,150,ITC,ITC1,1,Piemonte
+2026-12-01,Pfizer/BioNTech,PIE,60-69,61,72,133,ITC,ITC1,1,Piemonte
+2026-12-01,Pfizer/BioNTech,PIE,70-79,97,94,191,ITC,ITC1,1,Piemonte
+2026-12-01,Pfizer/BioNTech,PIE,80-89,60,92,152,ITC,ITC1,1,Piemonte
 2026-12-01,Pfizer/BioNTech,PIE,90+,15,50,65,ITC,ITC1,1,Piemonte
 2026-12-01,Pfizer/BioNTech,SIC,20-29,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-01,Pfizer/BioNTech,SIC,60-69,1,0,1,ITG,ITG1,19,Sicilia
@@ -3873,7 +3881,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-01,Pfizer/BioNTech,VEN,50-59,15,17,32,ITH,ITH3,5,Veneto
 2026-12-01,Pfizer/BioNTech,VEN,60-69,29,23,52,ITH,ITH3,5,Veneto
 2026-12-01,Pfizer/BioNTech,VEN,70-79,20,20,40,ITH,ITH3,5,Veneto
-2026-12-01,Pfizer/BioNTech,VEN,80-89,23,47,70,ITH,ITH3,5,Veneto
+2026-12-01,Pfizer/BioNTech,VEN,80-89,24,47,71,ITH,ITH3,5,Veneto
 2026-12-01,Pfizer/BioNTech,VEN,90+,4,45,49,ITH,ITH3,5,Veneto
 2026-12-02,Pfizer Pediatrico,EMR,05-11,1,0,1,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer Pediatrico,FVG,05-11,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3881,12 +3889,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-02,Pfizer Pediatrico,VEN,05-11,1,2,3,ITH,ITH3,5,Veneto
 2026-12-02,Pfizer/BioNTech,EMR,12-19,5,0,5,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer/BioNTech,EMR,20-29,10,22,32,ITH,ITH5,8,Emilia-Romagna
-2026-12-02,Pfizer/BioNTech,EMR,30-39,24,24,48,ITH,ITH5,8,Emilia-Romagna
+2026-12-02,Pfizer/BioNTech,EMR,30-39,24,25,49,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer/BioNTech,EMR,40-49,32,23,55,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer/BioNTech,EMR,50-59,40,69,109,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer/BioNTech,EMR,60-69,135,130,265,ITH,ITH5,8,Emilia-Romagna
-2026-12-02,Pfizer/BioNTech,EMR,70-79,190,194,384,ITH,ITH5,8,Emilia-Romagna
-2026-12-02,Pfizer/BioNTech,EMR,80-89,143,192,335,ITH,ITH5,8,Emilia-Romagna
+2026-12-02,Pfizer/BioNTech,EMR,70-79,190,196,386,ITH,ITH5,8,Emilia-Romagna
+2026-12-02,Pfizer/BioNTech,EMR,80-89,144,192,336,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer/BioNTech,EMR,90+,36,82,118,ITH,ITH5,8,Emilia-Romagna
 2026-12-02,Pfizer/BioNTech,FVG,20-29,4,3,7,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-02,Pfizer/BioNTech,FVG,30-39,2,5,7,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3901,7 +3909,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-02,Pfizer/BioNTech,LOM,30-39,20,27,47,ITC,ITC4,3,Lombardia
 2026-12-02,Pfizer/BioNTech,LOM,40-49,26,25,51,ITC,ITC4,3,Lombardia
 2026-12-02,Pfizer/BioNTech,LOM,50-59,67,55,122,ITC,ITC4,3,Lombardia
-2026-12-02,Pfizer/BioNTech,LOM,60-69,113,107,220,ITC,ITC4,3,Lombardia
+2026-12-02,Pfizer/BioNTech,LOM,60-69,114,107,221,ITC,ITC4,3,Lombardia
 2026-12-02,Pfizer/BioNTech,LOM,70-79,146,151,297,ITC,ITC4,3,Lombardia
 2026-12-02,Pfizer/BioNTech,LOM,80-89,113,220,333,ITC,ITC4,3,Lombardia
 2026-12-02,Pfizer/BioNTech,LOM,90+,42,150,192,ITC,ITC4,3,Lombardia
@@ -3919,9 +3927,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-02,Pfizer/BioNTech,PIE,40-49,12,11,23,ITC,ITC1,1,Piemonte
 2026-12-02,Pfizer/BioNTech,PIE,50-59,21,16,37,ITC,ITC1,1,Piemonte
 2026-12-02,Pfizer/BioNTech,PIE,60-69,47,49,96,ITC,ITC1,1,Piemonte
-2026-12-02,Pfizer/BioNTech,PIE,70-79,83,81,164,ITC,ITC1,1,Piemonte
-2026-12-02,Pfizer/BioNTech,PIE,80-89,55,83,138,ITC,ITC1,1,Piemonte
-2026-12-02,Pfizer/BioNTech,PIE,90+,17,46,63,ITC,ITC1,1,Piemonte
+2026-12-02,Pfizer/BioNTech,PIE,70-79,84,81,165,ITC,ITC1,1,Piemonte
+2026-12-02,Pfizer/BioNTech,PIE,80-89,55,85,140,ITC,ITC1,1,Piemonte
+2026-12-02,Pfizer/BioNTech,PIE,90+,17,47,64,ITC,ITC1,1,Piemonte
 2026-12-02,Pfizer/BioNTech,SIC,60-69,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-02,Pfizer/BioNTech,SIC,70-79,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-02,Pfizer/BioNTech,SIC,80-89,0,3,3,ITG,ITG1,19,Sicilia
@@ -3938,7 +3946,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-02,Pfizer/BioNTech,UMB,30-39,2,0,2,ITI,ITI2,10,Umbria
 2026-12-02,Pfizer/BioNTech,UMB,40-49,0,2,2,ITI,ITI2,10,Umbria
 2026-12-02,Pfizer/BioNTech,UMB,50-59,3,1,4,ITI,ITI2,10,Umbria
-2026-12-02,Pfizer/BioNTech,UMB,60-69,10,15,25,ITI,ITI2,10,Umbria
+2026-12-02,Pfizer/BioNTech,UMB,60-69,11,15,26,ITI,ITI2,10,Umbria
 2026-12-02,Pfizer/BioNTech,UMB,70-79,19,11,30,ITI,ITI2,10,Umbria
 2026-12-02,Pfizer/BioNTech,UMB,80-89,5,8,13,ITI,ITI2,10,Umbria
 2026-12-02,Pfizer/BioNTech,UMB,90+,1,0,1,ITI,ITI2,10,Umbria
@@ -3946,11 +3954,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-02,Pfizer/BioNTech,VEN,20-29,6,11,17,ITH,ITH3,5,Veneto
 2026-12-02,Pfizer/BioNTech,VEN,30-39,5,9,14,ITH,ITH3,5,Veneto
 2026-12-02,Pfizer/BioNTech,VEN,40-49,5,10,15,ITH,ITH3,5,Veneto
-2026-12-02,Pfizer/BioNTech,VEN,50-59,9,12,21,ITH,ITH3,5,Veneto
-2026-12-02,Pfizer/BioNTech,VEN,60-69,29,15,44,ITH,ITH3,5,Veneto
+2026-12-02,Pfizer/BioNTech,VEN,50-59,8,12,20,ITH,ITH3,5,Veneto
+2026-12-02,Pfizer/BioNTech,VEN,60-69,29,16,45,ITH,ITH3,5,Veneto
 2026-12-02,Pfizer/BioNTech,VEN,70-79,16,21,37,ITH,ITH3,5,Veneto
-2026-12-02,Pfizer/BioNTech,VEN,80-89,14,21,35,ITH,ITH3,5,Veneto
-2026-12-02,Pfizer/BioNTech,VEN,90+,4,12,16,ITH,ITH3,5,Veneto
+2026-12-02,Pfizer/BioNTech,VEN,80-89,18,25,43,ITH,ITH3,5,Veneto
+2026-12-02,Pfizer/BioNTech,VEN,90+,4,17,21,ITH,ITH3,5,Veneto
 2026-12-03,Pfizer Pediatrico,EMR,05-11,4,2,6,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer Pediatrico,FVG,05-11,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer Pediatrico,PIE,05-11,0,2,2,ITC,ITC1,1,Piemonte
@@ -3958,11 +3966,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-03,Pfizer/BioNTech,EMR,20-29,15,17,32,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer/BioNTech,EMR,30-39,27,27,54,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer/BioNTech,EMR,40-49,39,34,73,ITH,ITH5,8,Emilia-Romagna
-2026-12-03,Pfizer/BioNTech,EMR,50-59,69,72,141,ITH,ITH5,8,Emilia-Romagna
+2026-12-03,Pfizer/BioNTech,EMR,50-59,70,72,142,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer/BioNTech,EMR,60-69,171,145,316,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer/BioNTech,EMR,70-79,209,234,443,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer/BioNTech,EMR,80-89,193,206,399,ITH,ITH5,8,Emilia-Romagna
-2026-12-03,Pfizer/BioNTech,EMR,90+,47,70,117,ITH,ITH5,8,Emilia-Romagna
+2026-12-03,Pfizer/BioNTech,EMR,90+,47,71,118,ITH,ITH5,8,Emilia-Romagna
 2026-12-03,Pfizer/BioNTech,FVG,12-19,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer/BioNTech,FVG,20-29,3,2,5,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer/BioNTech,FVG,30-39,3,12,15,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -3970,26 +3978,26 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-03,Pfizer/BioNTech,FVG,50-59,11,10,21,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer/BioNTech,FVG,60-69,23,30,53,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer/BioNTech,FVG,70-79,44,39,83,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-03,Pfizer/BioNTech,FVG,80-89,26,34,60,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-03,Pfizer/BioNTech,FVG,80-89,26,35,61,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer/BioNTech,FVG,90+,3,9,12,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-03,Pfizer/BioNTech,LOM,12-19,4,4,8,ITC,ITC4,3,Lombardia
 2026-12-03,Pfizer/BioNTech,LOM,20-29,11,25,36,ITC,ITC4,3,Lombardia
 2026-12-03,Pfizer/BioNTech,LOM,30-39,18,36,54,ITC,ITC4,3,Lombardia
 2026-12-03,Pfizer/BioNTech,LOM,40-49,39,49,88,ITC,ITC4,3,Lombardia
-2026-12-03,Pfizer/BioNTech,LOM,50-59,41,49,90,ITC,ITC4,3,Lombardia
+2026-12-03,Pfizer/BioNTech,LOM,50-59,42,49,91,ITC,ITC4,3,Lombardia
 2026-12-03,Pfizer/BioNTech,LOM,60-69,102,114,216,ITC,ITC4,3,Lombardia
-2026-12-03,Pfizer/BioNTech,LOM,70-79,163,162,325,ITC,ITC4,3,Lombardia
-2026-12-03,Pfizer/BioNTech,LOM,80-89,126,200,326,ITC,ITC4,3,Lombardia
-2026-12-03,Pfizer/BioNTech,LOM,90+,37,168,205,ITC,ITC4,3,Lombardia
+2026-12-03,Pfizer/BioNTech,LOM,70-79,163,165,328,ITC,ITC4,3,Lombardia
+2026-12-03,Pfizer/BioNTech,LOM,80-89,129,207,336,ITC,ITC4,3,Lombardia
+2026-12-03,Pfizer/BioNTech,LOM,90+,40,176,216,ITC,ITC4,3,Lombardia
 2026-12-03,Pfizer/BioNTech,PIE,12-19,1,0,1,ITC,ITC1,1,Piemonte
 2026-12-03,Pfizer/BioNTech,PIE,20-29,6,2,8,ITC,ITC1,1,Piemonte
 2026-12-03,Pfizer/BioNTech,PIE,30-39,9,12,21,ITC,ITC1,1,Piemonte
 2026-12-03,Pfizer/BioNTech,PIE,40-49,11,17,28,ITC,ITC1,1,Piemonte
-2026-12-03,Pfizer/BioNTech,PIE,50-59,29,49,78,ITC,ITC1,1,Piemonte
-2026-12-03,Pfizer/BioNTech,PIE,60-69,88,75,163,ITC,ITC1,1,Piemonte
+2026-12-03,Pfizer/BioNTech,PIE,50-59,29,50,79,ITC,ITC1,1,Piemonte
+2026-12-03,Pfizer/BioNTech,PIE,60-69,89,75,164,ITC,ITC1,1,Piemonte
 2026-12-03,Pfizer/BioNTech,PIE,70-79,142,123,265,ITC,ITC1,1,Piemonte
-2026-12-03,Pfizer/BioNTech,PIE,80-89,79,83,162,ITC,ITC1,1,Piemonte
-2026-12-03,Pfizer/BioNTech,PIE,90+,14,42,56,ITC,ITC1,1,Piemonte
+2026-12-03,Pfizer/BioNTech,PIE,80-89,82,91,173,ITC,ITC1,1,Piemonte
+2026-12-03,Pfizer/BioNTech,PIE,90+,16,43,59,ITC,ITC1,1,Piemonte
 2026-12-03,Pfizer/BioNTech,SIC,60-69,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-03,Pfizer/BioNTech,SIC,70-79,1,0,1,ITG,ITG1,19,Sicilia
 2026-12-03,Pfizer/BioNTech,TOS,12-19,2,1,3,ITI,ITI1,9,Toscana
@@ -3999,7 +4007,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-03,Pfizer/BioNTech,TOS,50-59,21,36,57,ITI,ITI1,9,Toscana
 2026-12-03,Pfizer/BioNTech,TOS,60-69,57,45,102,ITI,ITI1,9,Toscana
 2026-12-03,Pfizer/BioNTech,TOS,70-79,40,42,82,ITI,ITI1,9,Toscana
-2026-12-03,Pfizer/BioNTech,TOS,80-89,43,54,97,ITI,ITI1,9,Toscana
+2026-12-03,Pfizer/BioNTech,TOS,80-89,44,54,98,ITI,ITI1,9,Toscana
 2026-12-03,Pfizer/BioNTech,TOS,90+,5,14,19,ITI,ITI1,9,Toscana
 2026-12-03,Pfizer/BioNTech,UMB,40-49,0,3,3,ITI,ITI2,10,Umbria
 2026-12-03,Pfizer/BioNTech,UMB,50-59,0,3,3,ITI,ITI2,10,Umbria
@@ -4012,19 +4020,19 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-03,Pfizer/BioNTech,VEN,40-49,8,7,15,ITH,ITH3,5,Veneto
 2026-12-03,Pfizer/BioNTech,VEN,50-59,5,10,15,ITH,ITH3,5,Veneto
 2026-12-03,Pfizer/BioNTech,VEN,60-69,18,19,37,ITH,ITH3,5,Veneto
-2026-12-03,Pfizer/BioNTech,VEN,70-79,11,12,23,ITH,ITH3,5,Veneto
+2026-12-03,Pfizer/BioNTech,VEN,70-79,10,12,22,ITH,ITH3,5,Veneto
 2026-12-03,Pfizer/BioNTech,VEN,80-89,20,23,43,ITH,ITH3,5,Veneto
 2026-12-03,Pfizer/BioNTech,VEN,90+,5,12,17,ITH,ITH3,5,Veneto
 2026-12-04,Pfizer Pediatrico,EMR,05-11,0,1,1,ITH,ITH5,8,Emilia-Romagna
 2026-12-04,Pfizer/BioNTech,EMR,12-19,1,4,5,ITH,ITH5,8,Emilia-Romagna
 2026-12-04,Pfizer/BioNTech,EMR,20-29,14,11,25,ITH,ITH5,8,Emilia-Romagna
 2026-12-04,Pfizer/BioNTech,EMR,30-39,23,27,50,ITH,ITH5,8,Emilia-Romagna
-2026-12-04,Pfizer/BioNTech,EMR,40-49,26,27,53,ITH,ITH5,8,Emilia-Romagna
-2026-12-04,Pfizer/BioNTech,EMR,50-59,54,59,113,ITH,ITH5,8,Emilia-Romagna
-2026-12-04,Pfizer/BioNTech,EMR,60-69,129,155,284,ITH,ITH5,8,Emilia-Romagna
-2026-12-04,Pfizer/BioNTech,EMR,70-79,235,202,437,ITH,ITH5,8,Emilia-Romagna
-2026-12-04,Pfizer/BioNTech,EMR,80-89,170,158,328,ITH,ITH5,8,Emilia-Romagna
-2026-12-04,Pfizer/BioNTech,EMR,90+,32,60,92,ITH,ITH5,8,Emilia-Romagna
+2026-12-04,Pfizer/BioNTech,EMR,40-49,27,28,55,ITH,ITH5,8,Emilia-Romagna
+2026-12-04,Pfizer/BioNTech,EMR,50-59,55,60,115,ITH,ITH5,8,Emilia-Romagna
+2026-12-04,Pfizer/BioNTech,EMR,60-69,131,159,290,ITH,ITH5,8,Emilia-Romagna
+2026-12-04,Pfizer/BioNTech,EMR,70-79,239,208,447,ITH,ITH5,8,Emilia-Romagna
+2026-12-04,Pfizer/BioNTech,EMR,80-89,180,166,346,ITH,ITH5,8,Emilia-Romagna
+2026-12-04,Pfizer/BioNTech,EMR,90+,33,68,101,ITH,ITH5,8,Emilia-Romagna
 2026-12-04,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-04,Pfizer/BioNTech,FVG,20-29,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-04,Pfizer/BioNTech,FVG,30-39,5,2,7,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4039,19 +4047,19 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-04,Pfizer/BioNTech,LOM,30-39,25,12,37,ITC,ITC4,3,Lombardia
 2026-12-04,Pfizer/BioNTech,LOM,40-49,28,24,52,ITC,ITC4,3,Lombardia
 2026-12-04,Pfizer/BioNTech,LOM,50-59,52,48,100,ITC,ITC4,3,Lombardia
-2026-12-04,Pfizer/BioNTech,LOM,60-69,104,107,211,ITC,ITC4,3,Lombardia
-2026-12-04,Pfizer/BioNTech,LOM,70-79,158,180,338,ITC,ITC4,3,Lombardia
-2026-12-04,Pfizer/BioNTech,LOM,80-89,138,214,352,ITC,ITC4,3,Lombardia
-2026-12-04,Pfizer/BioNTech,LOM,90+,34,124,158,ITC,ITC4,3,Lombardia
+2026-12-04,Pfizer/BioNTech,LOM,60-69,105,107,212,ITC,ITC4,3,Lombardia
+2026-12-04,Pfizer/BioNTech,LOM,70-79,159,180,339,ITC,ITC4,3,Lombardia
+2026-12-04,Pfizer/BioNTech,LOM,80-89,141,217,358,ITC,ITC4,3,Lombardia
+2026-12-04,Pfizer/BioNTech,LOM,90+,35,127,162,ITC,ITC4,3,Lombardia
 2026-12-04,Pfizer/BioNTech,PIE,12-19,0,1,1,ITC,ITC1,1,Piemonte
 2026-12-04,Pfizer/BioNTech,PIE,20-29,6,1,7,ITC,ITC1,1,Piemonte
 2026-12-04,Pfizer/BioNTech,PIE,30-39,13,14,27,ITC,ITC1,1,Piemonte
 2026-12-04,Pfizer/BioNTech,PIE,40-49,7,13,20,ITC,ITC1,1,Piemonte
 2026-12-04,Pfizer/BioNTech,PIE,50-59,20,32,52,ITC,ITC1,1,Piemonte
-2026-12-04,Pfizer/BioNTech,PIE,60-69,80,81,161,ITC,ITC1,1,Piemonte
-2026-12-04,Pfizer/BioNTech,PIE,70-79,107,99,206,ITC,ITC1,1,Piemonte
-2026-12-04,Pfizer/BioNTech,PIE,80-89,64,101,165,ITC,ITC1,1,Piemonte
-2026-12-04,Pfizer/BioNTech,PIE,90+,17,41,58,ITC,ITC1,1,Piemonte
+2026-12-04,Pfizer/BioNTech,PIE,60-69,80,82,162,ITC,ITC1,1,Piemonte
+2026-12-04,Pfizer/BioNTech,PIE,70-79,108,100,208,ITC,ITC1,1,Piemonte
+2026-12-04,Pfizer/BioNTech,PIE,80-89,65,106,171,ITC,ITC1,1,Piemonte
+2026-12-04,Pfizer/BioNTech,PIE,90+,19,49,68,ITC,ITC1,1,Piemonte
 2026-12-04,Pfizer/BioNTech,SIC,30-39,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-04,Pfizer/BioNTech,TOS,12-19,2,1,3,ITI,ITI1,9,Toscana
 2026-12-04,Pfizer/BioNTech,TOS,20-29,3,5,8,ITI,ITI1,9,Toscana
@@ -4060,7 +4068,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-04,Pfizer/BioNTech,TOS,50-59,27,18,45,ITI,ITI1,9,Toscana
 2026-12-04,Pfizer/BioNTech,TOS,60-69,33,41,74,ITI,ITI1,9,Toscana
 2026-12-04,Pfizer/BioNTech,TOS,70-79,48,48,96,ITI,ITI1,9,Toscana
-2026-12-04,Pfizer/BioNTech,TOS,80-89,26,40,66,ITI,ITI1,9,Toscana
+2026-12-04,Pfizer/BioNTech,TOS,80-89,27,41,68,ITI,ITI1,9,Toscana
 2026-12-04,Pfizer/BioNTech,TOS,90+,4,6,10,ITI,ITI1,9,Toscana
 2026-12-04,Pfizer/BioNTech,UMB,20-29,1,2,3,ITI,ITI2,10,Umbria
 2026-12-04,Pfizer/BioNTech,UMB,30-39,2,0,2,ITI,ITI2,10,Umbria
@@ -4083,8 +4091,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-05,Pfizer/BioNTech,EMR,40-49,7,4,11,ITH,ITH5,8,Emilia-Romagna
 2026-12-05,Pfizer/BioNTech,EMR,50-59,9,8,17,ITH,ITH5,8,Emilia-Romagna
 2026-12-05,Pfizer/BioNTech,EMR,60-69,23,19,42,ITH,ITH5,8,Emilia-Romagna
-2026-12-05,Pfizer/BioNTech,EMR,70-79,41,32,73,ITH,ITH5,8,Emilia-Romagna
-2026-12-05,Pfizer/BioNTech,EMR,80-89,24,33,57,ITH,ITH5,8,Emilia-Romagna
+2026-12-05,Pfizer/BioNTech,EMR,70-79,41,33,74,ITH,ITH5,8,Emilia-Romagna
+2026-12-05,Pfizer/BioNTech,EMR,80-89,26,33,59,ITH,ITH5,8,Emilia-Romagna
 2026-12-05,Pfizer/BioNTech,EMR,90+,8,10,18,ITH,ITH5,8,Emilia-Romagna
 2026-12-05,Pfizer/BioNTech,FVG,20-29,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-05,Pfizer/BioNTech,FVG,30-39,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4122,7 +4130,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-05,Pfizer/BioNTech,UMB,60-69,3,4,7,ITI,ITI2,10,Umbria
 2026-12-05,Pfizer/BioNTech,UMB,70-79,4,3,7,ITI,ITI2,10,Umbria
 2026-12-05,Pfizer/BioNTech,UMB,80-89,2,1,3,ITI,ITI2,10,Umbria
-2026-12-05,Pfizer/BioNTech,VEN,20-29,3,0,3,ITH,ITH3,5,Veneto
+2026-12-05,Pfizer/BioNTech,VEN,20-29,4,0,4,ITH,ITH3,5,Veneto
 2026-12-05,Pfizer/BioNTech,VEN,30-39,3,2,5,ITH,ITH3,5,Veneto
 2026-12-05,Pfizer/BioNTech,VEN,40-49,1,0,1,ITH,ITH3,5,Veneto
 2026-12-05,Pfizer/BioNTech,VEN,50-59,2,0,2,ITH,ITH3,5,Veneto
@@ -4132,12 +4140,14 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-05,Pfizer/BioNTech,VEN,90+,1,0,1,ITH,ITH3,5,Veneto
 2026-12-06,Pfizer/BioNTech,EMR,30-39,2,1,3,ITH,ITH5,8,Emilia-Romagna
 2026-12-06,Pfizer/BioNTech,EMR,40-49,0,1,1,ITH,ITH5,8,Emilia-Romagna
-2026-12-06,Pfizer/BioNTech,EMR,60-69,3,2,5,ITH,ITH5,8,Emilia-Romagna
+2026-12-06,Pfizer/BioNTech,EMR,60-69,4,2,6,ITH,ITH5,8,Emilia-Romagna
 2026-12-06,Pfizer/BioNTech,EMR,70-79,6,9,15,ITH,ITH5,8,Emilia-Romagna
 2026-12-06,Pfizer/BioNTech,EMR,80-89,10,7,17,ITH,ITH5,8,Emilia-Romagna
 2026-12-06,Pfizer/BioNTech,EMR,90+,2,1,3,ITH,ITH5,8,Emilia-Romagna
-2026-12-06,Pfizer/BioNTech,FVG,60-69,3,0,3,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-06,Pfizer/BioNTech,FVG,70-79,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-06,Pfizer/BioNTech,FVG,20-29,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-06,Pfizer/BioNTech,FVG,50-59,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-06,Pfizer/BioNTech,FVG,60-69,4,2,6,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-06,Pfizer/BioNTech,FVG,70-79,4,5,9,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-06,Pfizer/BioNTech,FVG,80-89,7,9,16,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-06,Pfizer/BioNTech,FVG,90+,3,8,11,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-06,Pfizer/BioNTech,LOM,12-19,0,1,1,ITC,ITC4,3,Lombardia
@@ -4187,6 +4197,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-07,Pfizer/BioNTech,PIE,70-79,18,15,33,ITC,ITC1,1,Piemonte
 2026-12-07,Pfizer/BioNTech,PIE,80-89,17,16,33,ITC,ITC1,1,Piemonte
 2026-12-07,Pfizer/BioNTech,PIE,90+,3,6,9,ITC,ITC1,1,Piemonte
+2026-12-07,Pfizer/BioNTech,SIC,60-69,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-07,Pfizer/BioNTech,SIC,70-79,2,1,3,ITG,ITG1,19,Sicilia
 2026-12-07,Pfizer/BioNTech,SIC,90+,1,0,1,ITG,ITG1,19,Sicilia
 2026-12-07,Pfizer/BioNTech,TOS,50-59,3,1,4,ITI,ITI1,9,Toscana
@@ -4228,11 +4239,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-09,Pfizer/BioNTech,EMR,20-29,8,10,18,ITH,ITH5,8,Emilia-Romagna
 2026-12-09,Pfizer/BioNTech,EMR,30-39,11,18,29,ITH,ITH5,8,Emilia-Romagna
 2026-12-09,Pfizer/BioNTech,EMR,40-49,24,21,45,ITH,ITH5,8,Emilia-Romagna
-2026-12-09,Pfizer/BioNTech,EMR,50-59,41,42,83,ITH,ITH5,8,Emilia-Romagna
+2026-12-09,Pfizer/BioNTech,EMR,50-59,43,43,86,ITH,ITH5,8,Emilia-Romagna
 2026-12-09,Pfizer/BioNTech,EMR,60-69,90,99,189,ITH,ITH5,8,Emilia-Romagna
-2026-12-09,Pfizer/BioNTech,EMR,70-79,144,150,294,ITH,ITH5,8,Emilia-Romagna
-2026-12-09,Pfizer/BioNTech,EMR,80-89,116,139,255,ITH,ITH5,8,Emilia-Romagna
-2026-12-09,Pfizer/BioNTech,EMR,90+,22,53,75,ITH,ITH5,8,Emilia-Romagna
+2026-12-09,Pfizer/BioNTech,EMR,70-79,147,150,297,ITH,ITH5,8,Emilia-Romagna
+2026-12-09,Pfizer/BioNTech,EMR,80-89,116,141,257,ITH,ITH5,8,Emilia-Romagna
+2026-12-09,Pfizer/BioNTech,EMR,90+,22,57,79,ITH,ITH5,8,Emilia-Romagna
 2026-12-09,Pfizer/BioNTech,FVG,20-29,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-09,Pfizer/BioNTech,FVG,30-39,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-09,Pfizer/BioNTech,FVG,40-49,3,4,7,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4248,17 +4259,17 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-09,Pfizer/BioNTech,LOM,50-59,52,53,105,ITC,ITC4,3,Lombardia
 2026-12-09,Pfizer/BioNTech,LOM,60-69,128,119,247,ITC,ITC4,3,Lombardia
 2026-12-09,Pfizer/BioNTech,LOM,70-79,162,166,328,ITC,ITC4,3,Lombardia
-2026-12-09,Pfizer/BioNTech,LOM,80-89,127,160,287,ITC,ITC4,3,Lombardia
-2026-12-09,Pfizer/BioNTech,LOM,90+,21,83,104,ITC,ITC4,3,Lombardia
+2026-12-09,Pfizer/BioNTech,LOM,80-89,127,162,289,ITC,ITC4,3,Lombardia
+2026-12-09,Pfizer/BioNTech,LOM,90+,21,86,107,ITC,ITC4,3,Lombardia
 2026-12-09,Pfizer/BioNTech,PIE,12-19,0,1,1,ITC,ITC1,1,Piemonte
 2026-12-09,Pfizer/BioNTech,PIE,20-29,1,2,3,ITC,ITC1,1,Piemonte
 2026-12-09,Pfizer/BioNTech,PIE,30-39,3,7,10,ITC,ITC1,1,Piemonte
 2026-12-09,Pfizer/BioNTech,PIE,40-49,9,11,20,ITC,ITC1,1,Piemonte
 2026-12-09,Pfizer/BioNTech,PIE,50-59,12,23,35,ITC,ITC1,1,Piemonte
 2026-12-09,Pfizer/BioNTech,PIE,60-69,53,40,93,ITC,ITC1,1,Piemonte
-2026-12-09,Pfizer/BioNTech,PIE,70-79,66,68,134,ITC,ITC1,1,Piemonte
-2026-12-09,Pfizer/BioNTech,PIE,80-89,38,48,86,ITC,ITC1,1,Piemonte
-2026-12-09,Pfizer/BioNTech,PIE,90+,1,16,17,ITC,ITC1,1,Piemonte
+2026-12-09,Pfizer/BioNTech,PIE,70-79,66,70,136,ITC,ITC1,1,Piemonte
+2026-12-09,Pfizer/BioNTech,PIE,80-89,38,54,92,ITC,ITC1,1,Piemonte
+2026-12-09,Pfizer/BioNTech,PIE,90+,1,23,24,ITC,ITC1,1,Piemonte
 2026-12-09,Pfizer/BioNTech,TOS,12-19,0,1,1,ITI,ITI1,9,Toscana
 2026-12-09,Pfizer/BioNTech,TOS,20-29,4,12,16,ITI,ITI1,9,Toscana
 2026-12-09,Pfizer/BioNTech,TOS,30-39,10,12,22,ITI,ITI1,9,Toscana
@@ -4288,11 +4299,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-10,Pfizer/BioNTech,EMR,20-29,6,14,20,ITH,ITH5,8,Emilia-Romagna
 2026-12-10,Pfizer/BioNTech,EMR,30-39,21,13,34,ITH,ITH5,8,Emilia-Romagna
 2026-12-10,Pfizer/BioNTech,EMR,40-49,24,26,50,ITH,ITH5,8,Emilia-Romagna
-2026-12-10,Pfizer/BioNTech,EMR,50-59,48,44,92,ITH,ITH5,8,Emilia-Romagna
-2026-12-10,Pfizer/BioNTech,EMR,60-69,124,125,249,ITH,ITH5,8,Emilia-Romagna
-2026-12-10,Pfizer/BioNTech,EMR,70-79,178,209,387,ITH,ITH5,8,Emilia-Romagna
-2026-12-10,Pfizer/BioNTech,EMR,80-89,160,146,306,ITH,ITH5,8,Emilia-Romagna
-2026-12-10,Pfizer/BioNTech,EMR,90+,33,46,79,ITH,ITH5,8,Emilia-Romagna
+2026-12-10,Pfizer/BioNTech,EMR,50-59,49,44,93,ITH,ITH5,8,Emilia-Romagna
+2026-12-10,Pfizer/BioNTech,EMR,60-69,127,126,253,ITH,ITH5,8,Emilia-Romagna
+2026-12-10,Pfizer/BioNTech,EMR,70-79,180,210,390,ITH,ITH5,8,Emilia-Romagna
+2026-12-10,Pfizer/BioNTech,EMR,80-89,164,150,314,ITH,ITH5,8,Emilia-Romagna
+2026-12-10,Pfizer/BioNTech,EMR,90+,33,47,80,ITH,ITH5,8,Emilia-Romagna
 2026-12-10,Pfizer/BioNTech,FVG,12-19,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-10,Pfizer/BioNTech,FVG,20-29,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-10,Pfizer/BioNTech,FVG,30-39,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4341,21 +4352,21 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-10,Pfizer/BioNTech,VEN,30-39,2,1,3,ITH,ITH3,5,Veneto
 2026-12-10,Pfizer/BioNTech,VEN,50-59,1,1,2,ITH,ITH3,5,Veneto
 2026-12-10,Pfizer/BioNTech,VEN,60-69,2,1,3,ITH,ITH3,5,Veneto
-2026-12-10,Pfizer/BioNTech,VEN,70-79,4,8,12,ITH,ITH3,5,Veneto
-2026-12-10,Pfizer/BioNTech,VEN,80-89,8,9,17,ITH,ITH3,5,Veneto
-2026-12-10,Pfizer/BioNTech,VEN,90+,2,4,6,ITH,ITH3,5,Veneto
+2026-12-10,Pfizer/BioNTech,VEN,70-79,4,9,13,ITH,ITH3,5,Veneto
+2026-12-10,Pfizer/BioNTech,VEN,80-89,9,13,22,ITH,ITH3,5,Veneto
+2026-12-10,Pfizer/BioNTech,VEN,90+,3,7,10,ITH,ITH3,5,Veneto
 2026-12-11,Pfizer Pediatrico,PIE,05-11,1,2,3,ITC,ITC1,1,Piemonte
 2026-12-11,Pfizer Pediatrico,TOS,05-11,2,0,2,ITI,ITI1,9,Toscana
 2026-12-11,Pfizer Pediatrico,VEN,05-11,0,1,1,ITH,ITH3,5,Veneto
 2026-12-11,Pfizer/BioNTech,EMR,12-19,3,3,6,ITH,ITH5,8,Emilia-Romagna
-2026-12-11,Pfizer/BioNTech,EMR,20-29,7,13,20,ITH,ITH5,8,Emilia-Romagna
+2026-12-11,Pfizer/BioNTech,EMR,20-29,7,14,21,ITH,ITH5,8,Emilia-Romagna
 2026-12-11,Pfizer/BioNTech,EMR,30-39,19,25,44,ITH,ITH5,8,Emilia-Romagna
-2026-12-11,Pfizer/BioNTech,EMR,40-49,41,33,74,ITH,ITH5,8,Emilia-Romagna
+2026-12-11,Pfizer/BioNTech,EMR,40-49,42,33,75,ITH,ITH5,8,Emilia-Romagna
 2026-12-11,Pfizer/BioNTech,EMR,50-59,65,49,114,ITH,ITH5,8,Emilia-Romagna
-2026-12-11,Pfizer/BioNTech,EMR,60-69,113,130,243,ITH,ITH5,8,Emilia-Romagna
-2026-12-11,Pfizer/BioNTech,EMR,70-79,230,233,463,ITH,ITH5,8,Emilia-Romagna
-2026-12-11,Pfizer/BioNTech,EMR,80-89,148,134,282,ITH,ITH5,8,Emilia-Romagna
-2026-12-11,Pfizer/BioNTech,EMR,90+,27,66,93,ITH,ITH5,8,Emilia-Romagna
+2026-12-11,Pfizer/BioNTech,EMR,60-69,116,130,246,ITH,ITH5,8,Emilia-Romagna
+2026-12-11,Pfizer/BioNTech,EMR,70-79,235,234,469,ITH,ITH5,8,Emilia-Romagna
+2026-12-11,Pfizer/BioNTech,EMR,80-89,149,135,284,ITH,ITH5,8,Emilia-Romagna
+2026-12-11,Pfizer/BioNTech,EMR,90+,27,71,98,ITH,ITH5,8,Emilia-Romagna
 2026-12-11,Pfizer/BioNTech,FVG,20-29,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-11,Pfizer/BioNTech,FVG,30-39,7,3,10,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-11,Pfizer/BioNTech,FVG,40-49,6,3,9,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4369,9 +4380,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-11,Pfizer/BioNTech,LOM,30-39,26,25,51,ITC,ITC4,3,Lombardia
 2026-12-11,Pfizer/BioNTech,LOM,40-49,29,32,61,ITC,ITC4,3,Lombardia
 2026-12-11,Pfizer/BioNTech,LOM,50-59,65,73,138,ITC,ITC4,3,Lombardia
-2026-12-11,Pfizer/BioNTech,LOM,60-69,158,123,281,ITC,ITC4,3,Lombardia
+2026-12-11,Pfizer/BioNTech,LOM,60-69,159,124,283,ITC,ITC4,3,Lombardia
 2026-12-11,Pfizer/BioNTech,LOM,70-79,187,178,365,ITC,ITC4,3,Lombardia
-2026-12-11,Pfizer/BioNTech,LOM,80-89,129,204,333,ITC,ITC4,3,Lombardia
+2026-12-11,Pfizer/BioNTech,LOM,80-89,130,205,335,ITC,ITC4,3,Lombardia
 2026-12-11,Pfizer/BioNTech,LOM,90+,34,102,136,ITC,ITC4,3,Lombardia
 2026-12-11,Pfizer/BioNTech,PIE,12-19,2,0,2,ITC,ITC1,1,Piemonte
 2026-12-11,Pfizer/BioNTech,PIE,20-29,2,1,3,ITC,ITC1,1,Piemonte
@@ -4380,7 +4391,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-11,Pfizer/BioNTech,PIE,50-59,20,23,43,ITC,ITC1,1,Piemonte
 2026-12-11,Pfizer/BioNTech,PIE,60-69,68,69,137,ITC,ITC1,1,Piemonte
 2026-12-11,Pfizer/BioNTech,PIE,70-79,115,96,211,ITC,ITC1,1,Piemonte
-2026-12-11,Pfizer/BioNTech,PIE,80-89,67,71,138,ITC,ITC1,1,Piemonte
+2026-12-11,Pfizer/BioNTech,PIE,80-89,68,72,140,ITC,ITC1,1,Piemonte
 2026-12-11,Pfizer/BioNTech,PIE,90+,18,18,36,ITC,ITC1,1,Piemonte
 2026-12-11,Pfizer/BioNTech,SIC,50-59,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-11,Pfizer/BioNTech,SIC,60-69,1,3,4,ITG,ITG1,19,Sicilia
@@ -4392,7 +4403,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-11,Pfizer/BioNTech,TOS,50-59,15,26,41,ITI,ITI1,9,Toscana
 2026-12-11,Pfizer/BioNTech,TOS,60-69,36,44,80,ITI,ITI1,9,Toscana
 2026-12-11,Pfizer/BioNTech,TOS,70-79,43,42,85,ITI,ITI1,9,Toscana
-2026-12-11,Pfizer/BioNTech,TOS,80-89,29,44,73,ITI,ITI1,9,Toscana
+2026-12-11,Pfizer/BioNTech,TOS,80-89,30,48,78,ITI,ITI1,9,Toscana
 2026-12-11,Pfizer/BioNTech,TOS,90+,0,8,8,ITI,ITI1,9,Toscana
 2026-12-11,Pfizer/BioNTech,UMB,20-29,1,0,1,ITI,ITI2,10,Umbria
 2026-12-11,Pfizer/BioNTech,UMB,30-39,2,1,3,ITI,ITI2,10,Umbria
@@ -4403,14 +4414,14 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-11,Pfizer/BioNTech,UMB,80-89,4,8,12,ITI,ITI2,10,Umbria
 2026-12-11,Pfizer/BioNTech,UMB,90+,3,4,7,ITI,ITI2,10,Umbria
 2026-12-11,Pfizer/BioNTech,VEN,12-19,1,2,3,ITH,ITH3,5,Veneto
-2026-12-11,Pfizer/BioNTech,VEN,20-29,3,9,12,ITH,ITH3,5,Veneto
+2026-12-11,Pfizer/BioNTech,VEN,20-29,4,9,13,ITH,ITH3,5,Veneto
 2026-12-11,Pfizer/BioNTech,VEN,30-39,10,7,17,ITH,ITH3,5,Veneto
 2026-12-11,Pfizer/BioNTech,VEN,40-49,8,9,17,ITH,ITH3,5,Veneto
 2026-12-11,Pfizer/BioNTech,VEN,50-59,10,13,23,ITH,ITH3,5,Veneto
-2026-12-11,Pfizer/BioNTech,VEN,60-69,35,38,73,ITH,ITH3,5,Veneto
-2026-12-11,Pfizer/BioNTech,VEN,70-79,29,35,64,ITH,ITH3,5,Veneto
-2026-12-11,Pfizer/BioNTech,VEN,80-89,35,40,75,ITH,ITH3,5,Veneto
-2026-12-11,Pfizer/BioNTech,VEN,90+,8,44,52,ITH,ITH3,5,Veneto
+2026-12-11,Pfizer/BioNTech,VEN,60-69,34,37,71,ITH,ITH3,5,Veneto
+2026-12-11,Pfizer/BioNTech,VEN,70-79,28,36,64,ITH,ITH3,5,Veneto
+2026-12-11,Pfizer/BioNTech,VEN,80-89,35,41,76,ITH,ITH3,5,Veneto
+2026-12-11,Pfizer/BioNTech,VEN,90+,8,45,53,ITH,ITH3,5,Veneto
 2026-12-12,Pfizer/BioNTech,EMR,20-29,0,3,3,ITH,ITH5,8,Emilia-Romagna
 2026-12-12,Pfizer/BioNTech,EMR,30-39,2,4,6,ITH,ITH5,8,Emilia-Romagna
 2026-12-12,Pfizer/BioNTech,EMR,40-49,3,3,6,ITH,ITH5,8,Emilia-Romagna
@@ -4440,8 +4451,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-12,Pfizer/BioNTech,PIE,50-59,9,5,14,ITC,ITC1,1,Piemonte
 2026-12-12,Pfizer/BioNTech,PIE,60-69,8,7,15,ITC,ITC1,1,Piemonte
 2026-12-12,Pfizer/BioNTech,PIE,70-79,16,16,32,ITC,ITC1,1,Piemonte
-2026-12-12,Pfizer/BioNTech,PIE,80-89,12,12,24,ITC,ITC1,1,Piemonte
-2026-12-12,Pfizer/BioNTech,PIE,90+,2,2,4,ITC,ITC1,1,Piemonte
+2026-12-12,Pfizer/BioNTech,PIE,80-89,12,15,27,ITC,ITC1,1,Piemonte
+2026-12-12,Pfizer/BioNTech,PIE,90+,2,3,5,ITC,ITC1,1,Piemonte
 2026-12-12,Pfizer/BioNTech,TOS,40-49,2,1,3,ITI,ITI1,9,Toscana
 2026-12-12,Pfizer/BioNTech,TOS,60-69,0,2,2,ITI,ITI1,9,Toscana
 2026-12-12,Pfizer/BioNTech,TOS,70-79,3,2,5,ITI,ITI1,9,Toscana
@@ -4460,8 +4471,8 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-12,Pfizer/BioNTech,VEN,40-49,2,1,3,ITH,ITH3,5,Veneto
 2026-12-12,Pfizer/BioNTech,VEN,50-59,5,8,13,ITH,ITH3,5,Veneto
 2026-12-12,Pfizer/BioNTech,VEN,60-69,2,5,7,ITH,ITH3,5,Veneto
-2026-12-12,Pfizer/BioNTech,VEN,70-79,6,6,12,ITH,ITH3,5,Veneto
-2026-12-12,Pfizer/BioNTech,VEN,80-89,4,3,7,ITH,ITH3,5,Veneto
+2026-12-12,Pfizer/BioNTech,VEN,70-79,6,7,13,ITH,ITH3,5,Veneto
+2026-12-12,Pfizer/BioNTech,VEN,80-89,5,6,11,ITH,ITH3,5,Veneto
 2026-12-12,Pfizer/BioNTech,VEN,90+,1,4,5,ITH,ITH3,5,Veneto
 2026-12-13,Pfizer/BioNTech,EMR,20-29,2,1,3,ITH,ITH5,8,Emilia-Romagna
 2026-12-13,Pfizer/BioNTech,EMR,30-39,1,1,2,ITH,ITH5,8,Emilia-Romagna
@@ -4470,6 +4481,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-13,Pfizer/BioNTech,EMR,70-79,9,12,21,ITH,ITH5,8,Emilia-Romagna
 2026-12-13,Pfizer/BioNTech,EMR,80-89,9,9,18,ITH,ITH5,8,Emilia-Romagna
 2026-12-13,Pfizer/BioNTech,EMR,90+,1,6,7,ITH,ITH5,8,Emilia-Romagna
+2026-12-13,Pfizer/BioNTech,FVG,60-69,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-13,Pfizer/BioNTech,FVG,70-79,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-13,Pfizer/BioNTech,FVG,80-89,0,3,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-13,Pfizer/BioNTech,LOM,30-39,1,1,2,ITC,ITC4,3,Lombardia
 2026-12-13,Pfizer/BioNTech,LOM,40-49,2,0,2,ITC,ITC4,3,Lombardia
 2026-12-13,Pfizer/BioNTech,LOM,50-59,1,2,3,ITC,ITC4,3,Lombardia
@@ -4484,16 +4498,18 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-13,Pfizer/BioNTech,TOS,60-69,1,1,2,ITI,ITI1,9,Toscana
 2026-12-13,Pfizer/BioNTech,TOS,70-79,0,1,1,ITI,ITI1,9,Toscana
 2026-12-13,Pfizer/BioNTech,TOS,80-89,1,1,2,ITI,ITI1,9,Toscana
+2026-12-13,Pfizer/BioNTech,UMB,80-89,0,3,3,ITI,ITI2,10,Umbria
+2026-12-13,Pfizer/BioNTech,UMB,90+,1,5,6,ITI,ITI2,10,Umbria
 2026-12-14,Pfizer Pediatrico,EMR,05-11,1,1,2,ITH,ITH5,8,Emilia-Romagna
 2026-12-14,Pfizer Pediatrico,VEN,05-11,0,2,2,ITH,ITH3,5,Veneto
 2026-12-14,Pfizer/BioNTech,EMR,12-19,2,0,2,ITH,ITH5,8,Emilia-Romagna
 2026-12-14,Pfizer/BioNTech,EMR,20-29,3,7,10,ITH,ITH5,8,Emilia-Romagna
-2026-12-14,Pfizer/BioNTech,EMR,30-39,6,16,22,ITH,ITH5,8,Emilia-Romagna
+2026-12-14,Pfizer/BioNTech,EMR,30-39,6,17,23,ITH,ITH5,8,Emilia-Romagna
 2026-12-14,Pfizer/BioNTech,EMR,40-49,19,17,36,ITH,ITH5,8,Emilia-Romagna
 2026-12-14,Pfizer/BioNTech,EMR,50-59,29,34,63,ITH,ITH5,8,Emilia-Romagna
-2026-12-14,Pfizer/BioNTech,EMR,60-69,70,82,152,ITH,ITH5,8,Emilia-Romagna
-2026-12-14,Pfizer/BioNTech,EMR,70-79,142,136,278,ITH,ITH5,8,Emilia-Romagna
-2026-12-14,Pfizer/BioNTech,EMR,80-89,96,111,207,ITH,ITH5,8,Emilia-Romagna
+2026-12-14,Pfizer/BioNTech,EMR,60-69,73,83,156,ITH,ITH5,8,Emilia-Romagna
+2026-12-14,Pfizer/BioNTech,EMR,70-79,143,138,281,ITH,ITH5,8,Emilia-Romagna
+2026-12-14,Pfizer/BioNTech,EMR,80-89,97,111,208,ITH,ITH5,8,Emilia-Romagna
 2026-12-14,Pfizer/BioNTech,EMR,90+,22,72,94,ITH,ITH5,8,Emilia-Romagna
 2026-12-14,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-14,Pfizer/BioNTech,FVG,30-39,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4508,19 +4524,19 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-14,Pfizer/BioNTech,LOM,30-39,17,19,36,ITC,ITC4,3,Lombardia
 2026-12-14,Pfizer/BioNTech,LOM,40-49,25,17,42,ITC,ITC4,3,Lombardia
 2026-12-14,Pfizer/BioNTech,LOM,50-59,55,49,104,ITC,ITC4,3,Lombardia
-2026-12-14,Pfizer/BioNTech,LOM,60-69,122,110,232,ITC,ITC4,3,Lombardia
+2026-12-14,Pfizer/BioNTech,LOM,60-69,123,112,235,ITC,ITC4,3,Lombardia
 2026-12-14,Pfizer/BioNTech,LOM,70-79,189,166,355,ITC,ITC4,3,Lombardia
-2026-12-14,Pfizer/BioNTech,LOM,80-89,100,164,264,ITC,ITC4,3,Lombardia
+2026-12-14,Pfizer/BioNTech,LOM,80-89,103,167,270,ITC,ITC4,3,Lombardia
 2026-12-14,Pfizer/BioNTech,LOM,90+,23,96,119,ITC,ITC4,3,Lombardia
 2026-12-14,Pfizer/BioNTech,PIE,12-19,1,0,1,ITC,ITC1,1,Piemonte
 2026-12-14,Pfizer/BioNTech,PIE,20-29,2,4,6,ITC,ITC1,1,Piemonte
 2026-12-14,Pfizer/BioNTech,PIE,30-39,9,9,18,ITC,ITC1,1,Piemonte
-2026-12-14,Pfizer/BioNTech,PIE,40-49,9,7,16,ITC,ITC1,1,Piemonte
+2026-12-14,Pfizer/BioNTech,PIE,40-49,10,7,17,ITC,ITC1,1,Piemonte
 2026-12-14,Pfizer/BioNTech,PIE,50-59,14,17,31,ITC,ITC1,1,Piemonte
-2026-12-14,Pfizer/BioNTech,PIE,60-69,32,45,77,ITC,ITC1,1,Piemonte
-2026-12-14,Pfizer/BioNTech,PIE,70-79,67,69,136,ITC,ITC1,1,Piemonte
-2026-12-14,Pfizer/BioNTech,PIE,80-89,40,50,90,ITC,ITC1,1,Piemonte
-2026-12-14,Pfizer/BioNTech,PIE,90+,12,28,40,ITC,ITC1,1,Piemonte
+2026-12-14,Pfizer/BioNTech,PIE,60-69,34,45,79,ITC,ITC1,1,Piemonte
+2026-12-14,Pfizer/BioNTech,PIE,70-79,70,69,139,ITC,ITC1,1,Piemonte
+2026-12-14,Pfizer/BioNTech,PIE,80-89,41,53,94,ITC,ITC1,1,Piemonte
+2026-12-14,Pfizer/BioNTech,PIE,90+,13,31,44,ITC,ITC1,1,Piemonte
 2026-12-14,Pfizer/BioNTech,SIC,50-59,1,0,1,ITG,ITG1,19,Sicilia
 2026-12-14,Pfizer/BioNTech,SIC,60-69,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-14,Pfizer/BioNTech,SIC,70-79,1,0,1,ITG,ITG1,19,Sicilia
@@ -4552,11 +4568,11 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-15,Pfizer/BioNTech,EMR,20-29,9,24,33,ITH,ITH5,8,Emilia-Romagna
 2026-12-15,Pfizer/BioNTech,EMR,30-39,18,17,35,ITH,ITH5,8,Emilia-Romagna
 2026-12-15,Pfizer/BioNTech,EMR,40-49,18,29,47,ITH,ITH5,8,Emilia-Romagna
-2026-12-15,Pfizer/BioNTech,EMR,50-59,49,56,105,ITH,ITH5,8,Emilia-Romagna
-2026-12-15,Pfizer/BioNTech,EMR,60-69,112,122,234,ITH,ITH5,8,Emilia-Romagna
-2026-12-15,Pfizer/BioNTech,EMR,70-79,181,168,349,ITH,ITH5,8,Emilia-Romagna
-2026-12-15,Pfizer/BioNTech,EMR,80-89,114,151,265,ITH,ITH5,8,Emilia-Romagna
-2026-12-15,Pfizer/BioNTech,EMR,90+,28,59,87,ITH,ITH5,8,Emilia-Romagna
+2026-12-15,Pfizer/BioNTech,EMR,50-59,49,58,107,ITH,ITH5,8,Emilia-Romagna
+2026-12-15,Pfizer/BioNTech,EMR,60-69,115,126,241,ITH,ITH5,8,Emilia-Romagna
+2026-12-15,Pfizer/BioNTech,EMR,70-79,185,172,357,ITH,ITH5,8,Emilia-Romagna
+2026-12-15,Pfizer/BioNTech,EMR,80-89,116,154,270,ITH,ITH5,8,Emilia-Romagna
+2026-12-15,Pfizer/BioNTech,EMR,90+,29,60,89,ITH,ITH5,8,Emilia-Romagna
 2026-12-15,Pfizer/BioNTech,FVG,20-29,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-15,Pfizer/BioNTech,FVG,30-39,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-15,Pfizer/BioNTech,FVG,40-49,3,2,5,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4566,13 +4582,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-15,Pfizer/BioNTech,FVG,80-89,14,24,38,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-15,Pfizer/BioNTech,FVG,90+,2,8,10,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-15,Pfizer/BioNTech,LOM,12-19,1,4,5,ITC,ITC4,3,Lombardia
-2026-12-15,Pfizer/BioNTech,LOM,20-29,14,10,24,ITC,ITC4,3,Lombardia
+2026-12-15,Pfizer/BioNTech,LOM,20-29,14,11,25,ITC,ITC4,3,Lombardia
 2026-12-15,Pfizer/BioNTech,LOM,30-39,20,22,42,ITC,ITC4,3,Lombardia
 2026-12-15,Pfizer/BioNTech,LOM,40-49,26,29,55,ITC,ITC4,3,Lombardia
-2026-12-15,Pfizer/BioNTech,LOM,50-59,51,46,97,ITC,ITC4,3,Lombardia
-2026-12-15,Pfizer/BioNTech,LOM,60-69,115,109,224,ITC,ITC4,3,Lombardia
-2026-12-15,Pfizer/BioNTech,LOM,70-79,178,179,357,ITC,ITC4,3,Lombardia
-2026-12-15,Pfizer/BioNTech,LOM,80-89,136,170,306,ITC,ITC4,3,Lombardia
+2026-12-15,Pfizer/BioNTech,LOM,50-59,51,47,98,ITC,ITC4,3,Lombardia
+2026-12-15,Pfizer/BioNTech,LOM,60-69,116,109,225,ITC,ITC4,3,Lombardia
+2026-12-15,Pfizer/BioNTech,LOM,70-79,178,180,358,ITC,ITC4,3,Lombardia
+2026-12-15,Pfizer/BioNTech,LOM,80-89,137,171,308,ITC,ITC4,3,Lombardia
 2026-12-15,Pfizer/BioNTech,LOM,90+,34,107,141,ITC,ITC4,3,Lombardia
 2026-12-15,Pfizer/BioNTech,PIE,12-19,1,4,5,ITC,ITC1,1,Piemonte
 2026-12-15,Pfizer/BioNTech,PIE,20-29,2,3,5,ITC,ITC1,1,Piemonte
@@ -4582,7 +4598,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-15,Pfizer/BioNTech,PIE,60-69,42,60,102,ITC,ITC1,1,Piemonte
 2026-12-15,Pfizer/BioNTech,PIE,70-79,100,73,173,ITC,ITC1,1,Piemonte
 2026-12-15,Pfizer/BioNTech,PIE,80-89,56,61,117,ITC,ITC1,1,Piemonte
-2026-12-15,Pfizer/BioNTech,PIE,90+,11,35,46,ITC,ITC1,1,Piemonte
+2026-12-15,Pfizer/BioNTech,PIE,90+,12,36,48,ITC,ITC1,1,Piemonte
 2026-12-15,Pfizer/BioNTech,SIC,30-39,1,0,1,ITG,ITG1,19,Sicilia
 2026-12-15,Pfizer/BioNTech,SIC,60-69,1,1,2,ITG,ITG1,19,Sicilia
 2026-12-15,Pfizer/BioNTech,SIC,70-79,1,0,1,ITG,ITG1,19,Sicilia
@@ -4610,26 +4626,26 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-15,Pfizer/BioNTech,VEN,50-59,4,8,12,ITH,ITH3,5,Veneto
 2026-12-15,Pfizer/BioNTech,VEN,60-69,28,29,57,ITH,ITH3,5,Veneto
 2026-12-15,Pfizer/BioNTech,VEN,70-79,26,26,52,ITH,ITH3,5,Veneto
-2026-12-15,Pfizer/BioNTech,VEN,80-89,18,31,49,ITH,ITH3,5,Veneto
-2026-12-15,Pfizer/BioNTech,VEN,90+,3,14,17,ITH,ITH3,5,Veneto
+2026-12-15,Pfizer/BioNTech,VEN,80-89,18,34,52,ITH,ITH3,5,Veneto
+2026-12-15,Pfizer/BioNTech,VEN,90+,5,16,21,ITH,ITH3,5,Veneto
 2026-12-16,Pfizer Pediatrico,EMR,05-11,1,4,5,ITH,ITH5,8,Emilia-Romagna
 2026-12-16,Pfizer Pediatrico,FVG,05-11,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-16,Pfizer Pediatrico,TOS,05-11,2,2,4,ITI,ITI1,9,Toscana
 2026-12-16,Pfizer Pediatrico,VEN,05-11,1,1,2,ITH,ITH3,5,Veneto
 2026-12-16,Pfizer/BioNTech,EMR,12-19,1,2,3,ITH,ITH5,8,Emilia-Romagna
 2026-12-16,Pfizer/BioNTech,EMR,20-29,7,10,17,ITH,ITH5,8,Emilia-Romagna
-2026-12-16,Pfizer/BioNTech,EMR,30-39,24,20,44,ITH,ITH5,8,Emilia-Romagna
+2026-12-16,Pfizer/BioNTech,EMR,30-39,25,20,45,ITH,ITH5,8,Emilia-Romagna
 2026-12-16,Pfizer/BioNTech,EMR,40-49,23,26,49,ITH,ITH5,8,Emilia-Romagna
-2026-12-16,Pfizer/BioNTech,EMR,50-59,61,65,126,ITH,ITH5,8,Emilia-Romagna
-2026-12-16,Pfizer/BioNTech,EMR,60-69,132,142,274,ITH,ITH5,8,Emilia-Romagna
-2026-12-16,Pfizer/BioNTech,EMR,70-79,202,213,415,ITH,ITH5,8,Emilia-Romagna
-2026-12-16,Pfizer/BioNTech,EMR,80-89,146,129,275,ITH,ITH5,8,Emilia-Romagna
+2026-12-16,Pfizer/BioNTech,EMR,50-59,61,66,127,ITH,ITH5,8,Emilia-Romagna
+2026-12-16,Pfizer/BioNTech,EMR,60-69,133,144,277,ITH,ITH5,8,Emilia-Romagna
+2026-12-16,Pfizer/BioNTech,EMR,70-79,205,214,419,ITH,ITH5,8,Emilia-Romagna
+2026-12-16,Pfizer/BioNTech,EMR,80-89,148,131,279,ITH,ITH5,8,Emilia-Romagna
 2026-12-16,Pfizer/BioNTech,EMR,90+,29,42,71,ITH,ITH5,8,Emilia-Romagna
 2026-12-16,Pfizer/BioNTech,FVG,20-29,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-16,Pfizer/BioNTech,FVG,30-39,4,1,5,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-16,Pfizer/BioNTech,FVG,30-39,5,3,8,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-16,Pfizer/BioNTech,FVG,40-49,2,4,6,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-16,Pfizer/BioNTech,FVG,50-59,2,6,8,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-16,Pfizer/BioNTech,FVG,60-69,14,15,29,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-16,Pfizer/BioNTech,FVG,50-59,3,7,10,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-16,Pfizer/BioNTech,FVG,60-69,15,17,32,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-16,Pfizer/BioNTech,FVG,70-79,22,13,35,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-16,Pfizer/BioNTech,FVG,80-89,12,18,30,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-16,Pfizer/BioNTech,FVG,90+,2,4,6,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4637,19 +4653,19 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-16,Pfizer/BioNTech,LOM,20-29,11,8,19,ITC,ITC4,3,Lombardia
 2026-12-16,Pfizer/BioNTech,LOM,30-39,19,20,39,ITC,ITC4,3,Lombardia
 2026-12-16,Pfizer/BioNTech,LOM,40-49,27,26,53,ITC,ITC4,3,Lombardia
-2026-12-16,Pfizer/BioNTech,LOM,50-59,51,50,101,ITC,ITC4,3,Lombardia
-2026-12-16,Pfizer/BioNTech,LOM,60-69,88,127,215,ITC,ITC4,3,Lombardia
-2026-12-16,Pfizer/BioNTech,LOM,70-79,181,131,312,ITC,ITC4,3,Lombardia
-2026-12-16,Pfizer/BioNTech,LOM,80-89,108,163,271,ITC,ITC4,3,Lombardia
-2026-12-16,Pfizer/BioNTech,LOM,90+,30,79,109,ITC,ITC4,3,Lombardia
+2026-12-16,Pfizer/BioNTech,LOM,50-59,52,50,102,ITC,ITC4,3,Lombardia
+2026-12-16,Pfizer/BioNTech,LOM,60-69,89,128,217,ITC,ITC4,3,Lombardia
+2026-12-16,Pfizer/BioNTech,LOM,70-79,181,132,313,ITC,ITC4,3,Lombardia
+2026-12-16,Pfizer/BioNTech,LOM,80-89,110,167,277,ITC,ITC4,3,Lombardia
+2026-12-16,Pfizer/BioNTech,LOM,90+,31,81,112,ITC,ITC4,3,Lombardia
 2026-12-16,Pfizer/BioNTech,PIE,12-19,0,1,1,ITC,ITC1,1,Piemonte
 2026-12-16,Pfizer/BioNTech,PIE,20-29,2,4,6,ITC,ITC1,1,Piemonte
 2026-12-16,Pfizer/BioNTech,PIE,30-39,6,7,13,ITC,ITC1,1,Piemonte
 2026-12-16,Pfizer/BioNTech,PIE,40-49,14,11,25,ITC,ITC1,1,Piemonte
-2026-12-16,Pfizer/BioNTech,PIE,50-59,22,26,48,ITC,ITC1,1,Piemonte
+2026-12-16,Pfizer/BioNTech,PIE,50-59,22,27,49,ITC,ITC1,1,Piemonte
 2026-12-16,Pfizer/BioNTech,PIE,60-69,42,50,92,ITC,ITC1,1,Piemonte
-2026-12-16,Pfizer/BioNTech,PIE,70-79,77,74,151,ITC,ITC1,1,Piemonte
-2026-12-16,Pfizer/BioNTech,PIE,80-89,50,47,97,ITC,ITC1,1,Piemonte
+2026-12-16,Pfizer/BioNTech,PIE,70-79,78,74,152,ITC,ITC1,1,Piemonte
+2026-12-16,Pfizer/BioNTech,PIE,80-89,52,47,99,ITC,ITC1,1,Piemonte
 2026-12-16,Pfizer/BioNTech,PIE,90+,9,25,34,ITC,ITC1,1,Piemonte
 2026-12-16,Pfizer/BioNTech,SIC,70-79,0,1,1,ITG,ITG1,19,Sicilia
 2026-12-16,Pfizer/BioNTech,SIC,80-89,0,1,1,ITG,ITG1,19,Sicilia
@@ -4667,7 +4683,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-16,Pfizer/BioNTech,UMB,40-49,0,1,1,ITI,ITI2,10,Umbria
 2026-12-16,Pfizer/BioNTech,UMB,50-59,4,2,6,ITI,ITI2,10,Umbria
 2026-12-16,Pfizer/BioNTech,UMB,60-69,15,9,24,ITI,ITI2,10,Umbria
-2026-12-16,Pfizer/BioNTech,UMB,70-79,13,9,22,ITI,ITI2,10,Umbria
+2026-12-16,Pfizer/BioNTech,UMB,70-79,14,9,23,ITI,ITI2,10,Umbria
 2026-12-16,Pfizer/BioNTech,UMB,80-89,4,5,9,ITI,ITI2,10,Umbria
 2026-12-16,Pfizer/BioNTech,UMB,90+,2,2,4,ITI,ITI2,10,Umbria
 2026-12-16,Pfizer/BioNTech,VEN,12-19,1,0,1,ITH,ITH3,5,Veneto
@@ -4676,20 +4692,20 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-16,Pfizer/BioNTech,VEN,40-49,9,3,12,ITH,ITH3,5,Veneto
 2026-12-16,Pfizer/BioNTech,VEN,50-59,12,13,25,ITH,ITH3,5,Veneto
 2026-12-16,Pfizer/BioNTech,VEN,60-69,32,27,59,ITH,ITH3,5,Veneto
-2026-12-16,Pfizer/BioNTech,VEN,70-79,30,22,52,ITH,ITH3,5,Veneto
-2026-12-16,Pfizer/BioNTech,VEN,80-89,19,39,58,ITH,ITH3,5,Veneto
-2026-12-16,Pfizer/BioNTech,VEN,90+,2,27,29,ITH,ITH3,5,Veneto
+2026-12-16,Pfizer/BioNTech,VEN,70-79,32,23,55,ITH,ITH3,5,Veneto
+2026-12-16,Pfizer/BioNTech,VEN,80-89,21,41,62,ITH,ITH3,5,Veneto
+2026-12-16,Pfizer/BioNTech,VEN,90+,2,28,30,ITH,ITH3,5,Veneto
 2026-12-17,Pfizer Pediatrico,EMR,05-11,0,3,3,ITH,ITH5,8,Emilia-Romagna
 2026-12-17,Pfizer Pediatrico,LOM,05-11,0,1,1,ITC,ITC4,3,Lombardia
 2026-12-17,Pfizer/BioNTech,EMR,12-19,3,4,7,ITH,ITH5,8,Emilia-Romagna
 2026-12-17,Pfizer/BioNTech,EMR,20-29,11,6,17,ITH,ITH5,8,Emilia-Romagna
 2026-12-17,Pfizer/BioNTech,EMR,30-39,16,25,41,ITH,ITH5,8,Emilia-Romagna
 2026-12-17,Pfizer/BioNTech,EMR,40-49,34,34,68,ITH,ITH5,8,Emilia-Romagna
-2026-12-17,Pfizer/BioNTech,EMR,50-59,51,46,97,ITH,ITH5,8,Emilia-Romagna
-2026-12-17,Pfizer/BioNTech,EMR,60-69,121,113,234,ITH,ITH5,8,Emilia-Romagna
-2026-12-17,Pfizer/BioNTech,EMR,70-79,184,172,356,ITH,ITH5,8,Emilia-Romagna
-2026-12-17,Pfizer/BioNTech,EMR,80-89,113,121,234,ITH,ITH5,8,Emilia-Romagna
-2026-12-17,Pfizer/BioNTech,EMR,90+,24,63,87,ITH,ITH5,8,Emilia-Romagna
+2026-12-17,Pfizer/BioNTech,EMR,50-59,51,47,98,ITH,ITH5,8,Emilia-Romagna
+2026-12-17,Pfizer/BioNTech,EMR,60-69,123,115,238,ITH,ITH5,8,Emilia-Romagna
+2026-12-17,Pfizer/BioNTech,EMR,70-79,185,177,362,ITH,ITH5,8,Emilia-Romagna
+2026-12-17,Pfizer/BioNTech,EMR,80-89,118,132,250,ITH,ITH5,8,Emilia-Romagna
+2026-12-17,Pfizer/BioNTech,EMR,90+,24,68,92,ITH,ITH5,8,Emilia-Romagna
 2026-12-17,Pfizer/BioNTech,FVG,20-29,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-17,Pfizer/BioNTech,FVG,30-39,4,0,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-17,Pfizer/BioNTech,FVG,40-49,2,5,7,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4697,16 +4713,16 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-17,Pfizer/BioNTech,FVG,60-69,16,16,32,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-17,Pfizer/BioNTech,FVG,70-79,27,19,46,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-17,Pfizer/BioNTech,FVG,80-89,20,19,39,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-17,Pfizer/BioNTech,FVG,90+,3,5,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-17,Pfizer/BioNTech,FVG,90+,3,6,9,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-17,Pfizer/BioNTech,LOM,12-19,1,1,2,ITC,ITC4,3,Lombardia
 2026-12-17,Pfizer/BioNTech,LOM,20-29,9,12,21,ITC,ITC4,3,Lombardia
 2026-12-17,Pfizer/BioNTech,LOM,30-39,23,18,41,ITC,ITC4,3,Lombardia
-2026-12-17,Pfizer/BioNTech,LOM,40-49,30,27,57,ITC,ITC4,3,Lombardia
-2026-12-17,Pfizer/BioNTech,LOM,50-59,64,57,121,ITC,ITC4,3,Lombardia
-2026-12-17,Pfizer/BioNTech,LOM,60-69,95,97,192,ITC,ITC4,3,Lombardia
-2026-12-17,Pfizer/BioNTech,LOM,70-79,153,145,298,ITC,ITC4,3,Lombardia
-2026-12-17,Pfizer/BioNTech,LOM,80-89,116,152,268,ITC,ITC4,3,Lombardia
-2026-12-17,Pfizer/BioNTech,LOM,90+,22,74,96,ITC,ITC4,3,Lombardia
+2026-12-17,Pfizer/BioNTech,LOM,40-49,30,28,58,ITC,ITC4,3,Lombardia
+2026-12-17,Pfizer/BioNTech,LOM,50-59,64,58,122,ITC,ITC4,3,Lombardia
+2026-12-17,Pfizer/BioNTech,LOM,60-69,96,98,194,ITC,ITC4,3,Lombardia
+2026-12-17,Pfizer/BioNTech,LOM,70-79,156,150,306,ITC,ITC4,3,Lombardia
+2026-12-17,Pfizer/BioNTech,LOM,80-89,119,155,274,ITC,ITC4,3,Lombardia
+2026-12-17,Pfizer/BioNTech,LOM,90+,23,78,101,ITC,ITC4,3,Lombardia
 2026-12-17,Pfizer/BioNTech,PIE,12-19,2,0,2,ITC,ITC1,1,Piemonte
 2026-12-17,Pfizer/BioNTech,PIE,20-29,4,1,5,ITC,ITC1,1,Piemonte
 2026-12-17,Pfizer/BioNTech,PIE,30-39,4,13,17,ITC,ITC1,1,Piemonte
@@ -4714,7 +4730,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-17,Pfizer/BioNTech,PIE,50-59,20,26,46,ITC,ITC1,1,Piemonte
 2026-12-17,Pfizer/BioNTech,PIE,60-69,59,72,131,ITC,ITC1,1,Piemonte
 2026-12-17,Pfizer/BioNTech,PIE,70-79,82,86,168,ITC,ITC1,1,Piemonte
-2026-12-17,Pfizer/BioNTech,PIE,80-89,56,63,119,ITC,ITC1,1,Piemonte
+2026-12-17,Pfizer/BioNTech,PIE,80-89,56,65,121,ITC,ITC1,1,Piemonte
 2026-12-17,Pfizer/BioNTech,PIE,90+,15,27,42,ITC,ITC1,1,Piemonte
 2026-12-17,Pfizer/BioNTech,TOS,12-19,0,2,2,ITI,ITI1,9,Toscana
 2026-12-17,Pfizer/BioNTech,TOS,20-29,1,7,8,ITI,ITI1,9,Toscana
@@ -4723,34 +4739,34 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-17,Pfizer/BioNTech,TOS,50-59,22,17,39,ITI,ITI1,9,Toscana
 2026-12-17,Pfizer/BioNTech,TOS,60-69,42,46,88,ITI,ITI1,9,Toscana
 2026-12-17,Pfizer/BioNTech,TOS,70-79,47,42,89,ITI,ITI1,9,Toscana
-2026-12-17,Pfizer/BioNTech,TOS,80-89,30,30,60,ITI,ITI1,9,Toscana
+2026-12-17,Pfizer/BioNTech,TOS,80-89,30,31,61,ITI,ITI1,9,Toscana
 2026-12-17,Pfizer/BioNTech,TOS,90+,1,6,7,ITI,ITI1,9,Toscana
 2026-12-17,Pfizer/BioNTech,UMB,30-39,0,2,2,ITI,ITI2,10,Umbria
 2026-12-17,Pfizer/BioNTech,UMB,40-49,1,1,2,ITI,ITI2,10,Umbria
 2026-12-17,Pfizer/BioNTech,UMB,50-59,1,0,1,ITI,ITI2,10,Umbria
-2026-12-17,Pfizer/BioNTech,UMB,60-69,6,4,10,ITI,ITI2,10,Umbria
-2026-12-17,Pfizer/BioNTech,UMB,70-79,8,7,15,ITI,ITI2,10,Umbria
-2026-12-17,Pfizer/BioNTech,UMB,80-89,8,4,12,ITI,ITI2,10,Umbria
-2026-12-17,Pfizer/BioNTech,UMB,90+,1,0,1,ITI,ITI2,10,Umbria
+2026-12-17,Pfizer/BioNTech,UMB,60-69,6,5,11,ITI,ITI2,10,Umbria
+2026-12-17,Pfizer/BioNTech,UMB,70-79,9,9,18,ITI,ITI2,10,Umbria
+2026-12-17,Pfizer/BioNTech,UMB,80-89,9,5,14,ITI,ITI2,10,Umbria
+2026-12-17,Pfizer/BioNTech,UMB,90+,2,0,2,ITI,ITI2,10,Umbria
 2026-12-17,Pfizer/BioNTech,VEN,12-19,2,0,2,ITH,ITH3,5,Veneto
 2026-12-17,Pfizer/BioNTech,VEN,20-29,5,6,11,ITH,ITH3,5,Veneto
 2026-12-17,Pfizer/BioNTech,VEN,30-39,3,8,11,ITH,ITH3,5,Veneto
 2026-12-17,Pfizer/BioNTech,VEN,40-49,4,10,14,ITH,ITH3,5,Veneto
-2026-12-17,Pfizer/BioNTech,VEN,50-59,16,11,27,ITH,ITH3,5,Veneto
+2026-12-17,Pfizer/BioNTech,VEN,50-59,17,11,28,ITH,ITH3,5,Veneto
 2026-12-17,Pfizer/BioNTech,VEN,60-69,27,30,57,ITH,ITH3,5,Veneto
 2026-12-17,Pfizer/BioNTech,VEN,70-79,33,22,55,ITH,ITH3,5,Veneto
-2026-12-17,Pfizer/BioNTech,VEN,80-89,16,35,51,ITH,ITH3,5,Veneto
-2026-12-17,Pfizer/BioNTech,VEN,90+,4,23,27,ITH,ITH3,5,Veneto
+2026-12-17,Pfizer/BioNTech,VEN,80-89,17,35,52,ITH,ITH3,5,Veneto
+2026-12-17,Pfizer/BioNTech,VEN,90+,4,25,29,ITH,ITH3,5,Veneto
 2026-12-18,Pfizer Pediatrico,EMR,05-11,0,2,2,ITH,ITH5,8,Emilia-Romagna
 2026-12-18,Pfizer/BioNTech,EMR,12-19,0,1,1,ITH,ITH5,8,Emilia-Romagna
 2026-12-18,Pfizer/BioNTech,EMR,20-29,12,9,21,ITH,ITH5,8,Emilia-Romagna
 2026-12-18,Pfizer/BioNTech,EMR,30-39,6,16,22,ITH,ITH5,8,Emilia-Romagna
 2026-12-18,Pfizer/BioNTech,EMR,40-49,16,32,48,ITH,ITH5,8,Emilia-Romagna
-2026-12-18,Pfizer/BioNTech,EMR,50-59,56,38,94,ITH,ITH5,8,Emilia-Romagna
-2026-12-18,Pfizer/BioNTech,EMR,60-69,112,128,240,ITH,ITH5,8,Emilia-Romagna
-2026-12-18,Pfizer/BioNTech,EMR,70-79,195,186,381,ITH,ITH5,8,Emilia-Romagna
-2026-12-18,Pfizer/BioNTech,EMR,80-89,155,141,296,ITH,ITH5,8,Emilia-Romagna
-2026-12-18,Pfizer/BioNTech,EMR,90+,35,58,93,ITH,ITH5,8,Emilia-Romagna
+2026-12-18,Pfizer/BioNTech,EMR,50-59,56,39,95,ITH,ITH5,8,Emilia-Romagna
+2026-12-18,Pfizer/BioNTech,EMR,60-69,114,129,243,ITH,ITH5,8,Emilia-Romagna
+2026-12-18,Pfizer/BioNTech,EMR,70-79,199,186,385,ITH,ITH5,8,Emilia-Romagna
+2026-12-18,Pfizer/BioNTech,EMR,80-89,155,144,299,ITH,ITH5,8,Emilia-Romagna
+2026-12-18,Pfizer/BioNTech,EMR,90+,35,59,94,ITH,ITH5,8,Emilia-Romagna
 2026-12-18,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-18,Pfizer/BioNTech,FVG,20-29,2,1,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-18,Pfizer/BioNTech,FVG,30-39,0,5,5,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4761,21 +4777,21 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-18,Pfizer/BioNTech,FVG,80-89,21,32,53,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-18,Pfizer/BioNTech,FVG,90+,7,7,14,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-18,Pfizer/BioNTech,LOM,12-19,3,4,7,ITC,ITC4,3,Lombardia
-2026-12-18,Pfizer/BioNTech,LOM,20-29,8,12,20,ITC,ITC4,3,Lombardia
+2026-12-18,Pfizer/BioNTech,LOM,20-29,9,12,21,ITC,ITC4,3,Lombardia
 2026-12-18,Pfizer/BioNTech,LOM,30-39,13,30,43,ITC,ITC4,3,Lombardia
 2026-12-18,Pfizer/BioNTech,LOM,40-49,20,38,58,ITC,ITC4,3,Lombardia
-2026-12-18,Pfizer/BioNTech,LOM,50-59,39,91,130,ITC,ITC4,3,Lombardia
-2026-12-18,Pfizer/BioNTech,LOM,60-69,97,138,235,ITC,ITC4,3,Lombardia
-2026-12-18,Pfizer/BioNTech,LOM,70-79,132,184,316,ITC,ITC4,3,Lombardia
-2026-12-18,Pfizer/BioNTech,LOM,80-89,115,159,274,ITC,ITC4,3,Lombardia
-2026-12-18,Pfizer/BioNTech,LOM,90+,30,89,119,ITC,ITC4,3,Lombardia
+2026-12-18,Pfizer/BioNTech,LOM,50-59,40,91,131,ITC,ITC4,3,Lombardia
+2026-12-18,Pfizer/BioNTech,LOM,60-69,98,138,236,ITC,ITC4,3,Lombardia
+2026-12-18,Pfizer/BioNTech,LOM,70-79,136,184,320,ITC,ITC4,3,Lombardia
+2026-12-18,Pfizer/BioNTech,LOM,80-89,119,161,280,ITC,ITC4,3,Lombardia
+2026-12-18,Pfizer/BioNTech,LOM,90+,31,89,120,ITC,ITC4,3,Lombardia
 2026-12-18,Pfizer/BioNTech,PIE,12-19,1,0,1,ITC,ITC1,1,Piemonte
 2026-12-18,Pfizer/BioNTech,PIE,20-29,3,2,5,ITC,ITC1,1,Piemonte
 2026-12-18,Pfizer/BioNTech,PIE,30-39,10,9,19,ITC,ITC1,1,Piemonte
 2026-12-18,Pfizer/BioNTech,PIE,40-49,11,6,17,ITC,ITC1,1,Piemonte
-2026-12-18,Pfizer/BioNTech,PIE,50-59,28,22,50,ITC,ITC1,1,Piemonte
-2026-12-18,Pfizer/BioNTech,PIE,60-69,56,65,121,ITC,ITC1,1,Piemonte
-2026-12-18,Pfizer/BioNTech,PIE,70-79,115,103,218,ITC,ITC1,1,Piemonte
+2026-12-18,Pfizer/BioNTech,PIE,50-59,29,22,51,ITC,ITC1,1,Piemonte
+2026-12-18,Pfizer/BioNTech,PIE,60-69,58,66,124,ITC,ITC1,1,Piemonte
+2026-12-18,Pfizer/BioNTech,PIE,70-79,115,104,219,ITC,ITC1,1,Piemonte
 2026-12-18,Pfizer/BioNTech,PIE,80-89,74,85,159,ITC,ITC1,1,Piemonte
 2026-12-18,Pfizer/BioNTech,PIE,90+,16,47,63,ITC,ITC1,1,Piemonte
 2026-12-18,Pfizer/BioNTech,TOS,12-19,2,0,2,ITI,ITI1,9,Toscana
@@ -4783,9 +4799,9 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-18,Pfizer/BioNTech,TOS,30-39,8,7,15,ITI,ITI1,9,Toscana
 2026-12-18,Pfizer/BioNTech,TOS,40-49,9,10,19,ITI,ITI1,9,Toscana
 2026-12-18,Pfizer/BioNTech,TOS,50-59,18,14,32,ITI,ITI1,9,Toscana
-2026-12-18,Pfizer/BioNTech,TOS,60-69,37,36,73,ITI,ITI1,9,Toscana
-2026-12-18,Pfizer/BioNTech,TOS,70-79,47,44,91,ITI,ITI1,9,Toscana
-2026-12-18,Pfizer/BioNTech,TOS,80-89,22,31,53,ITI,ITI1,9,Toscana
+2026-12-18,Pfizer/BioNTech,TOS,60-69,38,37,75,ITI,ITI1,9,Toscana
+2026-12-18,Pfizer/BioNTech,TOS,70-79,51,45,96,ITI,ITI1,9,Toscana
+2026-12-18,Pfizer/BioNTech,TOS,80-89,26,33,59,ITI,ITI1,9,Toscana
 2026-12-18,Pfizer/BioNTech,TOS,90+,4,6,10,ITI,ITI1,9,Toscana
 2026-12-18,Pfizer/BioNTech,UMB,20-29,2,0,2,ITI,ITI2,10,Umbria
 2026-12-18,Pfizer/BioNTech,UMB,40-49,0,1,1,ITI,ITI2,10,Umbria
@@ -4796,12 +4812,12 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-18,Pfizer/BioNTech,VEN,12-19,1,1,2,ITH,ITH3,5,Veneto
 2026-12-18,Pfizer/BioNTech,VEN,20-29,4,2,6,ITH,ITH3,5,Veneto
 2026-12-18,Pfizer/BioNTech,VEN,30-39,8,9,17,ITH,ITH3,5,Veneto
-2026-12-18,Pfizer/BioNTech,VEN,40-49,12,7,19,ITH,ITH3,5,Veneto
+2026-12-18,Pfizer/BioNTech,VEN,40-49,12,8,20,ITH,ITH3,5,Veneto
 2026-12-18,Pfizer/BioNTech,VEN,50-59,8,20,28,ITH,ITH3,5,Veneto
-2026-12-18,Pfizer/BioNTech,VEN,60-69,24,28,52,ITH,ITH3,5,Veneto
-2026-12-18,Pfizer/BioNTech,VEN,70-79,21,26,47,ITH,ITH3,5,Veneto
-2026-12-18,Pfizer/BioNTech,VEN,80-89,16,33,49,ITH,ITH3,5,Veneto
-2026-12-18,Pfizer/BioNTech,VEN,90+,5,22,27,ITH,ITH3,5,Veneto
+2026-12-18,Pfizer/BioNTech,VEN,60-69,24,29,53,ITH,ITH3,5,Veneto
+2026-12-18,Pfizer/BioNTech,VEN,70-79,23,27,50,ITH,ITH3,5,Veneto
+2026-12-18,Pfizer/BioNTech,VEN,80-89,19,35,54,ITH,ITH3,5,Veneto
+2026-12-18,Pfizer/BioNTech,VEN,90+,6,24,30,ITH,ITH3,5,Veneto
 2026-12-19,Pfizer/BioNTech,EMR,12-19,1,0,1,ITH,ITH5,8,Emilia-Romagna
 2026-12-19,Pfizer/BioNTech,EMR,20-29,0,1,1,ITH,ITH5,8,Emilia-Romagna
 2026-12-19,Pfizer/BioNTech,EMR,30-39,5,4,9,ITH,ITH5,8,Emilia-Romagna
@@ -4861,14 +4877,14 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-20,Pfizer/BioNTech,PIE,70-79,2,1,3,ITC,ITC1,1,Piemonte
 2026-12-20,Pfizer/BioNTech,PIE,90+,0,2,2,ITC,ITC1,1,Piemonte
 2026-12-21,Pfizer/BioNTech,EMR,12-19,2,0,2,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,20-29,11,3,14,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,20-29,11,4,15,ITH,ITH5,8,Emilia-Romagna
 2026-12-21,Pfizer/BioNTech,EMR,30-39,8,15,23,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,40-49,20,18,38,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,50-59,36,37,73,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,60-69,68,74,142,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,70-79,148,122,270,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,80-89,99,84,183,ITH,ITH5,8,Emilia-Romagna
-2026-12-21,Pfizer/BioNTech,EMR,90+,12,25,37,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,40-49,20,19,39,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,50-59,40,40,80,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,60-69,74,88,162,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,70-79,167,132,299,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,80-89,115,92,207,ITH,ITH5,8,Emilia-Romagna
+2026-12-21,Pfizer/BioNTech,EMR,90+,14,29,43,ITH,ITH5,8,Emilia-Romagna
 2026-12-21,Pfizer/BioNTech,FVG,30-39,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-21,Pfizer/BioNTech,FVG,40-49,5,0,5,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-21,Pfizer/BioNTech,FVG,50-59,1,6,7,ITH,ITH4,6,Friuli-Venezia Giulia
@@ -4879,7 +4895,7 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-21,Pfizer/BioNTech,LOM,12-19,2,4,6,ITC,ITC4,3,Lombardia
 2026-12-21,Pfizer/BioNTech,LOM,20-29,14,20,34,ITC,ITC4,3,Lombardia
 2026-12-21,Pfizer/BioNTech,LOM,30-39,15,22,37,ITC,ITC4,3,Lombardia
-2026-12-21,Pfizer/BioNTech,LOM,40-49,32,28,60,ITC,ITC4,3,Lombardia
+2026-12-21,Pfizer/BioNTech,LOM,40-49,32,29,61,ITC,ITC4,3,Lombardia
 2026-12-21,Pfizer/BioNTech,LOM,50-59,62,56,118,ITC,ITC4,3,Lombardia
 2026-12-21,Pfizer/BioNTech,LOM,60-69,139,120,259,ITC,ITC4,3,Lombardia
 2026-12-21,Pfizer/BioNTech,LOM,70-79,190,184,374,ITC,ITC4,3,Lombardia
@@ -4887,13 +4903,13 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-21,Pfizer/BioNTech,LOM,90+,20,65,85,ITC,ITC4,3,Lombardia
 2026-12-21,Pfizer/BioNTech,PIE,12-19,0,1,1,ITC,ITC1,1,Piemonte
 2026-12-21,Pfizer/BioNTech,PIE,20-29,4,0,4,ITC,ITC1,1,Piemonte
-2026-12-21,Pfizer/BioNTech,PIE,30-39,2,3,5,ITC,ITC1,1,Piemonte
+2026-12-21,Pfizer/BioNTech,PIE,30-39,2,4,6,ITC,ITC1,1,Piemonte
 2026-12-21,Pfizer/BioNTech,PIE,40-49,3,9,12,ITC,ITC1,1,Piemonte
 2026-12-21,Pfizer/BioNTech,PIE,50-59,13,25,38,ITC,ITC1,1,Piemonte
-2026-12-21,Pfizer/BioNTech,PIE,60-69,38,42,80,ITC,ITC1,1,Piemonte
-2026-12-21,Pfizer/BioNTech,PIE,70-79,60,46,106,ITC,ITC1,1,Piemonte
-2026-12-21,Pfizer/BioNTech,PIE,80-89,40,40,80,ITC,ITC1,1,Piemonte
-2026-12-21,Pfizer/BioNTech,PIE,90+,5,10,15,ITC,ITC1,1,Piemonte
+2026-12-21,Pfizer/BioNTech,PIE,60-69,42,44,86,ITC,ITC1,1,Piemonte
+2026-12-21,Pfizer/BioNTech,PIE,70-79,64,48,112,ITC,ITC1,1,Piemonte
+2026-12-21,Pfizer/BioNTech,PIE,80-89,40,42,82,ITC,ITC1,1,Piemonte
+2026-12-21,Pfizer/BioNTech,PIE,90+,6,14,20,ITC,ITC1,1,Piemonte
 2026-12-21,Pfizer/BioNTech,TOS,12-19,1,1,2,ITI,ITI1,9,Toscana
 2026-12-21,Pfizer/BioNTech,TOS,20-29,3,3,6,ITI,ITI1,9,Toscana
 2026-12-21,Pfizer/BioNTech,TOS,30-39,4,5,9,ITI,ITI1,9,Toscana
@@ -4913,63 +4929,63 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-21,Pfizer/BioNTech,VEN,30-39,4,7,11,ITH,ITH3,5,Veneto
 2026-12-21,Pfizer/BioNTech,VEN,40-49,7,7,14,ITH,ITH3,5,Veneto
 2026-12-21,Pfizer/BioNTech,VEN,50-59,11,10,21,ITH,ITH3,5,Veneto
-2026-12-21,Pfizer/BioNTech,VEN,60-69,37,43,80,ITH,ITH3,5,Veneto
-2026-12-21,Pfizer/BioNTech,VEN,70-79,32,39,71,ITH,ITH3,5,Veneto
-2026-12-21,Pfizer/BioNTech,VEN,80-89,12,25,37,ITH,ITH3,5,Veneto
-2026-12-21,Pfizer/BioNTech,VEN,90+,4,14,18,ITH,ITH3,5,Veneto
+2026-12-21,Pfizer/BioNTech,VEN,60-69,37,44,81,ITH,ITH3,5,Veneto
+2026-12-21,Pfizer/BioNTech,VEN,70-79,32,40,72,ITH,ITH3,5,Veneto
+2026-12-21,Pfizer/BioNTech,VEN,80-89,12,28,40,ITH,ITH3,5,Veneto
+2026-12-21,Pfizer/BioNTech,VEN,90+,4,17,21,ITH,ITH3,5,Veneto
 2026-12-22,Pfizer Pediatrico,EMR,05-11,1,2,3,ITH,ITH5,8,Emilia-Romagna
 2026-12-22,Pfizer/BioNTech,EMR,12-19,3,2,5,ITH,ITH5,8,Emilia-Romagna
 2026-12-22,Pfizer/BioNTech,EMR,20-29,6,11,17,ITH,ITH5,8,Emilia-Romagna
 2026-12-22,Pfizer/BioNTech,EMR,30-39,12,21,33,ITH,ITH5,8,Emilia-Romagna
 2026-12-22,Pfizer/BioNTech,EMR,40-49,24,22,46,ITH,ITH5,8,Emilia-Romagna
-2026-12-22,Pfizer/BioNTech,EMR,50-59,43,33,76,ITH,ITH5,8,Emilia-Romagna
-2026-12-22,Pfizer/BioNTech,EMR,60-69,97,96,193,ITH,ITH5,8,Emilia-Romagna
-2026-12-22,Pfizer/BioNTech,EMR,70-79,159,126,285,ITH,ITH5,8,Emilia-Romagna
-2026-12-22,Pfizer/BioNTech,EMR,80-89,91,107,198,ITH,ITH5,8,Emilia-Romagna
-2026-12-22,Pfizer/BioNTech,EMR,90+,13,41,54,ITH,ITH5,8,Emilia-Romagna
+2026-12-22,Pfizer/BioNTech,EMR,50-59,45,33,78,ITH,ITH5,8,Emilia-Romagna
+2026-12-22,Pfizer/BioNTech,EMR,60-69,101,98,199,ITH,ITH5,8,Emilia-Romagna
+2026-12-22,Pfizer/BioNTech,EMR,70-79,164,134,298,ITH,ITH5,8,Emilia-Romagna
+2026-12-22,Pfizer/BioNTech,EMR,80-89,100,109,209,ITH,ITH5,8,Emilia-Romagna
+2026-12-22,Pfizer/BioNTech,EMR,90+,13,42,55,ITH,ITH5,8,Emilia-Romagna
 2026-12-22,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-22,Pfizer/BioNTech,FVG,20-29,2,4,6,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-22,Pfizer/BioNTech,FVG,30-39,3,2,5,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-22,Pfizer/BioNTech,FVG,30-39,3,4,7,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-22,Pfizer/BioNTech,FVG,40-49,4,5,9,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-22,Pfizer/BioNTech,FVG,50-59,13,9,22,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-22,Pfizer/BioNTech,FVG,60-69,22,23,45,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-22,Pfizer/BioNTech,FVG,70-79,48,34,82,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-22,Pfizer/BioNTech,FVG,80-89,16,18,34,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-22,Pfizer/BioNTech,FVG,60-69,22,25,47,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-22,Pfizer/BioNTech,FVG,70-79,49,34,83,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-22,Pfizer/BioNTech,FVG,80-89,18,18,36,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-22,Pfizer/BioNTech,FVG,90+,2,3,5,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-22,Pfizer/BioNTech,LOM,12-19,2,3,5,ITC,ITC4,3,Lombardia
 2026-12-22,Pfizer/BioNTech,LOM,20-29,8,12,20,ITC,ITC4,3,Lombardia
 2026-12-22,Pfizer/BioNTech,LOM,30-39,33,33,66,ITC,ITC4,3,Lombardia
 2026-12-22,Pfizer/BioNTech,LOM,40-49,23,33,56,ITC,ITC4,3,Lombardia
-2026-12-22,Pfizer/BioNTech,LOM,50-59,76,60,136,ITC,ITC4,3,Lombardia
-2026-12-22,Pfizer/BioNTech,LOM,60-69,121,133,254,ITC,ITC4,3,Lombardia
-2026-12-22,Pfizer/BioNTech,LOM,70-79,212,183,395,ITC,ITC4,3,Lombardia
-2026-12-22,Pfizer/BioNTech,LOM,80-89,129,133,262,ITC,ITC4,3,Lombardia
-2026-12-22,Pfizer/BioNTech,LOM,90+,28,40,68,ITC,ITC4,3,Lombardia
+2026-12-22,Pfizer/BioNTech,LOM,50-59,76,61,137,ITC,ITC4,3,Lombardia
+2026-12-22,Pfizer/BioNTech,LOM,60-69,123,135,258,ITC,ITC4,3,Lombardia
+2026-12-22,Pfizer/BioNTech,LOM,70-79,217,188,405,ITC,ITC4,3,Lombardia
+2026-12-22,Pfizer/BioNTech,LOM,80-89,130,136,266,ITC,ITC4,3,Lombardia
+2026-12-22,Pfizer/BioNTech,LOM,90+,28,43,71,ITC,ITC4,3,Lombardia
 2026-12-22,Pfizer/BioNTech,PIE,12-19,1,0,1,ITC,ITC1,1,Piemonte
 2026-12-22,Pfizer/BioNTech,PIE,20-29,1,4,5,ITC,ITC1,1,Piemonte
-2026-12-22,Pfizer/BioNTech,PIE,30-39,3,5,8,ITC,ITC1,1,Piemonte
+2026-12-22,Pfizer/BioNTech,PIE,30-39,3,6,9,ITC,ITC1,1,Piemonte
 2026-12-22,Pfizer/BioNTech,PIE,40-49,5,5,10,ITC,ITC1,1,Piemonte
-2026-12-22,Pfizer/BioNTech,PIE,50-59,11,14,25,ITC,ITC1,1,Piemonte
-2026-12-22,Pfizer/BioNTech,PIE,60-69,63,44,107,ITC,ITC1,1,Piemonte
-2026-12-22,Pfizer/BioNTech,PIE,70-79,73,64,137,ITC,ITC1,1,Piemonte
-2026-12-22,Pfizer/BioNTech,PIE,80-89,43,43,86,ITC,ITC1,1,Piemonte
-2026-12-22,Pfizer/BioNTech,PIE,90+,5,13,18,ITC,ITC1,1,Piemonte
+2026-12-22,Pfizer/BioNTech,PIE,50-59,12,15,27,ITC,ITC1,1,Piemonte
+2026-12-22,Pfizer/BioNTech,PIE,60-69,66,45,111,ITC,ITC1,1,Piemonte
+2026-12-22,Pfizer/BioNTech,PIE,70-79,74,66,140,ITC,ITC1,1,Piemonte
+2026-12-22,Pfizer/BioNTech,PIE,80-89,45,47,92,ITC,ITC1,1,Piemonte
+2026-12-22,Pfizer/BioNTech,PIE,90+,5,15,20,ITC,ITC1,1,Piemonte
 2026-12-22,Pfizer/BioNTech,TOS,12-19,2,1,3,ITI,ITI1,9,Toscana
 2026-12-22,Pfizer/BioNTech,TOS,20-29,3,5,8,ITI,ITI1,9,Toscana
 2026-12-22,Pfizer/BioNTech,TOS,30-39,6,4,10,ITI,ITI1,9,Toscana
 2026-12-22,Pfizer/BioNTech,TOS,40-49,5,8,13,ITI,ITI1,9,Toscana
-2026-12-22,Pfizer/BioNTech,TOS,50-59,14,6,20,ITI,ITI1,9,Toscana
+2026-12-22,Pfizer/BioNTech,TOS,50-59,15,6,21,ITI,ITI1,9,Toscana
 2026-12-22,Pfizer/BioNTech,TOS,60-69,25,26,51,ITI,ITI1,9,Toscana
-2026-12-22,Pfizer/BioNTech,TOS,70-79,31,39,70,ITI,ITI1,9,Toscana
-2026-12-22,Pfizer/BioNTech,TOS,80-89,20,18,38,ITI,ITI1,9,Toscana
+2026-12-22,Pfizer/BioNTech,TOS,70-79,31,40,71,ITI,ITI1,9,Toscana
+2026-12-22,Pfizer/BioNTech,TOS,80-89,20,19,39,ITI,ITI1,9,Toscana
 2026-12-22,Pfizer/BioNTech,TOS,90+,1,3,4,ITI,ITI1,9,Toscana
 2026-12-22,Pfizer/BioNTech,UMB,30-39,0,2,2,ITI,ITI2,10,Umbria
 2026-12-22,Pfizer/BioNTech,UMB,40-49,3,0,3,ITI,ITI2,10,Umbria
-2026-12-22,Pfizer/BioNTech,UMB,50-59,1,2,3,ITI,ITI2,10,Umbria
-2026-12-22,Pfizer/BioNTech,UMB,60-69,8,6,14,ITI,ITI2,10,Umbria
-2026-12-22,Pfizer/BioNTech,UMB,70-79,10,14,24,ITI,ITI2,10,Umbria
-2026-12-22,Pfizer/BioNTech,UMB,80-89,8,7,15,ITI,ITI2,10,Umbria
-2026-12-22,Pfizer/BioNTech,UMB,90+,2,4,6,ITI,ITI2,10,Umbria
+2026-12-22,Pfizer/BioNTech,UMB,50-59,1,3,4,ITI,ITI2,10,Umbria
+2026-12-22,Pfizer/BioNTech,UMB,60-69,8,7,15,ITI,ITI2,10,Umbria
+2026-12-22,Pfizer/BioNTech,UMB,70-79,11,14,25,ITI,ITI2,10,Umbria
+2026-12-22,Pfizer/BioNTech,UMB,80-89,9,9,18,ITI,ITI2,10,Umbria
+2026-12-22,Pfizer/BioNTech,UMB,90+,3,5,8,ITI,ITI2,10,Umbria
 2026-12-22,Pfizer/BioNTech,VDA,60-69,2,0,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-22,Pfizer/BioNTech,VDA,70-79,1,0,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-22,Pfizer/BioNTech,VDA,80-89,2,1,3,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
@@ -4979,120 +4995,388 @@ data,forn,area,eta,m,f,d,N1,N2,ISTAT,reg
 2026-12-22,Pfizer/BioNTech,VEN,40-49,7,13,20,ITH,ITH3,5,Veneto
 2026-12-22,Pfizer/BioNTech,VEN,50-59,8,11,19,ITH,ITH3,5,Veneto
 2026-12-22,Pfizer/BioNTech,VEN,60-69,27,32,59,ITH,ITH3,5,Veneto
-2026-12-22,Pfizer/BioNTech,VEN,70-79,26,26,52,ITH,ITH3,5,Veneto
+2026-12-22,Pfizer/BioNTech,VEN,70-79,27,26,53,ITH,ITH3,5,Veneto
 2026-12-22,Pfizer/BioNTech,VEN,80-89,23,8,31,ITH,ITH3,5,Veneto
-2026-12-22,Pfizer/BioNTech,VEN,90+,1,3,4,ITH,ITH3,5,Veneto
+2026-12-22,Pfizer/BioNTech,VEN,90+,1,6,7,ITH,ITH3,5,Veneto
 2026-12-23,Pfizer Pediatrico,EMR,05-11,1,3,4,ITH,ITH5,8,Emilia-Romagna
 2026-12-23,Pfizer Pediatrico,VEN,05-11,0,1,1,ITH,ITH3,5,Veneto
-2026-12-23,Pfizer/BioNTech,EMR,12-19,5,5,10,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,20-29,4,7,11,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,30-39,11,16,27,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,40-49,21,20,41,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,50-59,42,34,76,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,60-69,66,68,134,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,70-79,149,111,260,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,80-89,81,108,189,ITH,ITH5,8,Emilia-Romagna
-2026-12-23,Pfizer/BioNTech,EMR,90+,22,38,60,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,12-19,5,6,11,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,20-29,6,7,13,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,30-39,12,17,29,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,40-49,22,24,46,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,50-59,46,40,86,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,60-69,73,73,146,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,70-79,167,118,285,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,80-89,90,119,209,ITH,ITH5,8,Emilia-Romagna
+2026-12-23,Pfizer/BioNTech,EMR,90+,29,43,72,ITH,ITH5,8,Emilia-Romagna
 2026-12-23,Pfizer/BioNTech,FVG,20-29,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-23,Pfizer/BioNTech,FVG,30-39,3,1,4,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-23,Pfizer/BioNTech,FVG,40-49,4,2,6,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-23,Pfizer/BioNTech,FVG,50-59,5,5,10,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-23,Pfizer/BioNTech,FVG,60-69,16,12,28,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-23,Pfizer/BioNTech,FVG,70-79,23,15,38,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-23,Pfizer/BioNTech,FVG,80-89,26,24,50,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-23,Pfizer/BioNTech,FVG,80-89,27,24,51,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-23,Pfizer/BioNTech,FVG,90+,4,14,18,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-23,Pfizer/BioNTech,LOM,60-69,1,0,1,ITC,ITC4,3,Lombardia
-2026-12-23,Pfizer/BioNTech,LOM,70-79,2,0,2,ITC,ITC4,3,Lombardia
-2026-12-23,Pfizer/BioNTech,LOM,80-89,0,1,1,ITC,ITC4,3,Lombardia
-2026-12-23,Pfizer/BioNTech,LOM,90+,0,4,4,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,12-19,1,1,2,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,20-29,14,15,29,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,30-39,15,13,28,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,40-49,24,15,39,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,50-59,38,21,59,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,60-69,86,79,165,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,70-79,135,116,251,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,80-89,95,102,197,ITC,ITC4,3,Lombardia
+2026-12-23,Pfizer/BioNTech,LOM,90+,18,83,101,ITC,ITC4,3,Lombardia
 2026-12-23,Pfizer/BioNTech,PIE,12-19,2,0,2,ITC,ITC1,1,Piemonte
 2026-12-23,Pfizer/BioNTech,PIE,20-29,4,0,4,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,30-39,8,5,13,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,40-49,6,8,14,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,50-59,11,9,20,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,60-69,21,48,69,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,70-79,64,44,108,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,80-89,38,28,66,ITC,ITC1,1,Piemonte
-2026-12-23,Pfizer/BioNTech,PIE,90+,5,15,20,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,30-39,9,5,14,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,40-49,6,9,15,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,50-59,15,11,26,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,60-69,25,53,78,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,70-79,76,47,123,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,80-89,43,30,73,ITC,ITC1,1,Piemonte
+2026-12-23,Pfizer/BioNTech,PIE,90+,7,15,22,ITC,ITC1,1,Piemonte
 2026-12-23,Pfizer/BioNTech,TOS,12-19,1,4,5,ITI,ITI1,9,Toscana
 2026-12-23,Pfizer/BioNTech,TOS,20-29,4,8,12,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,30-39,2,9,11,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,40-49,11,14,25,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,50-59,17,25,42,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,60-69,37,25,62,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,70-79,31,26,57,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,80-89,22,27,49,ITI,ITI1,9,Toscana
-2026-12-23,Pfizer/BioNTech,TOS,90+,2,0,2,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,30-39,3,10,13,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,40-49,11,15,26,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,50-59,17,28,45,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,60-69,39,27,66,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,70-79,31,27,58,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,80-89,23,29,52,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,TOS,90+,3,2,5,ITI,ITI1,9,Toscana
+2026-12-23,Pfizer/BioNTech,UMB,40-49,0,1,1,ITI,ITI2,10,Umbria
 2026-12-23,Pfizer/BioNTech,UMB,50-59,8,1,9,ITI,ITI2,10,Umbria
-2026-12-23,Pfizer/BioNTech,UMB,60-69,4,9,13,ITI,ITI2,10,Umbria
-2026-12-23,Pfizer/BioNTech,UMB,70-79,21,20,41,ITI,ITI2,10,Umbria
-2026-12-23,Pfizer/BioNTech,UMB,80-89,18,17,35,ITI,ITI2,10,Umbria
+2026-12-23,Pfizer/BioNTech,UMB,60-69,5,9,14,ITI,ITI2,10,Umbria
+2026-12-23,Pfizer/BioNTech,UMB,70-79,21,21,42,ITI,ITI2,10,Umbria
+2026-12-23,Pfizer/BioNTech,UMB,80-89,19,18,37,ITI,ITI2,10,Umbria
 2026-12-23,Pfizer/BioNTech,UMB,90+,5,13,18,ITI,ITI2,10,Umbria
 2026-12-23,Pfizer/BioNTech,VDA,12-19,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-23,Pfizer/BioNTech,VDA,30-39,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-23,Pfizer/BioNTech,VDA,40-49,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-23,Pfizer/BioNTech,VDA,50-59,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-23,Pfizer/BioNTech,VDA,60-69,7,1,8,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
-2026-12-23,Pfizer/BioNTech,VDA,70-79,7,4,11,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
-2026-12-23,Pfizer/BioNTech,VDA,80-89,0,2,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
-2026-12-23,Pfizer/BioNTech,VDA,90+,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-23,Pfizer/BioNTech,VDA,70-79,8,4,12,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-23,Pfizer/BioNTech,VDA,80-89,1,4,5,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-23,Pfizer/BioNTech,VDA,90+,1,4,5,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
 2026-12-23,Pfizer/BioNTech,VEN,12-19,0,1,1,ITH,ITH3,5,Veneto
 2026-12-23,Pfizer/BioNTech,VEN,20-29,4,3,7,ITH,ITH3,5,Veneto
 2026-12-23,Pfizer/BioNTech,VEN,30-39,11,5,16,ITH,ITH3,5,Veneto
 2026-12-23,Pfizer/BioNTech,VEN,40-49,7,4,11,ITH,ITH3,5,Veneto
-2026-12-23,Pfizer/BioNTech,VEN,50-59,18,18,36,ITH,ITH3,5,Veneto
-2026-12-23,Pfizer/BioNTech,VEN,60-69,35,23,58,ITH,ITH3,5,Veneto
-2026-12-23,Pfizer/BioNTech,VEN,70-79,33,26,59,ITH,ITH3,5,Veneto
-2026-12-23,Pfizer/BioNTech,VEN,80-89,17,19,36,ITH,ITH3,5,Veneto
-2026-12-23,Pfizer/BioNTech,VEN,90+,8,3,11,ITH,ITH3,5,Veneto
+2026-12-23,Pfizer/BioNTech,VEN,50-59,18,19,37,ITH,ITH3,5,Veneto
+2026-12-23,Pfizer/BioNTech,VEN,60-69,37,24,61,ITH,ITH3,5,Veneto
+2026-12-23,Pfizer/BioNTech,VEN,70-79,35,29,64,ITH,ITH3,5,Veneto
+2026-12-23,Pfizer/BioNTech,VEN,80-89,20,24,44,ITH,ITH3,5,Veneto
+2026-12-23,Pfizer/BioNTech,VEN,90+,9,11,20,ITH,ITH3,5,Veneto
 2026-12-24,Pfizer/BioNTech,EMR,12-19,1,0,1,ITH,ITH5,8,Emilia-Romagna
 2026-12-24,Pfizer/BioNTech,EMR,20-29,5,5,10,ITH,ITH5,8,Emilia-Romagna
 2026-12-24,Pfizer/BioNTech,EMR,30-39,3,4,7,ITH,ITH5,8,Emilia-Romagna
-2026-12-24,Pfizer/BioNTech,EMR,40-49,9,6,15,ITH,ITH5,8,Emilia-Romagna
-2026-12-24,Pfizer/BioNTech,EMR,50-59,12,14,26,ITH,ITH5,8,Emilia-Romagna
-2026-12-24,Pfizer/BioNTech,EMR,60-69,20,17,37,ITH,ITH5,8,Emilia-Romagna
-2026-12-24,Pfizer/BioNTech,EMR,70-79,48,45,93,ITH,ITH5,8,Emilia-Romagna
-2026-12-24,Pfizer/BioNTech,EMR,80-89,24,21,45,ITH,ITH5,8,Emilia-Romagna
-2026-12-24,Pfizer/BioNTech,EMR,90+,5,8,13,ITH,ITH5,8,Emilia-Romagna
+2026-12-24,Pfizer/BioNTech,EMR,40-49,11,7,18,ITH,ITH5,8,Emilia-Romagna
+2026-12-24,Pfizer/BioNTech,EMR,50-59,12,15,27,ITH,ITH5,8,Emilia-Romagna
+2026-12-24,Pfizer/BioNTech,EMR,60-69,21,21,42,ITH,ITH5,8,Emilia-Romagna
+2026-12-24,Pfizer/BioNTech,EMR,70-79,49,46,95,ITH,ITH5,8,Emilia-Romagna
+2026-12-24,Pfizer/BioNTech,EMR,80-89,26,23,49,ITH,ITH5,8,Emilia-Romagna
+2026-12-24,Pfizer/BioNTech,EMR,90+,6,8,14,ITH,ITH5,8,Emilia-Romagna
 2026-12-24,Pfizer/BioNTech,FVG,12-19,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,FVG,20-29,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,FVG,30-39,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,FVG,40-49,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,FVG,50-59,3,2,5,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-24,Pfizer/BioNTech,FVG,60-69,7,7,14,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-24,Pfizer/BioNTech,FVG,60-69,7,8,15,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,FVG,70-79,8,6,14,ITH,ITH4,6,Friuli-Venezia Giulia
-2026-12-24,Pfizer/BioNTech,FVG,80-89,5,8,13,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-24,Pfizer/BioNTech,FVG,80-89,6,9,15,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,FVG,90+,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
 2026-12-24,Pfizer/BioNTech,LOM,12-19,1,3,4,ITC,ITC4,3,Lombardia
-2026-12-24,Pfizer/BioNTech,LOM,20-29,8,8,16,ITC,ITC4,3,Lombardia
-2026-12-24,Pfizer/BioNTech,LOM,30-39,14,11,25,ITC,ITC4,3,Lombardia
+2026-12-24,Pfizer/BioNTech,LOM,20-29,9,9,18,ITC,ITC4,3,Lombardia
+2026-12-24,Pfizer/BioNTech,LOM,30-39,14,12,26,ITC,ITC4,3,Lombardia
 2026-12-24,Pfizer/BioNTech,LOM,40-49,18,13,31,ITC,ITC4,3,Lombardia
 2026-12-24,Pfizer/BioNTech,LOM,50-59,18,20,38,ITC,ITC4,3,Lombardia
-2026-12-24,Pfizer/BioNTech,LOM,60-69,41,36,77,ITC,ITC4,3,Lombardia
-2026-12-24,Pfizer/BioNTech,LOM,70-79,75,53,128,ITC,ITC4,3,Lombardia
-2026-12-24,Pfizer/BioNTech,LOM,80-89,38,53,91,ITC,ITC4,3,Lombardia
-2026-12-24,Pfizer/BioNTech,LOM,90+,11,33,44,ITC,ITC4,3,Lombardia
+2026-12-24,Pfizer/BioNTech,LOM,60-69,43,39,82,ITC,ITC4,3,Lombardia
+2026-12-24,Pfizer/BioNTech,LOM,70-79,79,54,133,ITC,ITC4,3,Lombardia
+2026-12-24,Pfizer/BioNTech,LOM,80-89,42,61,103,ITC,ITC4,3,Lombardia
+2026-12-24,Pfizer/BioNTech,LOM,90+,12,38,50,ITC,ITC4,3,Lombardia
 2026-12-24,Pfizer/BioNTech,PIE,20-29,0,1,1,ITC,ITC1,1,Piemonte
 2026-12-24,Pfizer/BioNTech,PIE,30-39,5,3,8,ITC,ITC1,1,Piemonte
 2026-12-24,Pfizer/BioNTech,PIE,40-49,3,6,9,ITC,ITC1,1,Piemonte
 2026-12-24,Pfizer/BioNTech,PIE,50-59,9,5,14,ITC,ITC1,1,Piemonte
-2026-12-24,Pfizer/BioNTech,PIE,60-69,12,23,35,ITC,ITC1,1,Piemonte
-2026-12-24,Pfizer/BioNTech,PIE,70-79,16,18,34,ITC,ITC1,1,Piemonte
-2026-12-24,Pfizer/BioNTech,PIE,80-89,26,16,42,ITC,ITC1,1,Piemonte
-2026-12-24,Pfizer/BioNTech,PIE,90+,2,7,9,ITC,ITC1,1,Piemonte
+2026-12-24,Pfizer/BioNTech,PIE,60-69,13,24,37,ITC,ITC1,1,Piemonte
+2026-12-24,Pfizer/BioNTech,PIE,70-79,17,20,37,ITC,ITC1,1,Piemonte
+2026-12-24,Pfizer/BioNTech,PIE,80-89,29,23,52,ITC,ITC1,1,Piemonte
+2026-12-24,Pfizer/BioNTech,PIE,90+,2,10,12,ITC,ITC1,1,Piemonte
 2026-12-24,Pfizer/BioNTech,TOS,20-29,0,2,2,ITI,ITI1,9,Toscana
 2026-12-24,Pfizer/BioNTech,TOS,40-49,1,0,1,ITI,ITI1,9,Toscana
 2026-12-24,Pfizer/BioNTech,TOS,50-59,0,1,1,ITI,ITI1,9,Toscana
 2026-12-24,Pfizer/BioNTech,TOS,60-69,2,0,2,ITI,ITI1,9,Toscana
-2026-12-24,Pfizer/BioNTech,TOS,70-79,2,1,3,ITI,ITI1,9,Toscana
-2026-12-24,Pfizer/BioNTech,TOS,80-89,2,1,3,ITI,ITI1,9,Toscana
-2026-12-24,Pfizer/BioNTech,UMB,70-79,1,1,2,ITI,ITI2,10,Umbria
+2026-12-24,Pfizer/BioNTech,TOS,70-79,4,3,7,ITI,ITI1,9,Toscana
+2026-12-24,Pfizer/BioNTech,TOS,80-89,2,2,4,ITI,ITI1,9,Toscana
+2026-12-24,Pfizer/BioNTech,UMB,30-39,1,0,1,ITI,ITI2,10,Umbria
+2026-12-24,Pfizer/BioNTech,UMB,60-69,0,1,1,ITI,ITI2,10,Umbria
+2026-12-24,Pfizer/BioNTech,UMB,70-79,2,1,3,ITI,ITI2,10,Umbria
+2026-12-24,Pfizer/BioNTech,UMB,80-89,3,0,3,ITI,ITI2,10,Umbria
+2026-12-24,Pfizer/BioNTech,UMB,90+,0,2,2,ITI,ITI2,10,Umbria
 2026-12-24,Pfizer/BioNTech,VEN,12-19,2,2,4,ITH,ITH3,5,Veneto
 2026-12-24,Pfizer/BioNTech,VEN,20-29,1,0,1,ITH,ITH3,5,Veneto
 2026-12-24,Pfizer/BioNTech,VEN,30-39,1,3,4,ITH,ITH3,5,Veneto
 2026-12-24,Pfizer/BioNTech,VEN,40-49,1,4,5,ITH,ITH3,5,Veneto
 2026-12-24,Pfizer/BioNTech,VEN,50-59,4,2,6,ITH,ITH3,5,Veneto
-2026-12-24,Pfizer/BioNTech,VEN,60-69,6,5,11,ITH,ITH3,5,Veneto
-2026-12-24,Pfizer/BioNTech,VEN,70-79,9,7,16,ITH,ITH3,5,Veneto
-2026-12-24,Pfizer/BioNTech,VEN,80-89,2,3,5,ITH,ITH3,5,Veneto
+2026-12-24,Pfizer/BioNTech,VEN,60-69,6,6,12,ITH,ITH3,5,Veneto
+2026-12-24,Pfizer/BioNTech,VEN,70-79,9,8,17,ITH,ITH3,5,Veneto
+2026-12-24,Pfizer/BioNTech,VEN,80-89,3,3,6,ITH,ITH3,5,Veneto
 2026-12-24,Pfizer/BioNTech,VEN,90+,1,1,2,ITH,ITH3,5,Veneto
+2026-12-25,Pfizer/BioNTech,PIE,60-69,1,0,1,ITC,ITC1,1,Piemonte
+2026-12-25,Pfizer/BioNTech,PIE,70-79,1,2,3,ITC,ITC1,1,Piemonte
+2026-12-25,Pfizer/BioNTech,PIE,80-89,1,0,1,ITC,ITC1,1,Piemonte
+2026-12-25,Pfizer/BioNTech,VEN,80-89,0,1,1,ITH,ITH3,5,Veneto
+2026-12-26,Pfizer/BioNTech,FVG,20-29,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-26,Pfizer/BioNTech,FVG,50-59,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-26,Pfizer/BioNTech,FVG,60-69,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-26,Pfizer/BioNTech,FVG,70-79,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-26,Pfizer/BioNTech,FVG,80-89,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-26,Pfizer/BioNTech,LOM,50-59,2,1,3,ITC,ITC4,3,Lombardia
+2026-12-26,Pfizer/BioNTech,LOM,60-69,2,1,3,ITC,ITC4,3,Lombardia
+2026-12-26,Pfizer/BioNTech,LOM,70-79,5,2,7,ITC,ITC4,3,Lombardia
+2026-12-26,Pfizer/BioNTech,LOM,80-89,5,5,10,ITC,ITC4,3,Lombardia
+2026-12-26,Pfizer/BioNTech,LOM,90+,1,0,1,ITC,ITC4,3,Lombardia
+2026-12-26,Pfizer/BioNTech,PIE,60-69,0,1,1,ITC,ITC1,1,Piemonte
+2026-12-26,Pfizer/BioNTech,PIE,70-79,2,0,2,ITC,ITC1,1,Piemonte
+2026-12-26,Pfizer/BioNTech,PIE,80-89,0,2,2,ITC,ITC1,1,Piemonte
+2026-12-27,Pfizer/BioNTech,EMR,60-69,1,2,3,ITH,ITH5,8,Emilia-Romagna
+2026-12-27,Pfizer/BioNTech,EMR,70-79,7,4,11,ITH,ITH5,8,Emilia-Romagna
+2026-12-27,Pfizer/BioNTech,EMR,80-89,1,11,12,ITH,ITH5,8,Emilia-Romagna
+2026-12-27,Pfizer/BioNTech,EMR,90+,0,1,1,ITH,ITH5,8,Emilia-Romagna
+2026-12-27,Pfizer/BioNTech,LOM,12-19,1,1,2,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,20-29,0,2,2,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,30-39,4,3,7,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,40-49,3,1,4,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,50-59,6,6,12,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,60-69,13,8,21,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,70-79,15,10,25,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,80-89,10,5,15,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,LOM,90+,3,2,5,ITC,ITC4,3,Lombardia
+2026-12-27,Pfizer/BioNTech,PIE,20-29,1,0,1,ITC,ITC1,1,Piemonte
+2026-12-27,Pfizer/BioNTech,PIE,30-39,1,0,1,ITC,ITC1,1,Piemonte
+2026-12-27,Pfizer/BioNTech,PIE,50-59,1,1,2,ITC,ITC1,1,Piemonte
+2026-12-27,Pfizer/BioNTech,TOS,70-79,1,0,1,ITI,ITI1,9,Toscana
+2026-12-27,Pfizer/BioNTech,VEN,20-29,0,1,1,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer Pediatrico,EMR,05-11,1,2,3,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer Pediatrico,FVG,05-11,0,1,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,EMR,20-29,5,4,9,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,30-39,10,13,23,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,40-49,9,12,21,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,50-59,24,23,47,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,60-69,47,58,105,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,70-79,70,61,131,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,80-89,58,56,114,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,EMR,90+,10,21,31,ITH,ITH5,8,Emilia-Romagna
+2026-12-28,Pfizer/BioNTech,FVG,12-19,1,0,1,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,30-39,3,5,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,40-49,5,1,6,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,50-59,6,8,14,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,60-69,14,14,28,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,70-79,35,22,57,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,80-89,19,19,38,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,FVG,90+,4,4,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-28,Pfizer/BioNTech,LOM,12-19,4,3,7,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,20-29,24,17,41,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,30-39,24,23,47,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,40-49,36,36,72,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,50-59,81,76,157,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,60-69,176,138,314,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,70-79,224,218,442,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,80-89,156,221,377,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,LOM,90+,36,133,169,ITC,ITC4,3,Lombardia
+2026-12-28,Pfizer/BioNTech,PIE,12-19,1,2,3,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,20-29,1,1,2,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,30-39,2,2,4,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,40-49,2,5,7,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,50-59,6,4,10,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,60-69,25,31,56,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,70-79,47,48,95,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,80-89,35,31,66,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,PIE,90+,5,12,17,ITC,ITC1,1,Piemonte
+2026-12-28,Pfizer/BioNTech,TOS,20-29,1,5,6,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,30-39,8,7,15,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,40-49,8,6,14,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,50-59,13,17,30,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,60-69,22,33,55,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,70-79,45,31,76,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,80-89,19,21,40,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,TOS,90+,5,0,5,ITI,ITI1,9,Toscana
+2026-12-28,Pfizer/BioNTech,UMB,12-19,0,1,1,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,UMB,30-39,0,2,2,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,UMB,40-49,1,0,1,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,UMB,60-69,2,0,2,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,UMB,70-79,9,10,19,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,UMB,80-89,7,6,13,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,UMB,90+,0,3,3,ITI,ITI2,10,Umbria
+2026-12-28,Pfizer/BioNTech,VEN,20-29,0,2,2,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,30-39,2,3,5,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,40-49,1,3,4,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,50-59,6,6,12,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,60-69,10,15,25,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,70-79,14,20,34,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,80-89,13,16,29,ITH,ITH3,5,Veneto
+2026-12-28,Pfizer/BioNTech,VEN,90+,2,10,12,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer Pediatrico,FVG,05-11,2,1,3,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer Pediatrico,VEN,05-11,1,2,3,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,EMR,12-19,1,0,1,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,20-29,4,6,10,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,30-39,8,15,23,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,40-49,22,15,37,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,50-59,34,31,65,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,60-69,75,65,140,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,70-79,110,92,202,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,80-89,54,91,145,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,EMR,90+,19,49,68,ITH,ITH5,8,Emilia-Romagna
+2026-12-29,Pfizer/BioNTech,FVG,30-39,0,3,3,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,FVG,40-49,8,4,12,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,FVG,50-59,12,13,25,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,FVG,60-69,31,29,60,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,FVG,70-79,58,50,108,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,FVG,80-89,43,30,73,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,FVG,90+,4,6,10,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-29,Pfizer/BioNTech,LOM,12-19,4,4,8,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,20-29,21,15,36,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,30-39,28,19,47,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,40-49,42,35,77,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,50-59,79,87,166,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,60-69,195,195,390,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,70-79,308,300,608,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,80-89,221,252,473,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,LOM,90+,46,123,169,ITC,ITC4,3,Lombardia
+2026-12-29,Pfizer/BioNTech,PIE,12-19,0,1,1,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,20-29,1,2,3,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,30-39,8,8,16,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,40-49,9,4,13,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,50-59,23,19,42,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,60-69,55,50,105,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,70-79,117,100,217,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,80-89,83,55,138,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,PIE,90+,10,25,35,ITC,ITC1,1,Piemonte
+2026-12-29,Pfizer/BioNTech,TOS,12-19,1,1,2,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,20-29,2,4,6,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,30-39,5,8,13,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,40-49,6,8,14,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,50-59,14,18,32,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,60-69,32,30,62,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,70-79,36,36,72,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,80-89,27,29,56,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,TOS,90+,0,2,2,ITI,ITI1,9,Toscana
+2026-12-29,Pfizer/BioNTech,UMB,20-29,0,1,1,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,30-39,0,1,1,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,40-49,1,1,2,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,50-59,3,3,6,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,60-69,11,6,17,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,70-79,23,16,39,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,80-89,18,17,35,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,UMB,90+,5,2,7,ITI,ITI2,10,Umbria
+2026-12-29,Pfizer/BioNTech,VDA,60-69,0,1,1,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-29,Pfizer/BioNTech,VDA,70-79,1,2,3,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-29,Pfizer/BioNTech,VDA,80-89,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-29,Pfizer/BioNTech,VDA,90+,1,2,3,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-29,Pfizer/BioNTech,VEN,12-19,0,2,2,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,20-29,2,4,6,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,30-39,3,5,8,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,40-49,3,7,10,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,50-59,9,10,19,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,60-69,38,28,66,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,70-79,34,31,65,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,80-89,22,41,63,ITH,ITH3,5,Veneto
+2026-12-29,Pfizer/BioNTech,VEN,90+,6,25,31,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer Pediatrico,VEN,05-11,2,0,2,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,EMR,12-19,1,0,1,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,20-29,7,7,14,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,30-39,12,23,35,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,40-49,14,10,24,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,50-59,31,43,74,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,60-69,86,96,182,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,70-79,161,125,286,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,80-89,112,106,218,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,EMR,90+,22,18,40,ITH,ITH5,8,Emilia-Romagna
+2026-12-30,Pfizer/BioNTech,FVG,20-29,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,FVG,40-49,3,4,7,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,FVG,50-59,10,6,16,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,FVG,60-69,16,28,44,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,FVG,70-79,38,41,79,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,FVG,80-89,30,24,54,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,FVG,90+,2,2,4,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-30,Pfizer/BioNTech,LOM,12-19,2,3,5,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,20-29,5,8,13,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,30-39,18,21,39,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,40-49,36,36,72,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,50-59,84,72,156,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,60-69,185,154,339,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,70-79,245,267,512,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,80-89,205,182,387,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,LOM,90+,36,53,89,ITC,ITC4,3,Lombardia
+2026-12-30,Pfizer/BioNTech,PIE,20-29,1,2,3,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,30-39,8,4,12,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,40-49,6,5,11,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,50-59,20,25,45,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,60-69,37,49,86,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,70-79,94,69,163,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,80-89,43,53,96,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,PIE,90+,8,8,16,ITC,ITC1,1,Piemonte
+2026-12-30,Pfizer/BioNTech,TOS,12-19,1,2,3,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,20-29,4,2,6,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,30-39,3,3,6,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,40-49,8,5,13,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,50-59,8,16,24,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,60-69,29,36,65,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,70-79,36,39,75,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,80-89,28,24,52,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,TOS,90+,3,4,7,ITI,ITI1,9,Toscana
+2026-12-30,Pfizer/BioNTech,UMB,30-39,2,1,3,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,UMB,40-49,2,0,2,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,UMB,50-59,1,1,2,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,UMB,60-69,10,18,28,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,UMB,70-79,32,22,54,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,UMB,80-89,18,14,32,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,UMB,90+,6,8,14,ITI,ITI2,10,Umbria
+2026-12-30,Pfizer/BioNTech,VDA,50-59,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-30,Pfizer/BioNTech,VDA,60-69,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-30,Pfizer/BioNTech,VDA,70-79,0,2,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-30,Pfizer/BioNTech,VDA,80-89,1,1,2,ITC,ITC2,2,Valle d'Aosta / Vallée d'Aoste
+2026-12-30,Pfizer/BioNTech,VEN,12-19,0,2,2,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,20-29,2,2,4,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,30-39,4,4,8,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,40-49,4,3,7,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,50-59,11,11,22,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,60-69,14,14,28,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,70-79,25,16,41,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,80-89,11,16,27,ITH,ITH3,5,Veneto
+2026-12-30,Pfizer/BioNTech,VEN,90+,3,10,13,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,EMR,20-29,1,0,1,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,30-39,1,2,3,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,40-49,1,2,3,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,50-59,6,6,12,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,60-69,9,8,17,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,70-79,24,13,37,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,80-89,12,13,25,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,EMR,90+,5,4,9,ITH,ITH5,8,Emilia-Romagna
+2026-12-31,Pfizer/BioNTech,FVG,20-29,2,0,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,FVG,30-39,0,2,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,FVG,50-59,1,1,2,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,FVG,60-69,4,4,8,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,FVG,70-79,9,5,14,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,FVG,80-89,6,3,9,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,FVG,90+,1,2,3,ITH,ITH4,6,Friuli-Venezia Giulia
+2026-12-31,Pfizer/BioNTech,PIE,20-29,0,1,1,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,30-39,4,2,6,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,40-49,2,1,3,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,50-59,7,7,14,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,60-69,16,22,38,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,70-79,42,37,79,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,80-89,29,25,54,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,PIE,90+,6,10,16,ITC,ITC1,1,Piemonte
+2026-12-31,Pfizer/BioNTech,UMB,50-59,1,0,1,ITI,ITI2,10,Umbria
+2026-12-31,Pfizer/BioNTech,UMB,60-69,1,0,1,ITI,ITI2,10,Umbria
+2026-12-31,Pfizer/BioNTech,UMB,70-79,2,1,3,ITI,ITI2,10,Umbria
+2026-12-31,Pfizer/BioNTech,VEN,12-19,0,1,1,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,20-29,1,0,1,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,30-39,1,1,2,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,40-49,1,2,3,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,50-59,7,5,12,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,60-69,7,5,12,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,70-79,13,10,23,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,80-89,6,5,11,ITH,ITH3,5,Veneto
+2026-12-31,Pfizer/BioNTech,VEN,90+,2,7,9,ITH,ITH3,5,Veneto
